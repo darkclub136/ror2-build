@@ -40,6 +40,32 @@ Site tĩnh tra cứu lối chơi Risk of Rain 2, đẩy lên GitHub Pages (nhán
 
 Sửa xong thì chạy `node tools/check-data.mjs` để kiểm tra.
 
+### Build chi tiết (`build`, tuỳ chọn)
+
+Style có `build` thì hiện nút "Xem build chi tiết →", mở trang `#/<id tướng>/<id style>`. Style có build phải có `id` (dạng slug, không dấu). Các nhóm xếp theo **mức cần thiết**, không theo độ hiếm:
+
+| group | Tên hiện | Ý nghĩa |
+|---|---|---|
+| `core` | Cốt lõi | Thiếu là build không chạy. Gặp là lấy. |
+| `power` | Tăng sức mạnh | Có cốt lõi rồi thì dồn vào đây. |
+| `survive` | Sống sót | Đồ phòng thủ hợp với build. |
+| `nice` | Có thì tốt | Gặp thì nhặt, không cần đi tìm. |
+| `avoid` | Tránh | Phá build: món Void làm biến mất món cốt lõi, equipment hại mình, v.v. |
+
+```jsonc
+"build": [
+  { "group": "core", "items": [
+    { "id": "pocket-icbm", "qty": "1", "why": "Lý do ngắn, tiếng Việt (tuỳ chọn)" },
+    { "id": "fuel-cell", "qty": "∞" } ] },
+  { "group": "avoid", "items": [ { "id": "lysate-cell", "why": "Làm biến mất Fuel Cell" } ] }
+]
+```
+
+- `qty`: `"1"`, `"1–2"`, `"10"`… hoặc `"∞"` = càng nhiều càng tốt. Chỉ dùng `∞` cho món có chỉ số `stack: "Linear"` (check-data sẽ báo lỗi nếu sai). Trang build tự hiện "Mỗi cái: +…" từ `stats`.
+- Món cộng dồn giảm dần (Hyperbolic, Exponential) hoặc có trần thì ghi số cụ thể, kèm lý do trong `why`.
+- Nhóm `avoid` không có `qty`. Món ở nhóm này không được xuất hiện ở nhóm khác.
+- Build mẫu đã duyệt bố cục: Build chung / Spam tên lửa / equipment.
+
 Thêm lối chơi: thêm 1 object vào `styles` của tướng đó. Tên skill phải khớp đúng tên trên wiki (`Module:Skills/Data`) của tướng đó. `skills` có thể bỏ trống.
 
 Ô đầu tiên trong `survivors` là `"id": "any"`, `"generic": true`: các build không theo tướng nào. Ô này dùng `icon` (đường dẫn ảnh riêng) thay vì `img/survivors/<id>.png`.

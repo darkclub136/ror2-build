@@ -1133,7 +1133,7 @@
       "id": "brilliant-behemoth",
       "name": "Brilliant Behemoth",
       "rarity": "legendary",
-      "desc": "All your attacks explode in a 4m  (+1.5m per stack) radius for a bonus 60% TOTAL damage to nearby enemies.",
+      "desc": "All your attacks explode in a 4m (+1.5m per stack) radius for a bonus 60% TOTAL damage to nearby enemies.",
       "stats": [
         {
           "stat": "Explosion Radius",
@@ -2151,7 +2151,7 @@
       "id": "brittle-crown",
       "name": "Brittle Crown",
       "rarity": "lunar",
-      "desc": "30% chance on hit to gain 2 (+2 per stack) gold. Scales over time.rnrnLose gold on taking damage equal to 100% (+100% per stack) of the maximum health percentage you lost.",
+      "desc": "30% chance on hit to gain 2 (+2 per stack) gold. Scales over time. Lose gold on taking damage equal to 100% (+100% per stack) of the maximum health percentage you lost.",
       "stats": [
         {
           "stat": "Gold Gained",
@@ -2236,7 +2236,7 @@
       "id": "essence-of-heresy",
       "name": "Essence of Heresy",
       "rarity": "lunar",
-      "desc": "Replace your Special Skill with Ruin.rnrnDealing damage adds a stack of Ruin for 10 (+10 per stack) seconds. Activating the skill detonates all Ruin stacks at unlimited range, dealing 300% damage plus 120% damage per stack of Ruin. Recharges after 8 (+8 per stack) seconds.",
+      "desc": "Replace your Special Skill with Ruin. Dealing damage adds a stack of Ruin for 10 (+10 per stack) seconds. Activating the skill detonates all Ruin stacks at unlimited range, dealing 300% damage plus 120% damage per stack of Ruin. Recharges after 8 (+8 per stack) seconds.",
       "stats": [
         {
           "stat": "Ruin Duration",
@@ -2315,7 +2315,7 @@
       "id": "hooks-of-heresy",
       "name": "Hooks of Heresy",
       "rarity": "lunar",
-      "desc": "Replace your Secondary Skill with Slicing Maelstrom. rnrnCharge up a projectile that deals 875% damage per second to nearby enemies, exploding after 3 seconds to deal 700% damage and root enemies for 3 (+3 per stack) seconds. Recharges after 5 (+5 per stack) seconds.",
+      "desc": "Replace your Secondary Skill with Slicing Maelstrom. Charge up a projectile that deals 875% damage per second to nearby enemies, exploding after 3 seconds to deal 700% damage and root enemies for 3 (+3 per stack) seconds. Recharges after 5 (+5 per stack) seconds.",
       "stats": [
         {
           "stat": "Root Duration",
@@ -2443,7 +2443,7 @@
       "id": "strides-of-heresy",
       "name": "Strides of Heresy",
       "rarity": "lunar",
-      "desc": "Replace your Utility Skill with Shadowfade. rnrnFade away, becoming intangible and gaining +30% movement speed. Heal for 25% (+25% per stack) of your maximum health. Lasts 3 (+3 per stack) seconds.",
+      "desc": "Replace your Utility Skill with Shadowfade. Fade away, becoming intangible and gaining +30% movement speed. Heal for 25% (+25% per stack) of your maximum health. Lasts 3 (+3 per stack) seconds.",
       "stats": [
         {
           "stat": "Heal",
@@ -2479,7 +2479,7 @@
       "id": "visions-of-heresy",
       "name": "Visions of Heresy",
       "rarity": "lunar",
-      "desc": "Replace your Primary Skill with Hungering Gaze.rnrnFire a flurry of tracking shards that detonate after a delay, dealing 120% base damage. Hold up to 12 charges (+12 per stack) that reload after 2 seconds (+2 per stack).",
+      "desc": "Replace your Primary Skill with Hungering Gaze. Fire a flurry of tracking shards that detonate after a delay, dealing 120% base damage. Hold up to 12 charges (+12 per stack) that reload after 2 seconds (+2 per stack).",
       "stats": [
         {
           "stat": "Charges",
@@ -2741,7 +2741,7 @@
       "id": "spinel-tonic",
       "name": "Spinel Tonic",
       "rarity": "lunar_equipment",
-      "desc": "Drink the Tonic, gaining a boost for 20 seconds. Increases damage by +100%. Increases attack speed by +70%. Increases armor by +20. Increases maximum health by +50%. Increases passive health regeneration by +300%. Increases movespeed by +30%.rnrnWhen the Tonic wears off, you have a 20% chance to gain a Tonic Affliction, reducing all of your stats by -5% (-5% per stack).",
+      "desc": "Drink the Tonic, gaining a boost for 20 seconds. Increases damage by +100%. Increases attack speed by +70%. Increases armor by +20. Increases maximum health by +50%. Increases passive health regeneration by +300%. Increases movespeed by +30%. When the Tonic wears off, you have a 20% chance to gain a Tonic Affliction, reducing all of your stats by -5% (-5% per stack).",
       "cooldown": 60,
       "wiki": "Spinel_Tonic"
     },

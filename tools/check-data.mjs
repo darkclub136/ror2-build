@@ -1,5 +1,6 @@
 // Kiểm tra data/survivors.json sau khi sửa tay. Chạy: node tools/check-data.mjs
-// Bắt: id item không có trong items.json, món Void đi chung món gốc nó làm biến mất, cặp món phá nhau.
+// Bắt: id item sai, món Void đi chung món gốc nó làm biến mất, cặp món phá nhau,
+// và trong build: nhóm sai, thiếu qty, ∞ cho món không cộng dồn tuyến tính, món vừa Tránh vừa dùng.
 import { readFileSync } from "node:fs";
 
 const { survivors } = JSON.parse(readFileSync("data/survivors.json", "utf8"));
@@ -13,12 +14,32 @@ const ANTI = [
   ["light-flux-pauldron", "predatory-instincts", "Light Flux giảm 50% tốc đánh"],
 ];
 
+const GROUPS = ["core", "power", "survive", "nice", "avoid"];
 const errs = [], ids = new Set();
 for (const s of survivors) {
   if (ids.has(s.id)) errs.push(`trùng id tướng: ${s.id}`);
   ids.add(s.id);
+  const styleIds = new Set();
   for (const st of s.styles) {
-    const where = `${s.name} / ${st.name}`, core = new Set(st.core || []);
+    const where = `${s.name} / ${st.name}`;
+    if (st.build && !st.id) errs.push(`${where}: có build nhưng thiếu id`);
+    if (st.id && styleIds.has(st.id)) errs.push(`${where}: trùng id style ${st.id}`);
+    styleIds.add(st.id);
+    // Món dùng trong build (trừ nhóm Tránh) gộp chung với core để kiểm tra xung đột.
+    const avoid = new Set(), used = [...(st.core || [])];
+    for (const g of st.build || []) {
+      if (!GROUPS.includes(g.group)) errs.push(`${where}: nhóm "${g.group}" không hợp lệ (${GROUPS.join("|")})`);
+      for (const e of g.items) {
+        const it = ITEMS[e.id];
+        if (!it) { errs.push(`${where}: item "${e.id}" không có trong items.json`); continue; }
+        if (g.group === "avoid") { avoid.add(e.id); continue; }
+        used.push(e.id);
+        if (!e.qty) errs.push(`${where}: ${it.name} thiếu qty`);
+        if (e.qty === "∞" && !(it.stats || []).some(x => x.stack === "Linear")) errs.push(`${where}: ${it.name} ghi ∞ nhưng không cộng dồn tuyến tính`);
+      }
+    }
+    for (const id of used) if (avoid.has(id)) errs.push(`${where}: ${ITEMS[id].name} vừa ở nhóm Tránh vừa được dùng`);
+    const core = new Set(used);
     for (const id of core) {
       const it = ITEMS[id];
       if (!it) { errs.push(`${where}: item "${id}" không có trong items.json`); continue; }

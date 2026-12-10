@@ -12,7 +12,8 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 // Parser bảng Lua tối giản: chuỗi "..", số, true/false, bảng lồng {k = v, ["k"] = v, v}, comment --.
 function parseLua(src, i) {
   const ws = () => { for (;;) { while (/\s/.test(src[i])) i++; if (src.startsWith("--", i)) { while (i < src.length && src[i] !== "\n") i++; } else return; } };
-  const str = () => { let s = ""; i++; while (src[i] !== '"') { if (src[i] === "\\") i++; s += src[i++]; } i++; return s; };
+  // \n \r \t trong chuỗi Lua → khoảng trắng; \" \\ → ký tự gốc.
+  const str = () => { let s = ""; i++; while (src[i] !== '"') { if (src[i] === "\\") { i++; if ("nrt".includes(src[i])) { s += " "; i++; continue; } } s += src[i++]; } i++; return s; };
   function val() {
     ws();
     if (src[i] === '"') return str();
@@ -48,7 +49,7 @@ function parseModule(src, table) {
 function clean(s = "") {
   let prev;
   do { prev = s; s = s.replace(/\{\{([^{}]*)\}\}/g, (_, t) => t.split("|").pop()); } while (s !== prev);
-  return s.replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, "$1").replace(/'''?/g, "").trim();
+  return s.replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, "$1").replace(/'''?/g, "").replace(/\s+/g, " ").trim();
 }
 
 const slug = n => n.toLowerCase().replace(/['’.]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");

@@ -7,6 +7,7 @@
       "icon": "img/items/57-leaf-clover.png",
       "styles": [
         {
+          "id": "spam-ten-lua-equipment",
           "name": "Spam tên lửa / equipment",
           "desc": "Gesture of the Drowned bắt equipment tự kích liên tục, Fuel Cell thêm lượt và giảm hồi, Pocket I.C.B.M. mỗi lần bắn thêm 2 tên lửa, Bottled Chaos kích thêm hiệu ứng equipment ngẫu nhiên. Đừng lấy Lysate Cell (làm biến mất Fuel Cell). Tránh equipment cần chọn thời điểm như Preon Accumulator.",
           "core": [
@@ -15,9 +16,119 @@
             "disposable-missile-launcher",
             "pocket-icbm",
             "bottled-chaos"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "gesture-of-the-drowned",
+                  "qty": "1–2",
+                  "why": "Bắt equipment tự kích ngay khi hồi xong. Cái thứ 2 trở đi chỉ giảm thêm hồi chiêu, mỗi cái ít hơn cái trước."
+                },
+                {
+                  "id": "disposable-missile-launcher",
+                  "qty": "1",
+                  "why": "Equipment chính: 12 tên lửa x300% mỗi lần."
+                },
+                {
+                  "id": "pocket-icbm",
+                  "qty": "1",
+                  "why": "Mỗi lần bắn thêm 2 tên lửa (gấp 3). Cái thứ 2 trở đi chỉ +50% sát thương tên lửa."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "fuel-cell",
+                  "qty": "∞",
+                  "why": "Thêm lượt equipment và giảm hồi chiêu."
+                },
+                {
+                  "id": "bottled-chaos",
+                  "qty": "∞",
+                  "why": "Mỗi lần dùng equipment kích thêm hiệu ứng equipment ngẫu nhiên."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần nhưng mỗi cái thêm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "atg-missile-mk-1",
+                  "qty": "∞",
+                  "why": "Cũng là tên lửa: có Pocket I.C.B.M. thì mỗi lần kích bắn 3 phát."
+                },
+                {
+                  "id": "molotov-6-pack",
+                  "qty": "1",
+                  "why": "Equipment thay thế khi chưa có Disposable Missile Launcher."
+                },
+                {
+                  "id": "sawmerang",
+                  "qty": "1",
+                  "why": "Equipment thay thế khi chưa có Disposable Missile Launcher."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "lysate-cell",
+                  "why": "Món Void: làm biến mất toàn bộ Fuel Cell."
+                },
+                {
+                  "id": "preon-accumulator",
+                  "why": "Hồi 140 giây, bị Gesture bắn bừa vào lúc không có địch."
+                },
+                {
+                  "id": "spinel-tonic",
+                  "why": "Gesture uống liên tục, mỗi lần hết tác dụng có thể dính hiệu ứng giảm chỉ số vĩnh viễn."
+                },
+                {
+                  "id": "helfire-tincture",
+                  "why": "Đốt mọi thứ xung quanh, kể cả bạn và đồng đội, liên tục."
+                },
+                {
+                  "id": "glowing-meteorite",
+                  "why": "Thiên thạch trúng cả bạn và đồng đội, liên tục."
+                },
+                {
+                  "id": "effigy-of-grief",
+                  "why": "Làm chậm và giảm giáp cả bạn và đồng đội."
+                },
+                {
+                  "id": "the-crowdfunder",
+                  "why": "Tốn tiền mỗi viên, Gesture sẽ đốt sạch tiền."
+                }
+              ]
+            }
           ]
         },
         {
+          "id": "spam-skill-giam-hoi-chieu",
           "name": "Spam skill (giảm hồi chiêu)",
           "desc": "Dồn giảm hồi chiêu để bấm skill mạnh liên tục. Purity giảm thẳng 2 giây nhưng làm xui, nên đừng đi chung đồ dựa vào tỉ lệ. Light Flux Pauldron giảm 50% hồi chiêu nhưng giảm 50% tốc đánh, hợp tướng sống bằng skill (Mercenary, Artificer), không hợp tướng bắn thường.",
           "core": [
@@ -25,9 +136,93 @@
             "purity",
             "light-flux-pauldron",
             "brainstalks"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "alien-head",
+                  "qty": "2–3",
+                  "why": "Giảm 25% hồi chiêu mỗi cái, nhân dồn nên cái sau giảm ít hơn cái trước."
+                },
+                {
+                  "id": "purity",
+                  "qty": "1",
+                  "why": "Giảm thẳng 2 giây mọi skill. Thêm cái giảm thêm 1 giây nhưng xui hơn."
+                },
+                {
+                  "id": "brainstalks",
+                  "qty": "∞",
+                  "why": "Giết elite thì skill không hồi chiêu. Mỗi cái thêm 4 giây."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "backup-magazine",
+                  "qty": "∞",
+                  "why": "Thêm lượt skill phụ (Secondary)."
+                },
+                {
+                  "id": "hardlight-afterburner",
+                  "qty": "∞",
+                  "why": "Thêm 2 lượt skill né (Utility), giảm 33% hồi chiêu skill đó."
+                },
+                {
+                  "id": "lysate-cell",
+                  "qty": "∞",
+                  "why": "Thêm lượt skill đặc biệt (Special)."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "qty": "1",
+                  "why": "Giảm 50% hồi chiêu nhưng giảm 50% tốc đánh. Chỉ lấy nếu tướng sống bằng skill."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": []
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "57-leaf-clover",
+                  "why": "Purity làm xui, Clover bị triệt tiêu."
+                },
+                {
+                  "id": "bandolier",
+                  "why": "Purity làm xui, hộp đạn hồi skill khó rơi hơn."
+                }
+              ]
+            }
           ]
         },
         {
+          "id": "no-day-chuyen-khi-giet",
           "name": "Nổ dây chuyền khi giết",
           "desc": "Mỗi con chết gây nổ, cột lửa, dao bay sang con khác, dọn bầy quái cực nhanh. Đừng lấy Voidsent Flame (làm biến mất Will-o'-the-wisp).",
           "core": [
@@ -36,9 +231,100 @@
             "ceremonial-dagger",
             "frost-relic",
             "topaz-brooch"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "will-o-the-wisp",
+                  "qty": "∞",
+                  "why": "Giết là nổ cột lửa. Mỗi cái mạnh hơn và rộng hơn."
+                },
+                {
+                  "id": "gasoline",
+                  "qty": "∞",
+                  "why": "Giết là đốt cả bầy xung quanh."
+                },
+                {
+                  "id": "ceremonial-dagger",
+                  "qty": "∞",
+                  "why": "Giết là bắn 3 dao tự tìm mục tiêu."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "frost-relic",
+                  "qty": "1–2",
+                  "why": "Giết là có bão băng quanh người. Thêm cái chỉ tăng bán kính."
+                },
+                {
+                  "id": "resonance-disc",
+                  "qty": "∞",
+                  "why": "Giết 4 con trong 7 giây thì đĩa bay ra nổ rất mạnh."
+                },
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Giết nhanh hơn thì dây chuyền chạy nhanh hơn."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "topaz-brooch",
+                  "qty": "∞",
+                  "why": "Mỗi lần giết được giáp ảo (barrier)."
+                },
+                {
+                  "id": "interstellar-desk-plant",
+                  "qty": "1–2",
+                  "why": "Giết là trồng cây hồi máu. Thêm cái chỉ tăng bán kính."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Giết nhanh hơn. Đủ 10 cái là 100% chí mạng, hơn nữa thì phí."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "voidsent-flame",
+                  "why": "Món Void: làm biến mất toàn bộ Will-o'-the-wisp."
+                }
+              ]
+            }
           ]
         },
         {
+          "id": "kich-hieu-ung-khi-danh-trung-proc",
           "name": "Kích hiệu ứng khi đánh trúng (proc)",
           "desc": "Đánh càng nhanh càng kích nhiều sét, bom, tên lửa. 57 Leaf Clover tăng may mắn cho mọi tỉ lệ. Tránh Purity (làm xui).",
           "core": [
@@ -48,18 +334,198 @@
             "atg-missile-mk-1",
             "molten-perforator",
             "57-leaf-clover"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Đánh càng nhanh càng kích nhiều."
+                },
+                {
+                  "id": "ukulele",
+                  "qty": "∞",
+                  "why": "Sét lan sang nhiều mục tiêu."
+                },
+                {
+                  "id": "atg-missile-mk-1",
+                  "qty": "∞"
+                },
+                {
+                  "id": "sticky-bomb",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "molten-perforator",
+                  "qty": "∞",
+                  "why": "Đồ boss, gặp là lấy."
+                },
+                {
+                  "id": "57-leaf-clover",
+                  "qty": "1–3",
+                  "why": "Tăng may mắn cho mọi tỉ lệ kích. Cái sau thêm ít hơn cái trước."
+                },
+                {
+                  "id": "sentient-meat-hook",
+                  "qty": "1–3",
+                  "why": "Tỉ lệ móc tăng dần nhưng mỗi cái thêm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Mỗi đòn trúng hồi máu, đánh càng nhanh hồi càng nhiều."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "unstable-tesla-coil",
+                  "qty": "∞"
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Đủ 10 cái là 100% chí mạng."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "purity",
+                  "why": "Làm xui: mọi tỉ lệ kích đều giảm."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "why": "Giảm 50% tốc đánh."
+                }
+              ]
+            }
           ]
         },
         {
+          "id": "proc-huyen-thoai",
           "name": "Proc huyền thoại",
           "desc": "Đồ đỏ tự dọn bầy, không cần tướng mạnh. Sentient Meat Hook có 20% mỗi đòn bắn móc vào tối đa 10 địch. Unstable Tesla Coil tự giật 3 địch mỗi 0,5 giây (tắt 10 giây rồi bật lại). 57 Leaf Clover tăng tỉ lệ của Meat Hook.",
           "core": [
             "sentient-meat-hook",
             "unstable-tesla-coil",
             "57-leaf-clover"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "sentient-meat-hook",
+                  "qty": "1–3",
+                  "why": "Tỉ lệ móc tăng dần nhưng mỗi cái thêm ít hơn. Mỗi cái thêm 5 mục tiêu."
+                },
+                {
+                  "id": "unstable-tesla-coil",
+                  "qty": "∞",
+                  "why": "Mỗi cái thêm 2 mục tiêu bị giật."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "57-leaf-clover",
+                  "qty": "1–3",
+                  "why": "Tăng tỉ lệ của Meat Hook. Cái sau thêm ít hơn cái trước."
+                },
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Meat Hook kích theo đòn đánh, đánh nhanh kích nhiều."
+                },
+                {
+                  "id": "ukulele",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Mỗi đòn trúng hồi máu."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "atg-missile-mk-1",
+                  "qty": "∞"
+                },
+                {
+                  "id": "sticky-bomb",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "purity",
+                  "why": "Làm xui: Meat Hook kích ít hơn."
+                }
+              ]
+            }
           ]
         },
         {
+          "id": "chi-mang-chay-mau",
           "name": "Chí mạng + chảy máu",
           "desc": "Lens-Maker's Glasses đủ 10 cái là 100% chí mạng. Shatterspleen làm mọi đòn chí mạng gây chảy máu, địch đang chảy máu nổ lan khi chết. Laser Scope tăng sát thương chí mạng, Harvester's Scythe hồi máu, Predatory Instincts tăng tốc đánh. Đừng lấy Lost Seer's Lenses (làm biến mất Lens-Maker's) hay Needletick (làm biến mất Tri-Tip Dagger).",
           "core": [
@@ -69,18 +535,178 @@
             "harvesters-scythe",
             "predatory-instincts",
             "tri-tip-dagger"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "9–10",
+                  "why": "Mỗi cái +10% chí mạng, đủ 100% thì dừng. Có Harvester's Scythe thì 9 là đủ."
+                },
+                {
+                  "id": "shatterspleen",
+                  "qty": "∞",
+                  "why": "Chí mạng gây chảy máu, địch chảy máu nổ lan khi chết."
+                },
+                {
+                  "id": "laser-scope",
+                  "qty": "∞",
+                  "why": "Mỗi cái +100% sát thương chí mạng."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "predatory-instincts",
+                  "qty": "2–3",
+                  "why": "Chí mạng tăng tốc đánh. Mỗi cái nâng trần thêm 24%."
+                },
+                {
+                  "id": "tri-tip-dagger",
+                  "qty": "5–10",
+                  "why": "Mỗi cái +10% tỉ lệ chảy máu, 10 cái là 100%."
+                },
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "harvesters-scythe",
+                  "qty": "∞",
+                  "why": "Chí mạng hồi máu, mỗi cái hồi thêm."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "lost-seers-lenses",
+                  "why": "Món Void: làm biến mất toàn bộ Lens-Maker's Glasses."
+                },
+                {
+                  "id": "needletick",
+                  "why": "Món Void: làm biến mất toàn bộ Tri-Tip Dagger."
+                }
+              ]
+            }
           ]
         },
         {
+          "id": "don-nang-kich-band",
           "name": "Đòn nặng kích Band",
           "desc": "Band kích khi 1 đòn gây trên 400% sát thương. Band hồi 10 giây, nên mạnh ở phát mở màn và đánh boss. Hợp skill đánh nặng: Railgunner, Loader, Ballista, Orbital Probe. Chọn Kjaro + Runald hoặc Singularity Band, không lấy cả hai.",
           "core": [
             "kjaros-band",
             "runalds-band",
             "lens-makers-glasses"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "kjaros-band",
+                  "qty": "∞",
+                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                },
+                {
+                  "id": "runalds-band",
+                  "qty": "∞",
+                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "Band là build đánh boss: +20% sát thương lên boss mỗi cái."
+                },
+                {
+                  "id": "alien-head",
+                  "qty": "2–3",
+                  "why": "Skill đánh nặng hồi nhanh hơn. Cái sau giảm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Đủ 10 cái là 100% chí mạng."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "singularity-band",
+                  "why": "Món Void: làm biến mất toàn bộ Kjaro's và Runald's Band."
+                }
+              ]
+            }
           ]
         },
         {
+          "id": "don-debuff-death-mark",
           "name": "Dồn debuff (Death Mark)",
           "desc": "Địch dính từ 4 hiệu ứng xấu khác loại thì nhận thêm 50% sát thương từ mọi nguồn. Mỗi món một loại: chảy máu (Tri-Tip Dagger), làm chậm (Chronobauble), giảm giáp (Symbiotic Scorpion, Shattering Justice). Đốt từ Gasoline hay Molten Perforator cũng tính. Hiệu ứng do đồng đội gây cũng tính, nên rất hợp chơi đội. Đừng lấy Tentabauble (làm biến mất Chronobauble).",
           "core": [
@@ -89,9 +715,99 @@
             "chronobauble",
             "symbiotic-scorpion",
             "shattering-justice"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "death-mark",
+                  "qty": "1",
+                  "why": "Địch dính từ 4 hiệu ứng xấu khác loại thì nhận thêm 50% sát thương. Thêm cái chỉ kéo dài thời gian."
+                },
+                {
+                  "id": "tri-tip-dagger",
+                  "qty": "3–5",
+                  "why": "Chảy máu. Mỗi cái +10% tỉ lệ."
+                },
+                {
+                  "id": "chronobauble",
+                  "qty": "1",
+                  "why": "Làm chậm mỗi đòn. 1 cái là đủ giữ hiệu ứng."
+                },
+                {
+                  "id": "symbiotic-scorpion",
+                  "qty": "∞",
+                  "why": "Giảm giáp vĩnh viễn mỗi đòn, mỗi cái giảm thêm."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "shattering-justice",
+                  "qty": "1",
+                  "why": "Thêm 1 loại hiệu ứng xấu (giảm giáp)."
+                },
+                {
+                  "id": "molten-perforator",
+                  "qty": "∞",
+                  "why": "Gây đốt, tính là 1 loại hiệu ứng xấu."
+                },
+                {
+                  "id": "gasoline",
+                  "qty": "∞",
+                  "why": "Đốt cả bầy khi giết."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Đánh nhanh thì gây hiệu ứng nhanh."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "tentabauble",
+                  "why": "Món Void: làm biến mất Chronobauble."
+                },
+                {
+                  "id": "needletick",
+                  "why": "Món Void: làm biến mất Tri-Tip Dagger."
+                }
+              ]
+            }
           ]
         },
         {
+          "id": "khien-transcendence",
           "name": "Khiên Transcendence",
           "desc": "Transcendence đổi gần hết máu thành khiên tự hồi, mọi món tăng máu thành tăng khiên. Plasma Shrimp bắn tên lửa mỗi đòn khi còn khiên, nên gần như luôn kích.",
           "core": [
@@ -99,9 +815,89 @@
             "personal-shield-generator",
             "plasma-shrimp",
             "bison-steak"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "transcendence",
+                  "qty": "1",
+                  "why": "Đổi gần hết máu thành khiên tự hồi."
+                },
+                {
+                  "id": "plasma-shrimp",
+                  "qty": "∞",
+                  "why": "Còn khiên là mỗi đòn bắn tên lửa. Mỗi cái +50% sát thương."
+                },
+                {
+                  "id": "personal-shield-generator",
+                  "qty": "∞",
+                  "why": "Mỗi cái +8% khiên."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "bison-steak",
+                  "qty": "∞",
+                  "why": "Máu đổi thành khiên, nên đồ tăng máu là tăng khiên."
+                },
+                {
+                  "id": "titanic-knurl",
+                  "qty": "∞",
+                  "why": "Tăng máu, tức là tăng khiên."
+                },
+                {
+                  "id": "pocket-icbm",
+                  "qty": "1",
+                  "why": "Tên lửa của Plasma Shrimp bắn gấp 3."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞"
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Mỗi cái thêm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Đánh nhanh thì Shrimp bắn nhiều."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "shaped-glass",
+                  "why": "Giảm nửa máu tối đa, tức là giảm nửa khiên."
+                },
+                {
+                  "id": "rejuvenation-rack",
+                  "why": "Có Transcendence thì hồi máu gần như vô dụng."
+                }
+              ]
+            }
           ]
         },
         {
+          "id": "doi-quan-linh-drone",
           "name": "Đội quân lính / drone",
           "desc": "Để lính và drone đánh thay. Spare Drone Parts tăng tốc đánh, giảm hồi chiêu và cho drone bắn tên lửa. Đừng lấy Newly Hatched Zoea: nó làm biến mất mọi món vàng (boss).",
           "core": [
@@ -110,9 +906,84 @@
             "queens-gland",
             "defense-nucleus",
             "happiest-mask"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "spare-drone-parts",
+                  "qty": "∞",
+                  "why": "Có Col. Droneman. Drone đánh nhanh hơn, bắn tên lửa và súng máy."
+                },
+                {
+                  "id": "empathy-cores",
+                  "qty": "∞",
+                  "why": "2 Solus Probe, mạnh hơn theo số đồng minh."
+                },
+                {
+                  "id": "queens-gland",
+                  "qty": "∞",
+                  "why": "Mỗi cái thêm 1 Beetle Guard."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "defense-nucleus",
+                  "qty": "∞",
+                  "why": "Giết elite gọi Alpha Construct. Mỗi cái thêm 4 con tối đa."
+                },
+                {
+                  "id": "happiest-mask",
+                  "qty": "1",
+                  "why": "Giết có thể gọi hồn ma của quái. Thêm cái chỉ kéo dài thời gian."
+                },
+                {
+                  "id": "halcyon-seed",
+                  "qty": "∞",
+                  "why": "Gọi Aurelionite khi sạc teleporter."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": []
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "newly-hatched-zoea",
+                  "why": "Món Void: làm biến mất mọi đồ boss (vàng)."
+                }
+              ]
+            }
           ]
         },
         {
+          "id": "trau-bo-hoi-mau",
           "name": "Trâu bò hồi máu",
           "desc": "Nhiều máu, trừ thẳng sát thương mỗi đòn, hồi máu mạnh. Hồi tràn máu thành giáp ảo nhờ Aegis.",
           "core": [
@@ -121,6 +992,93 @@
             "titanic-knurl",
             "rejuvenation-rack",
             "aegis"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng 5 sát thương mỗi đòn, mỗi cái."
+                },
+                {
+                  "id": "titanic-knurl",
+                  "qty": "∞",
+                  "why": "Tăng máu và hồi máu."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "rejuvenation-rack",
+                  "qty": "∞",
+                  "why": "Mỗi cái gấp thêm 100% lượng hồi máu."
+                },
+                {
+                  "id": "aegis",
+                  "qty": "∞",
+                  "why": "Hồi tràn máu thành giáp ảo (barrier)."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Mỗi cái thêm ít hơn cái trước."
+                },
+                {
+                  "id": "medkit",
+                  "qty": "∞"
+                },
+                {
+                  "id": "cautious-slug",
+                  "qty": "∞",
+                  "why": "Hồi máu nhanh khi ra khỏi giao tranh."
+                },
+                {
+                  "id": "rose-buckler",
+                  "qty": "∞",
+                  "why": "+30 giáp khi chạy nhanh, mỗi cái."
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Mỗi đòn trúng hồi máu."
+                },
+                {
+                  "id": "topaz-brooch",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "transcendence",
+                  "why": "Đổi máu thành khiên, đồ hồi máu thành vô dụng."
+                },
+                {
+                  "id": "shaped-glass",
+                  "why": "Giảm nửa máu tối đa."
+                }
+              ]
+            }
           ]
         }
       ],

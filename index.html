@@ -20,7 +20,7 @@
   .tag { display:inline-block; font-size:11px; padding:1px 6px; border-radius:4px; border:1px solid var(--line); color:var(--muted); margin-left:4px; vertical-align:middle; }
   .tag.SotV { color:var(--void); border-color:var(--void); }
   .count { font-size:12px; color:var(--muted); }
-  .back { font-size:14px; color:var(--muted); border:1px solid var(--line); border-radius:6px; padding:4px 10px; }
+  .back { font-size:14px; color:var(--muted); border:1px solid var(--line); border-radius:6px; padding:4px 10px; white-space:nowrap; }
   .back:hover { color:var(--text); }
   .styles { display:grid; gap:12px; }
   .style { background:var(--card); border:1px solid var(--line); border-left:3px solid var(--accent); border-radius:10px; padding:14px 16px; }
@@ -35,6 +35,23 @@
   .item:hover { background:#1f2430; }
   .common{--r:#c8ccd4} .uncommon{--r:#5fcf5f} .legendary{--r:#e5534b} .boss{--r:#e6c84b} .void{--r:#b57cf0}
   .lunar,.lunar_equipment{--r:#4ea4f2} .equipment{--r:#f29a3e} .elite{--r:#f2b33e}
+  .more { display:inline-block; margin-top:12px; font-size:14px; font-weight:600; color:var(--accent); }
+  .more:hover { text-decoration:underline; }
+  .legend { color:var(--muted); font-size:13px; margin:-6px 0 16px; }
+  .legend b { color:var(--accent); }
+  .group { margin:0 0 18px; }
+  .group h2 { font-size:16px; margin:0 0 2px; }
+  .group .hint { color:var(--muted); font-size:13px; margin:0 0 8px; }
+  .row { display:flex; align-items:center; gap:12px; background:var(--card); border:1px solid var(--line); border-left:4px solid var(--r,#888); border-radius:8px; padding:8px 12px; margin-bottom:6px; }
+  .row > a img { width:44px; height:44px; display:block; }
+  .row .info { flex:1; min-width:0; }
+  .row .name { font-weight:600; }
+  .row .why, .row .per { font-size:13px; color:var(--muted); }
+  .row .per { color:var(--accent); }
+  .qty { min-width:64px; text-align:center; font-size:20px; font-weight:700; padding:4px 8px; border-radius:6px; background:#12151b; border:1px solid var(--line); white-space:nowrap; }
+  .qty.inf { color:var(--accent); border-color:var(--accent); font-size:24px; }
+  .group.avoid .row { opacity:.75; }
+  .group.avoid .qty { color:#e5534b; border-color:#e5534b; }
 </style>
 </head>
 <body>
@@ -71,13 +88,45 @@
     document.title = `RoR2 Build – ${s.name}`;
     app.innerHTML = `<h1><a class="back" href="#/">← Tướng</a>${s.name}${tags(s)}</h1>${s.note ? `<p class="note">${s.note}</p>` : ""}
       <div class="styles">${s.styles.length ? s.styles.map(st => `
-        <div class="style"><h2>${st.name}</h2><p>${st.desc}</p>${st.skills ? `<div class="skills">${st.skills}</div>` : ""}${core(st)}</div>`).join("")
+        <div class="style"><h2>${st.name}</h2><p>${st.desc}</p>${st.skills ? `<div class="skills">${st.skills}</div>` : ""}${core(st)}
+          ${st.build ? `<a class="more" href="#/${s.id}/${st.id}">Xem build chi tiết →</a>` : ""}</div>`).join("")
         : `<p class="empty">Đang cập nhật.</p>`}</div>`;
   }
 
+  // Trang build chi tiết: các nhóm theo thứ tự cần, mỗi món có số lượng; ∞ = cộng dồn tuyến tính, càng nhiều càng tốt.
+  const GROUPS = {
+    core: ["Cốt lõi", "Thiếu là build không chạy. Gặp là lấy."],
+    power: ["Tăng sức mạnh", "Có cốt lõi rồi thì dồn vào đây."],
+    survive: ["Sống sót", "Đồ phòng thủ hợp với build."],
+    nice: ["Có thì tốt", "Gặp thì nhặt, không cần đi tìm."],
+    avoid: ["Tránh", "Phá build, đừng nhặt."],
+  };
+  const wikiUrl = i => `https://riskofrain2.fandom.com/wiki/${encodeURIComponent(i.wiki)}`;
+  const row = (e, avoid) => {
+    const i = ITEMS[e.id];
+    if (!i) return "";
+    const inf = e.qty === "∞";
+    const per = inf ? (i.stats || []).filter(x => x.stack === "Linear").map(x => `${x.add} ${x.stat}`).join(", ") : "";
+    const link = `href="${wikiUrl(i)}" target="_blank" rel="noopener" title="${i.desc.replace(/"/g, "&quot;")}"`;
+    return `<div class="row ${i.rarity}"><a ${link}><img src="img/items/${i.id}.png" alt="" loading="lazy"></a>
+      <div class="info"><a class="name" ${link}>${i.name}</a>
+        ${e.why ? `<div class="why">${e.why}</div>` : ""}${per ? `<div class="per">Mỗi cái: ${per}</div>` : ""}</div>
+      <div class="qty${inf ? " inf" : ""}">${avoid ? "✕" : e.qty || ""}</div></div>`;
+  };
+  function build(s, st) {
+    document.title = `RoR2 Build – ${st.name}`;
+    app.innerHTML = `<h1><a class="back" href="#/${s.id}">← ${s.name}</a>${st.name}</h1>
+      <p class="legend"><b>∞</b> = càng nhiều càng tốt (cộng dồn tuyến tính, không có trần). Rê chuột vào món để xem mô tả, bấm để mở Wiki.</p>
+      <p>${st.desc}</p>${st.skills ? `<p class="skills">${st.skills}</p>` : ""}
+      ${st.build.filter(g => g.items.length).map(g => `<section class="group ${g.group}">
+        <h2>${GROUPS[g.group][0]}</h2><p class="hint">${GROUPS[g.group][1]}</p>
+        ${g.items.map(e => row(e, g.group === "avoid")).join("")}</section>`).join("")}`;
+  }
+
   function route() {
-    const s = SURVIVORS.find(x => x.id === location.hash.slice(2));
-    s ? hero(s) : home();
+    const [sid, stid] = location.hash.slice(2).split("/");
+    const s = SURVIVORS.find(x => x.id === sid), st = s?.styles.find(x => x.id === stid && x.build);
+    st ? build(s, st) : s ? hero(s) : home();
     scrollTo(0, 0);
   }
   const load = f => fetch(f).then(r => { if (!r.ok) throw new Error(f + " " + r.status); return r.json(); });
