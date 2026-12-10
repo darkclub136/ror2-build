@@ -44,6 +44,10 @@ Thêm lối chơi: thêm 1 object vào `styles` của tướng đó. Tên skill 
 
 Ô đầu tiên trong `survivors` là `"id": "any"`, `"generic": true`: các build không theo tướng nào. Ô này dùng `icon` (đường dẫn ảnh riêng) thay vì `img/survivors/<id>.png`.
 
+Mỗi ô có thể có `note` (tuỳ chọn): lưu ý chung, hiện phía trên danh sách style. VD: Shaped Glass là món nhân sát thương, không phải chiến thuật riêng.
+
+Build chung chỉ chứa chiến thuật dùng được cho mọi tướng. Chiến thuật chỉ mạnh với vài tướng thì để ở tướng đó. VD build Đốt (Ignition Tank, Gasoline, Molotov 6-Pack) dành cho Artificer, vì cần tướng tự gây đốt.
+
 Skill mở khoá bằng thành tựu thì ghi "Mở khoá: thành tựu …" trong `desc`. Các skill mới (Sabotage, Laser Cyclone, Laser Cutter, Tectonic Blast, Proliferation, Cloying Breath) đến từ bản cập nhật miễn phí, không cần DLC.
 
 ## `data/items.json` (sinh tự động, không sửa tay)

@@ -28,6 +28,7 @@
   .style p { margin:0 0 8px; }
   .skills { font-size:13px; color:var(--muted); }
   .empty { color:var(--muted); }
+  .note { margin:0 0 14px; padding:10px 14px; border:1px dashed var(--line); border-radius:8px; color:var(--muted); font-size:14px; }
   .core { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
   .item { display:flex; align-items:center; gap:6px; padding:3px 8px 3px 3px; border:1px solid var(--r,#888); border-radius:6px; font-size:13px; background:#12151b; }
   .item img { width:28px; height:28px; }
@@ -68,7 +69,7 @@
 
   function hero(s) {
     document.title = `RoR2 Build – ${s.name}`;
-    app.innerHTML = `<h1><a class="back" href="#/">← Tướng</a>${s.name}${tags(s)}</h1>
+    app.innerHTML = `<h1><a class="back" href="#/">← Tướng</a>${s.name}${tags(s)}</h1>${s.note ? `<p class="note">${s.note}</p>` : ""}
       <div class="styles">${s.styles.length ? s.styles.map(st => `
         <div class="style"><h2>${st.name}</h2><p>${st.desc}</p>${st.skills ? `<div class="skills">${st.skills}</div>` : ""}${core(st)}</div>`).join("")
         : `<p class="empty">Đang cập nhật.</p>`}</div>`;

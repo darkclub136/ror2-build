@@ -51,22 +51,24 @@
           ]
         },
         {
-          "name": "Chảy máu",
-          "desc": "Tri-Tip Dagger gây chảy máu khi đánh trúng. Shatterspleen làm mọi đòn chí mạng gây chảy máu, và địch đang chảy máu nổ lan khi chết. Needletick là bản Void, nhưng sẽ làm biến mất Tri-Tip Dagger.",
+          "name": "Proc huyền thoại",
+          "desc": "Đồ đỏ tự dọn bầy, không cần tướng mạnh. Sentient Meat Hook có 20% mỗi đòn bắn móc vào tối đa 10 địch. Unstable Tesla Coil tự giật 3 địch mỗi 0,5 giây (tắt 10 giây rồi bật lại). 57 Leaf Clover tăng tỉ lệ của Meat Hook.",
           "core": [
-            "tri-tip-dagger",
-            "shatterspleen",
-            "lens-makers-glasses"
+            "sentient-meat-hook",
+            "unstable-tesla-coil",
+            "57-leaf-clover"
           ]
         },
         {
-          "name": "Chí mạng",
-          "desc": "Lens-Maker's Glasses đủ 10 cái là 100% chí mạng, rồi tăng sát thương chí mạng (Laser Scope), hồi máu (Harvester's Scythe) và tốc đánh (Predatory Instincts) khi chí mạng. Đừng lấy Lost Seer's Lenses (làm biến mất Lens-Maker's).",
+          "name": "Chí mạng + chảy máu",
+          "desc": "Lens-Maker's Glasses đủ 10 cái là 100% chí mạng. Shatterspleen làm mọi đòn chí mạng gây chảy máu, địch đang chảy máu nổ lan khi chết. Laser Scope tăng sát thương chí mạng, Harvester's Scythe hồi máu, Predatory Instincts tăng tốc đánh. Đừng lấy Lost Seer's Lenses (làm biến mất Lens-Maker's) hay Needletick (làm biến mất Tri-Tip Dagger).",
           "core": [
             "lens-makers-glasses",
+            "shatterspleen",
             "laser-scope",
             "harvesters-scythe",
-            "predatory-instincts"
+            "predatory-instincts",
+            "tri-tip-dagger"
           ]
         },
         {
@@ -79,22 +81,14 @@
           ]
         },
         {
-          "name": "Đốt",
-          "desc": "Ignition Tank tăng thêm 300% sát thương đốt. Gasoline đốt bầy quái khi giết, Molotov 6-Pack ném 6 bình gây đốt diện rộng. Hợp tướng tự gây đốt như Artificer.",
+          "name": "Dồn debuff (Death Mark)",
+          "desc": "Địch dính từ 4 hiệu ứng xấu khác loại thì nhận thêm 50% sát thương từ mọi nguồn. Mỗi món một loại: chảy máu (Tri-Tip Dagger), làm chậm (Chronobauble), giảm giáp (Symbiotic Scorpion, Shattering Justice). Đốt từ Gasoline hay Molten Perforator cũng tính. Hiệu ứng do đồng đội gây cũng tính, nên rất hợp chơi đội. Đừng lấy Tentabauble (làm biến mất Chronobauble).",
           "core": [
-            "ignition-tank",
-            "gasoline",
-            "molotov-6-pack"
-          ]
-        },
-        {
-          "name": "Pháo kính",
-          "desc": "Shaped Glass gấp đôi sát thương nhưng mất nửa máu: giết trước khi bị giết. Bù bằng chặn đòn (Tougher Times, không bị ảnh hưởng bởi may mắn) và cơ động để né.",
-          "core": [
-            "shaped-glass",
-            "tougher-times",
-            "hopoo-feather",
-            "wax-quail"
+            "death-mark",
+            "tri-tip-dagger",
+            "chronobauble",
+            "symbiotic-scorpion",
+            "shattering-justice"
           ]
         },
         {
@@ -129,488 +123,95 @@
             "aegis"
           ]
         }
-      ]
+      ],
+      "note": "Shaped Glass (Lunar) không phải chiến thuật riêng: gấp đôi sát thương nhưng mất nửa máu, ghép vào build nào cũng được. Chỉ nên lấy khi đã có cách tránh đòn, như Tougher Times, nhiều cú nhảy, hoặc tướng cơ động."
     },
     {
       "id": "commando",
       "name": "Commando",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/5/50/Commando.png/revision/latest/scale-to-width-down/128?cb=20200129200647",
-      "styles": [
-        {
-          "name": "Spam Phase Round",
-          "desc": "Backup Magazine thêm lượt Phase Round, Alien Head và Purity giảm hồi chiêu. Phase Round xuyên địch, mỗi lần xuyên mạnh thêm 40%, quét cả hàng quái.",
-          "skills": "Double Tap / Phase Round / Tactical Dive / Suppressive Fire",
-          "core": [
-            "backup-magazine",
-            "alien-head",
-            "purity",
-            "brainstalks"
-          ]
-        },
-        {
-          "name": "Bắn nhanh kích proc",
-          "desc": "Double Tap bắn liên tục, mỗi viên đều kích đồ. Suppressive Fire bắn nhiều viên hơn khi tốc đánh cao.",
-          "skills": "Double Tap / Phase Round / Tactical Slide / Suppressive Fire",
-          "core": [
-            "soldiers-syringe",
-            "ukulele",
-            "sticky-bomb",
-            "atg-missile-mk-1",
-            "molten-perforator"
-          ]
-        },
-        {
-          "name": "Spam Suppressive Fire",
-          "desc": "Suppressive Fire gây choáng, số viên tăng theo tốc đánh. Lysate Cell thêm lượt, giảm hồi chiêu để gần như luôn khoá được địch.",
-          "skills": "Double Tap / Phase Round / Tactical Dive / Suppressive Fire",
-          "core": [
-            "lysate-cell",
-            "alien-head",
-            "soldiers-syringe",
-            "ukulele"
-          ]
-        }
-      ]
+      "styles": []
     },
     {
       "id": "huntress",
       "name": "Huntress",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/6/6f/Huntress.png/revision/latest/scale-to-width-down/128?cb=20200129200650",
-      "styles": [
-        {
-          "name": "Flurry chí mạng",
-          "desc": "Flurry chí mạng thì bắn 6 mũi thay vì 3. Dồn chí mạng trước, rồi tăng sát thương chí mạng. Shatterspleen làm chí mạng gây chảy máu và nổ lan.",
-          "skills": "Flurry / Laser Glaive / Phase Blink / Ballista",
-          "core": [
-            "lens-makers-glasses",
-            "laser-scope",
-            "predatory-instincts",
-            "harvesters-scythe",
-            "shatterspleen"
-          ]
-        },
-        {
-          "name": "Thả diều proc",
-          "desc": "Strafe tự khoá mục tiêu và có Agile (bắn khi đang chạy), nên vừa chạy vừa kích đồ liên tục.",
-          "skills": "Strafe / Laser Glaive / Blink / Arrow Rain",
-          "core": [
-            "soldiers-syringe",
-            "ukulele",
-            "atg-missile-mk-1",
-            "sticky-bomb",
-            "energy-drink"
-          ]
-        },
-        {
-          "name": "Ballista hạ boss",
-          "desc": "Ballista bắn 3 phát 900%, phát đầu kích Band. Band hồi 10 giây, nên mạnh ở phát mở màn và đánh boss. Lysate Cell thêm lượt Ballista.",
-          "skills": "Strafe / Laser Glaive / Blink / Ballista",
-          "core": [
-            "kjaros-band",
-            "runalds-band",
-            "lysate-cell",
-            "laser-scope"
-          ]
-        }
-      ]
+      "styles": []
     },
     {
       "id": "bandit",
       "name": "Bandit",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/1/1f/Bandit.png/revision/latest?cb=20210326045945",
-      "styles": [
-        {
-          "name": "Đâm sau lưng chảy máu",
-          "desc": "Đòn từ sau lưng luôn chí mạng. Shatterspleen làm chí mạng gây chảy máu và địch nổ khi chết. Hardlight Afterburner thêm 2 Smoke Bomb để tàng hình vòng ra sau.",
-          "skills": "Burst / Serrated Dagger / Smoke Bomb / Lights Out",
-          "core": [
-            "shatterspleen",
-            "tri-tip-dagger",
-            "hardlight-afterburner",
-            "lens-makers-glasses"
-          ]
-        },
-        {
-          "name": "Lights Out reset",
-          "desc": "Kết liễu bằng Lights Out thì hồi toàn bộ skill. Dồn sát thương chí mạng để 1 phát chắc chết rồi xoay vòng liên tục. Lysate Cell thêm lượt.",
-          "skills": "Burst / Serrated Dagger / Smoke Bomb / Lights Out",
-          "core": [
-            "lens-makers-glasses",
-            "laser-scope",
-            "lysate-cell",
-            "ceremonial-dagger"
-          ]
-        },
-        {
-          "name": "Desperado cộng dồn",
-          "desc": "Mỗi lần kết liễu bằng Desperado được 1 token, mỗi token +10% sát thương Desperado. Phát 600% còn kích Band. Band hồi 10 giây, nên mạnh ở phát mở màn và đánh boss.",
-          "skills": "Blast / Serrated Shiv / Smoke Bomb / Desperado",
-          "core": [
-            "lens-makers-glasses",
-            "laser-scope",
-            "lysate-cell",
-            "kjaros-band"
-          ]
-        }
-      ]
+      "styles": []
     },
     {
       "id": "mul-t",
       "name": "MUL-T",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/6/6f/MUL-T.png/revision/latest/scale-to-width-down/128?cb=20200129200652",
-      "styles": [
-        {
-          "name": "Nailgun proc",
-          "desc": "Súng đinh bắn rất nhanh nên kích đồ liên tục. Retool đổi sang Rebar (xuyên 600%) khi cần bắn xa.",
-          "skills": "Auto-Nailgun + Rebar Puncher / Blast Canister / Transport Mode / Retool",
-          "core": [
-            "soldiers-syringe",
-            "ukulele",
-            "sticky-bomb",
-            "atg-missile-mk-1",
-            "molten-perforator"
-          ]
-        },
-        {
-          "name": "Power Mode pháo đài",
-          "desc": "Power Mode dùng cả 2 đòn cùng lúc: đinh kích proc, Rebar 600% kích Band. +100 giáp nhưng chậm 60%, nên cần trâu.",
-          "skills": "Auto-Nailgun + Rebar Puncher / Blast Canister / Transport Mode / Power Mode",
-          "core": [
-            "kjaros-band",
-            "runalds-band",
-            "repulsion-armor-plate",
-            "ukulele",
-            "bison-steak"
-          ]
-        },
-        {
-          "name": "Hai equipment",
-          "desc": "Retool cầm được 2 equipment cùng lúc. Fuel Cell thêm lượt và giảm hồi, Bottled Chaos kích thêm hiệu ứng equipment ngẫu nhiên.",
-          "skills": "Auto-Nailgun + Rebar Puncher / Blast Canister / Transport Mode / Retool",
-          "core": [
-            "fuel-cell",
-            "disposable-missile-launcher",
-            "pocket-icbm",
-            "bottled-chaos"
-          ]
-        }
-      ]
+      "styles": []
     },
     {
       "id": "engineer",
       "name": "Engineer",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/d/d8/Engineer.png/revision/latest/scale-to-width-down/128?cb=20200129200649",
-      "styles": [
-        {
-          "name": "Turret đứng thủ",
-          "desc": "Turret hưởng toàn bộ đồ của bạn và đứng yên, nên Bustling Fungus hồi máu cho turret liên tục. Đừng lấy Weeping Fungus (làm biến mất Bustling Fungus).",
-          "skills": "Bouncing Grenades / Pressure Mines / Bubble Shield / TR12 Gauss Auto-Turret",
-          "core": [
-            "bustling-fungus",
-            "soldiers-syringe",
-            "ukulele",
-            "sticky-bomb",
-            "atg-missile-mk-1"
-          ]
-        },
-        {
-          "name": "Turret di động trâu bò",
-          "desc": "Turret Carbonizer đi theo bạn và làm chậm địch. Turret cũng hưởng đồ tăng máu và giáp, nên bạn và turret đều trâu.",
-          "skills": "Bouncing Grenades / Spider Mines / Thermal Harpoons / TR58 Carbonizer Turret",
-          "core": [
-            "bison-steak",
-            "repulsion-armor-plate",
-            "titanic-knurl",
-            "ukulele"
-          ]
-        },
-        {
-          "name": "Laser Cutter + đội drone",
-          "desc": "Laser Cutter vừa gây sát thương vừa hồi máu cho turret và drone. Mở khoá: thành tựu Engineer: Mad Scientist.",
-          "skills": "Laser Cutter / Spider Mines / Bubble Shield / TR12 Gauss Auto-Turret",
-          "core": [
-            "spare-drone-parts",
-            "empathy-cores",
-            "queens-gland",
-            "defense-nucleus"
-          ]
-        }
-      ]
+      "styles": []
     },
     {
       "id": "artificer",
       "name": "Artificer",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/9/98/Artificer.png/revision/latest/scale-to-width-down/128?cb=20200129200643",
-      "styles": [
-        {
-          "name": "Đốt",
-          "desc": "Flame Bolt và Flamethrower gây đốt, Ignition Tank tăng thêm 300% sát thương đốt. Lysate Cell thêm lượt Flamethrower.",
-          "skills": "Flame Bolt / Charged Nano-Bomb / Snapfreeze / Flamethrower",
-          "core": [
-            "ignition-tank",
-            "gasoline",
-            "lysate-cell",
-            "alien-head"
-          ]
-        },
-        {
-          "name": "Nano-Bomb kích Band",
-          "desc": "Nano-Bomb tích đầy 2000% kích Band và gây choáng. Band hồi 10 giây, nên mạnh ở phát mở màn và đánh boss. Backup Magazine thêm lượt Nano-Bomb.",
-          "skills": "Plasma Bolt / Charged Nano-Bomb / Snapfreeze / Ion Surge",
-          "core": [
-            "kjaros-band",
-            "runalds-band",
-            "backup-magazine",
-            "alien-head"
-          ]
-        },
-        {
-          "name": "Spam Ion Surge",
-          "desc": "Ion Surge 800% vừa đánh vừa bay lên. Giảm hồi chiêu để gần như bay liên tục, né đòn trên không. Brainstalks: giết elite thì bay không giới hạn vài giây.",
-          "skills": "Flame Bolt / Charged Nano-Bomb / Snapfreeze / Ion Surge",
-          "core": [
-            "lysate-cell",
-            "alien-head",
-            "purity",
-            "brainstalks"
-          ]
-        }
-      ]
+      "styles": []
     },
     {
       "id": "mercenary",
       "name": "Mercenary",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/0/00/Mercenary.png/revision/latest/scale-to-width-down/128?cb=20200129200651",
-      "styles": [
-        {
-          "name": "Spam Eviscerate",
-          "desc": "Eviscerate chém liên tục và không bị đánh trúng trong lúc chém. Giảm hồi chiêu để gần như luôn bất tử. Light Flux Pauldron hợp ở đây vì Mercenary sống bằng skill.",
-          "skills": "Laser Sword / Whirlwind / Blinding Assault / Eviscerate",
-          "core": [
-            "alien-head",
-            "purity",
-            "lysate-cell",
-            "brainstalks",
-            "light-flux-pauldron"
-          ]
-        },
-        {
-          "name": "Focused Assault kích Band",
-          "desc": "Focused Assault lướt 700% kích Band và gây Expose. Band hồi 10 giây, nên mạnh ở phát mở màn và đánh boss. Hardlight Afterburner thêm 2 lượt lướt.",
-          "skills": "Laser Sword / Whirlwind / Focused Assault / Slicing Winds",
-          "core": [
-            "kjaros-band",
-            "runalds-band",
-            "hardlight-afterburner"
-          ]
-        },
-        {
-          "name": "Chém nhanh hồi máu",
-          "desc": "Laser Sword chém nhanh, chí mạng thì hồi máu (Harvester's Scythe) và tăng tốc đánh (Predatory Instincts).",
-          "skills": "Laser Sword / Rising Thunder / Blinding Assault / Eviscerate",
-          "core": [
-            "soldiers-syringe",
-            "lens-makers-glasses",
-            "harvesters-scythe",
-            "predatory-instincts",
-            "ukulele"
-          ]
-        }
-      ]
+      "styles": []
     },
     {
       "id": "rex",
       "name": "REX",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/7/74/REX.png/revision/latest?cb=20200129200652",
-      "styles": [
-        {
-          "name": "Hồi máu thành sát thương",
-          "desc": "Skill tốn máu rồi hồi lại liên tục. N'kuhana's Opinion biến lượng hồi máu thành đầu lâu gây sát thương, Rejuvenation Rack gấp đôi hồi máu.",
-          "skills": "DIRECTIVE: Inject / Seed Barrage / Bramble Volley / DIRECTIVE: Harvest",
-          "core": [
-            "nkuhanas-opinion",
-            "rejuvenation-rack",
-            "aegis",
-            "titanic-knurl"
-          ]
-        },
-        {
-          "name": "Spam Tangling Growth",
-          "desc": "Tangling Growth trói và hồi máu theo số địch trúng. Thêm lượt và giảm hồi chiêu để trói liên tục.",
-          "skills": "DIRECTIVE: Inject / DIRECTIVE: Drill / DIRECTIVE: Disperse / Tangling Growth",
-          "core": [
-            "lysate-cell",
-            "alien-head",
-            "purity",
-            "bison-steak"
-          ]
-        }
-      ]
+      "styles": []
     },
     {
       "id": "loader",
       "name": "Loader",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/2/25/Loader.png/revision/latest?cb=20200129235338",
-      "styles": [
-        {
-          "name": "Đấm kích Band",
-          "desc": "Thunder Gauntlet 2100% và Thunderslam 2000% kích Band rất mạnh. Band hồi 10 giây, nên mạnh ở phát mở màn và đánh boss. Hardlight Afterburner thêm 2 lượt đấm.",
-          "skills": "Knuckleboom / Spiked Fist / Thunder Gauntlet / Thunderslam",
-          "core": [
-            "kjaros-band",
-            "runalds-band",
-            "hardlight-afterburner",
-            "alien-head"
-          ]
-        },
-        {
-          "name": "Trâu bò barrier",
-          "desc": "Đánh trúng bằng găng là được giáp ảo (barrier). Aegis biến hồi máu tràn thành barrier, Topaz Brooch cho barrier khi giết.",
-          "skills": "Knuckleboom / Grapple Fist / Charged Gauntlet / M551 Pylon",
-          "core": [
-            "aegis",
-            "topaz-brooch",
-            "repulsion-armor-plate",
-            "bison-steak"
-          ]
-        }
-      ]
+      "styles": []
     },
     {
       "id": "acrid",
       "name": "Acrid",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/8/8e/Acrid.png/revision/latest?cb=20200129235326",
-      "styles": [
-        {
-          "name": "Blight tốc đánh",
-          "desc": "Blight cộng dồn theo số đòn, đánh càng nhanh càng nhiều tầng. Backup Magazine thêm lượt Ravenous Bite.",
-          "skills": "Blight / Vicious Wounds / Ravenous Bite / Frenzied Leap / Epidemic",
-          "core": [
-            "soldiers-syringe",
-            "predatory-instincts",
-            "lens-makers-glasses",
-            "backup-magazine"
-          ]
-        },
-        {
-          "name": "Spam Epidemic",
-          "desc": "Epidemic lây độc sang tối đa 20 mục tiêu. Thêm lượt và giảm hồi chiêu để cả bầy quái luôn trúng độc.",
-          "skills": "Poison / Vicious Wounds / Neurotoxin / Caustic Leap / Epidemic",
-          "core": [
-            "lysate-cell",
-            "alien-head",
-            "purity",
-            "brainstalks"
-          ]
-        }
-      ]
+      "styles": []
     },
     {
       "id": "captain",
       "name": "Captain",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/a/a9/Captain.png/revision/latest?cb=20200811155443",
-      "styles": [
-        {
-          "name": "Hack rương + đội drone",
-          "desc": "Beacon: Hacking đưa giá về $0, mua drone miễn phí. Spare Drone Parts làm drone mạnh hơn.",
-          "skills": "Vulcan Shotgun / Power Tazer / Orbital Probe / Beacon: Hacking + Beacon: Healing",
-          "core": [
-            "spare-drone-parts",
-            "empathy-cores",
-            "queens-gland",
-            "defense-nucleus"
-          ]
-        },
-        {
-          "name": "Spam equipment",
-          "desc": "Beacon: Resupply hồi equipment khi dùng. Fuel Cell thêm lượt, tên lửa bắn liên tục.",
-          "skills": "Vulcan Shotgun / Power Tazer / Orbital Probe / Beacon: Resupply + Beacon: Hacking",
-          "core": [
-            "fuel-cell",
-            "disposable-missile-launcher",
-            "pocket-icbm",
-            "bottled-chaos"
-          ]
-        },
-        {
-          "name": "Orbital Probe hạ boss",
-          "desc": "Mỗi Orbital Probe 1000%, phát đầu kích Band. Band hồi 10 giây, nên mạnh ở phát mở màn và đánh boss. Hardlight Afterburner thêm 2 lượt Probe.",
-          "skills": "Vulcan Shotgun / Power Tazer / Orbital Probe / Beacon: Healing + Beacon: Shocking",
-          "core": [
-            "kjaros-band",
-            "runalds-band",
-            "hardlight-afterburner",
-            "alien-head"
-          ]
-        }
-      ]
+      "styles": []
     },
     {
       "id": "railgunner",
       "name": "Railgunner",
       "dlc": "SotV",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/f/fe/Railgunner.png/revision/latest?cb=20220302014737",
-      "styles": [
-        {
-          "name": "M99 kích Band",
-          "desc": "Mỗi phát M99 1000% đều đủ kích Band. Band hồi 10 giây, nên mạnh ở phát mở màn và đánh boss. Tỉ lệ chí mạng được chuyển thành sát thương chí mạng, nên Lens-Maker's Glasses vẫn có lợi.",
-          "skills": "XQR Smart Round System / M99 Sniper / Concussion Device / Supercharge",
-          "core": [
-            "kjaros-band",
-            "runalds-band",
-            "laser-scope",
-            "lens-makers-glasses"
-          ]
-        },
-        {
-          "name": "HH44 bắn điểm yếu",
-          "desc": "HH44 bắn nhanh, bắn trúng điểm yếu là chí mạng: hồi máu (Harvester's Scythe) và tăng tốc đánh (Predatory Instincts). Cryocharge xuyên và đóng băng 2000%.",
-          "skills": "XQR Smart Round System / HH44 Marksman / Polar Field Device / Cryocharge",
-          "core": [
-            "laser-scope",
-            "lens-makers-glasses",
-            "harvesters-scythe",
-            "predatory-instincts"
-          ]
-        }
-      ]
+      "styles": []
     },
     {
       "id": "void-fiend",
       "name": "Void Fiend",
       "dlc": "SotV",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/5/5b/Void_Fiend.png/revision/latest?cb=20220302014710",
-      "styles": [
-        {
-          "name": "Spam Suppress",
-          "desc": "Suppress đổi Corruption lấy máu và ngược lại. Giảm hồi chiêu để chuyển dạng thường/corrupted chủ động hơn.",
-          "skills": "Drown / Flood / Trespass / Suppress",
-          "core": [
-            "alien-head",
-            "purity",
-            "lysate-cell"
-          ]
-        }
-      ]
+      "styles": []
     },
     {
       "id": "heretic",
       "name": "Heretic",
       "hidden": true,
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/8/81/Heretic.png/revision/latest?cb=20210326043605",
-      "styles": [
-        {
-          "name": "Đủ 4 món Heresy",
-          "desc": "Không chọn được ở sảnh: cầm đủ 4 món Heresy cùng lúc trong 1 lượt chơi thì biến thành Heretic. Máu tự giảm theo thời gian.",
-          "skills": "Hungering Gaze / Slicing Maelstrom / Shadowfade / Ruin",
-          "core": [
-            "visions-of-heresy",
-            "hooks-of-heresy",
-            "strides-of-heresy",
-            "essence-of-heresy"
-          ]
-        }
-      ]
+      "styles": []
     }
   ]
 }
