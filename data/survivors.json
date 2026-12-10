@@ -1,24 +1,53 @@
 {
   "survivors": [
     {
+      "id": "any",
+      "name": "Build chung",
+      "generic": true,
+      "icon": "img/items/57-leaf-clover.png",
+      "styles": [
+        {
+          "name": "Kích hoạt khi đánh trúng (Proc)",
+          "desc": "Đồ kích hoạt khi đánh trúng, hợp tướng bắn nhanh. Chi tiết: đang cập nhật."
+        },
+        {
+          "name": "Chí mạng (Crit)",
+          "desc": "Lên đủ tỉ lệ chí mạng rồi tăng sát thương chí mạng. Chi tiết: đang cập nhật."
+        },
+        {
+          "name": "Trâu bò (Tank)",
+          "desc": "Máu, giáp, hồi máu để sống sót khi loop lâu. Chi tiết: đang cập nhật."
+        },
+        {
+          "name": "Cơ động",
+          "desc": "Tốc chạy và nhảy để né đòn. Chi tiết: đang cập nhật."
+        }
+      ]
+    },
+    {
       "id": "commando",
       "name": "Commando",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/5/50/Commando.png/revision/latest/scale-to-width-down/128?cb=20200129200647",
       "styles": [
         {
-          "name": "Phase Round cổ điển",
-          "desc": "Bắn liên tục, kích hoạt hiệu ứng đồ đều. Phase Round xuyên địch và địa hình.",
+          "name": "Phase Round xuyên",
+          "desc": "Bắn liên tục để kích hoạt hiệu ứng đồ. Phase Round xuyên địch, mỗi lần xuyên mạnh thêm 40%. Suppressive Fire gây choáng, số đạn tăng theo tốc đánh.",
           "skills": "Double Tap / Phase Round / Tactical Dive / Suppressive Fire"
         },
         {
-          "name": "Áp sát",
-          "desc": "Lao vào gần, dùng Phase Blast như shotgun, Tactical Slide để vừa trượt vừa bắn.",
+          "name": "Shotgun áp sát",
+          "desc": "Phase Blast bắn 2 phát tầm gần, tổng 8x200%. Tactical Slide vừa trượt vừa bắn.",
           "skills": "Double Tap / Phase Blast / Tactical Slide / Suppressive Fire"
         },
         {
           "name": "Lựu đạn dọn bầy",
-          "desc": "Frag Grenade hồi nhanh, nổ diện rộng để dọn quái đông.",
+          "desc": "Frag Grenade nổ 700%, giữ được 2 quả, dọn quái đông.",
           "skills": "Double Tap / Phase Round / Tactical Dive / Frag Grenade"
+        },
+        {
+          "name": "Bom gài Sabotage",
+          "desc": "Ném 3 quả bom bám vào bề mặt, bị đánh trúng thì giật địch 400%. Mở khoá: thành tựu Commando: Retribution.",
+          "skills": "Double Tap / Phase Round / Tactical Slide / Sabotage"
         }
       ]
     },
@@ -29,13 +58,18 @@
       "styles": [
         {
           "name": "Thả diều",
-          "desc": "Strafe tự khoá mục tiêu, vừa chạy vừa bắn. Arrow Rain giữ chân bầy quái.",
+          "desc": "Strafe tự khoá mục tiêu, vừa chạy vừa bắn. Arrow Rain làm chậm và gây sát thương theo vùng.",
           "skills": "Strafe / Laser Glaive / Blink / Arrow Rain"
         },
         {
-          "name": "Bắn tỉa boss",
-          "desc": "Flurry bắn nhiều mũi khi chí mạng, Ballista dồn sát thương lớn lên boss.",
+          "name": "Flurry chí mạng",
+          "desc": "Flurry bắn 3 mũi, chí mạng thì thành 6. Ballista bắn 3x900% lên boss.",
           "skills": "Flurry / Laser Glaive / Phase Blink / Ballista"
+        },
+        {
+          "name": "Laser Cyclone",
+          "desc": "Ném glaive xoay, bắt lại rồi bấm tiếp để tung hứng, mỗi lần tăng thêm 600%. Mở khoá: thành tựu Huntress: Tomb Raider.",
+          "skills": "Strafe / Laser Cyclone / Phase Blink / Arrow Rain"
         }
       ]
     },
@@ -51,8 +85,13 @@
         },
         {
           "name": "Desperado cộng dồn",
-          "desc": "Mỗi lần kết liễu bằng Desperado làm phát bắn sau mạnh hơn.",
+          "desc": "Mỗi lần kết liễu bằng Desperado được 1 token, mỗi token +10% sát thương Desperado.",
           "skills": "Blast / Serrated Shiv / Smoke Bomb / Desperado"
+        },
+        {
+          "name": "Đâm sau lưng",
+          "desc": "Đòn từ sau lưng luôn chí mạng, Serrated Dagger chí mạng gây chảy máu. Smoke Bomb tàng hình để vòng ra sau.",
+          "skills": "Burst / Serrated Dagger / Smoke Bomb / Lights Out"
         }
       ]
     },
@@ -63,13 +102,18 @@
       "styles": [
         {
           "name": "Nailgun + Rebar",
-          "desc": "Retool đổi qua lại giữa súng đinh (kích hoạt đồ nhiều) và Rebar (bắn xuyên tầm xa).",
+          "desc": "Retool đổi qua lại giữa súng đinh (kích hoạt đồ nhiều) và Rebar (xuyên 600%). Cầm được 2 equipment.",
           "skills": "Auto-Nailgun + Rebar Puncher / Blast Canister / Transport Mode / Retool"
         },
         {
+          "name": "Power Mode pháo đài",
+          "desc": "Dùng cả 2 đòn đánh cùng lúc, +100 giáp nhưng -60% tốc chạy. Đứng một chỗ xả đạn.",
+          "skills": "Auto-Nailgun + Scrap Launcher / Blast Canister / Transport Mode / Power Mode"
+        },
+        {
           "name": "Cưa cận chiến",
-          "desc": "Trâu bò, áp sát cưa liên tục, Transport Mode để lao vào và thoát ra.",
-          "skills": "Power-Saw + Scrap Launcher / Blast Canister / Transport Mode / Retool"
+          "desc": "Power-Saw 1000% mỗi giây ở tầm gần. Transport Mode lao vào với +200 giáp.",
+          "skills": "Power-Saw + Rebar Puncher / Blast Canister / Transport Mode / Retool"
         }
       ]
     },
@@ -80,13 +124,18 @@
       "styles": [
         {
           "name": "Turret đứng thủ",
-          "desc": "Turret được hưởng đồ của bạn. Đặt chỗ hiểm, đứng giữ trận.",
+          "desc": "Turret được hưởng toàn bộ đồ của bạn. Đặt 2 turret và Bubble Shield để chặn sát thương.",
           "skills": "Bouncing Grenades / Pressure Mines / Bubble Shield / TR12 Gauss Auto-Turret"
         },
         {
           "name": "Turret di động",
-          "desc": "Turret Carbonizer đi theo bạn, hợp lối đánh di chuyển liên tục.",
+          "desc": "Turret Carbonizer đi theo bạn và làm chậm địch. Thermal Harpoons khoá mục tiêu bắn 500%.",
           "skills": "Bouncing Grenades / Spider Mines / Thermal Harpoons / TR58 Carbonizer Turret"
+        },
+        {
+          "name": "Laser Cutter sửa máy",
+          "desc": "Laser vừa gây sát thương vừa hồi máu cho turret và drone. Mở khoá: thành tựu Engineer: Mad Scientist.",
+          "skills": "Laser Cutter / Spider Mines / Bubble Shield / TR12 Gauss Auto-Turret"
         }
       ]
     },
@@ -97,13 +146,23 @@
       "styles": [
         {
           "name": "Ion Surge bay lượn",
-          "desc": "Ion Surge vừa gây sát thương vừa đưa bạn lên cao, né đòn tốt.",
+          "desc": "Ion Surge bay vọt lên, gây 800% và choáng. Kết hợp ENV Suit để lơ lửng, né đòn tốt.",
           "skills": "Flame Bolt / Charged Nano-Bomb / Snapfreeze / Ion Surge"
         },
         {
           "name": "Flamethrower",
-          "desc": "Đốt liên tục ở tầm gần, dồn sát thương rất lớn lên mục tiêu đứng yên.",
+          "desc": "Đốt mọi địch phía trước, tổng 2000%. Mạnh với mục tiêu đứng yên.",
           "skills": "Flame Bolt / Charged Nano-Bomb / Snapfreeze / Flamethrower"
+        },
+        {
+          "name": "Đóng băng khống chế",
+          "desc": "Nano-Spear xuyên và đóng băng, Snapfreeze tạo tường băng. Plasma Bolt nổ diện nhỏ.",
+          "skills": "Plasma Bolt / Cast Nano-Spear / Snapfreeze / Ion Surge"
+        },
+        {
+          "name": "Tectonic Blast",
+          "desc": "Bắn chùm mảnh 8x100% và phủ dầu lên địch. Mở khoá: thành tựu Artificer: One Giant Leap.",
+          "skills": "Flame Bolt / Charged Nano-Bomb / Tectonic Blast / Flamethrower"
         }
       ]
     },
@@ -114,13 +173,18 @@
       "styles": [
         {
           "name": "Eviscerate bất tử",
-          "desc": "Lướt liên tục, dùng Eviscerate để không bị đánh trúng trong lúc chém.",
+          "desc": "Blinding Assault lướt tối đa 3 lần khi trúng địch. Eviscerate chém liên tục, không bị đánh trúng trong lúc chém.",
           "skills": "Laser Sword / Whirlwind / Blinding Assault / Eviscerate"
         },
         {
-          "name": "Focused Assault",
-          "desc": "Tụ lực lướt xa, Slicing Winds đánh được từ tầm trung.",
-          "skills": "Laser Sword / Rising Thunder / Focused Assault / Slicing Winds"
+          "name": "Expose dồn sát thương",
+          "desc": "Focused Assault lướt 700% và gây Expose, Slicing Winds đánh được từ tầm trung và cũng gây Expose.",
+          "skills": "Laser Sword / Whirlwind / Focused Assault / Slicing Winds"
+        },
+        {
+          "name": "Chém trên không",
+          "desc": "Rising Thunder hất lên trời 550%, Whirlwind trên không chém dọc. Nhảy 2 lần để ở trên không lâu.",
+          "skills": "Laser Sword / Rising Thunder / Blinding Assault / Eviscerate"
         }
       ]
     },
@@ -131,13 +195,18 @@
       "styles": [
         {
           "name": "Tiêu chuẩn",
-          "desc": "Đánh tầm xa, kỹ năng tốn máu nên cần nguồn hồi máu ổn định.",
+          "desc": "Inject hồi máu theo sát thương, Disperse làm yếu địch. Tangling Growth tốn 25% máu nhưng trói và hồi máu.",
           "skills": "DIRECTIVE: Inject / DIRECTIVE: Drill / DIRECTIVE: Disperse / Tangling Growth"
         },
         {
-          "name": "Hồi máu liên tục",
-          "desc": "Đổi máu lấy sát thương rồi hồi lại bằng quả từ DIRECTIVE: Harvest.",
+          "name": "Đổi máu lấy sát thương",
+          "desc": "Seed Barrage và Bramble Volley tốn máu để gây sát thương lớn. DIRECTIVE: Harvest rơi quả hồi 25% máu.",
           "skills": "DIRECTIVE: Inject / Seed Barrage / Bramble Volley / DIRECTIVE: Harvest"
+        },
+        {
+          "name": "Proliferation",
+          "desc": "Đặt hoa bắn 200%, dùng lại Utility để dịch chuyển tới hoa và hồi 20% máu. Mở khoá: thành tựu REX: Invasive Growth.",
+          "skills": "DIRECTIVE: Inject / DIRECTIVE: Drill / Proliferation / Tangling Growth"
         }
       ]
     },
@@ -148,12 +217,12 @@
       "styles": [
         {
           "name": "Grapple bay nhảy",
-          "desc": "Móc kéo để bay quanh bản đồ, đấm tích lực lấy tốc độ làm sát thương.",
+          "desc": "Móc kéo để bay quanh bản đồ, đấm tích lực xuyên địch 600%–2700%. Pylon giật 6 địch và móc vào được.",
           "skills": "Knuckleboom / Grapple Fist / Charged Gauntlet / M551 Pylon"
         },
         {
           "name": "Thunderslam",
-          "desc": "Nhảy lên rồi đập xuống, sát thương diện rộng.",
+          "desc": "Spiked Fist kéo địch nhỏ lại gần. Thunder Gauntlet 2100% một mục tiêu, Thunderslam đập xuống 2000%.",
           "skills": "Knuckleboom / Spiked Fist / Thunder Gauntlet / Thunderslam"
         }
       ]
@@ -165,13 +234,18 @@
       "styles": [
         {
           "name": "Poison",
-          "desc": "Độc gây sát thương theo % máu, mạnh với quái và boss nhiều máu.",
+          "desc": "Độc gây sát thương theo thời gian, mạnh với địch nhiều máu. Epidemic lây sang tối đa 20 mục tiêu.",
           "skills": "Poison / Vicious Wounds / Neurotoxin / Caustic Leap / Epidemic"
         },
         {
           "name": "Blight cộng dồn",
-          "desc": "Blight cộng dồn theo số đòn, hợp với tốc đánh cao.",
+          "desc": "Blight cộng dồn theo số đòn, hợp với tốc đánh cao. Frenzied Leap giảm 2 giây hồi chiêu mỗi địch trúng.",
           "skills": "Blight / Vicious Wounds / Ravenous Bite / Frenzied Leap / Epidemic"
+        },
+        {
+          "name": "Cloying Breath",
+          "desc": "Phun đám mây độc 240% mỗi giây, đứng giữ vùng. Mở khoá: thành tựu Acrid: Miracle.",
+          "skills": "Blight / Vicious Wounds / Neurotoxin / Caustic Leap / Cloying Breath"
         }
       ]
     },
@@ -181,13 +255,13 @@
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/a/a9/Captain.png/revision/latest?cb=20200811155443",
       "styles": [
         {
-          "name": "Hồi máu + Choáng",
-          "desc": "Beacon hồi máu và gây choáng, giữ vị trí an toàn cho cả đội.",
+          "name": "Hồi máu + choáng",
+          "desc": "Beacon hồi 10% máu mỗi giây và gây choáng định kỳ, giữ vị trí an toàn cho cả đội.",
           "skills": "Vulcan Shotgun / Power Tazer / Orbital Probe / Beacon: Healing + Beacon: Shocking"
         },
         {
           "name": "Hack rương",
-          "desc": "Beacon: Hacking mở rương miễn phí, lấy đồ nhanh đầu game.",
+          "desc": "Beacon: Hacking đưa giá rương về $0, Resupply hồi equipment. DIABLO 40.000% sau 20 giây, trúng cả đồng đội.",
           "skills": "Vulcan Shotgun / Power Tazer / OGM-72 'DIABLO' Strike / Beacon: Hacking + Beacon: Resupply"
         }
       ]
@@ -200,12 +274,12 @@
       "styles": [
         {
           "name": "M99 bắn tỉa",
-          "desc": "Mỗi phát bắn trúng điểm yếu là chí mạng, Supercharge một phát cực mạnh lên boss.",
+          "desc": "Tỉ lệ chí mạng chuyển thành sát thương chí mạng. Bắn điểm yếu, Supercharge 4000% rồi khoá vũ khí 5 giây.",
           "skills": "XQR Smart Round System / M99 Sniper / Concussion Device / Supercharge"
         },
         {
           "name": "HH44 + Cryocharge",
-          "desc": "Ngắm nhanh hơn, đóng băng mục tiêu, dễ chơi hơn khi quái đông.",
+          "desc": "Ngắm nhanh hơn, Cryocharge xuyên và đóng băng 2000%. Polar Field làm chậm địch và đạn.",
           "skills": "XQR Smart Round System / HH44 Marksman / Polar Field Device / Cryocharge"
         }
       ]
@@ -218,7 +292,7 @@
       "styles": [
         {
           "name": "Quản lý Corruption",
-          "desc": "Đầy thanh Corruption thì kỹ năng chuyển sang dạng mạnh hơn. Suppress để quay về dạng thường.",
+          "desc": "Đầy thanh Corruption thì kỹ năng chuyển sang dạng mạnh hơn. Suppress đổi 25% Corruption lấy 25% máu.",
           "skills": "Drown / Flood / Trespass / Suppress"
         }
       ]

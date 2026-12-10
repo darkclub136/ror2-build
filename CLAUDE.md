@@ -31,7 +31,11 @@ Site tĩnh tra cứu lối chơi Risk of Rain 2, đẩy lên GitHub Pages (nhán
 }
 ```
 
-Thêm lối chơi: thêm 1 object vào `styles` của tướng đó.
+Thêm lối chơi: thêm 1 object vào `styles` của tướng đó. Tên skill phải khớp đúng tên trên wiki (`Module:Skills/Data`) của tướng đó. `skills` có thể bỏ trống.
+
+Ô đầu tiên trong `survivors` là `"id": "any"`, `"generic": true`: các build không theo tướng nào. Ô này dùng `icon` (đường dẫn ảnh riêng) thay vì `img/survivors/<id>.png`.
+
+Skill mở khoá bằng thành tựu thì ghi "Mở khoá: thành tựu …" trong `desc`. Các skill mới (Sabotage, Laser Cyclone, Laser Cutter, Tectonic Blast, Proliferation, Cloying Breath) đến từ bản cập nhật miễn phí, không cần DLC.
 
 ## `data/items.json` (sinh tự động, không sửa tay)
 
