@@ -31,18 +31,19 @@
 </head>
 <body>
 <main id="app"></main>
-<script src="data.js"></script>
 <script>
+  // Toàn bộ dữ liệu nằm trong data/survivors.json. Ảnh tướng: img/survivors/<id>.png.
+  let SURVIVORS = [];
   const app = document.getElementById("app");
   const initials = n => n.split(/[\s-]+/).map(w => w[0]).join("").slice(0, 2);
-  const icon = s => `<div class="icon"><img src="${s.icon}" alt="" referrerpolicy="no-referrer" loading="lazy" data-n="${initials(s.name)}"></div>`;
+  const icon = s => `<div class="icon"><img src="img/survivors/${s.id}.png" alt="" referrerpolicy="no-referrer" data-wiki="${s.iconUrl || ""}" data-n="${initials(s.name)}"></div>`;
   const tags = s => (s.dlc ? `<span class="tag ${s.dlc}">${s.dlc}</span>` : "") + (s.hidden ? `<span class="tag">Ẩn</span>` : "");
 
-  // Wiki CDN hay chặn tạm khi tải nhiều ảnh: thử lại 1 lần, vẫn lỗi thì hiện chữ viết tắt.
+  // Thiếu ảnh local thì lấy ảnh Wiki, vẫn lỗi thì hiện chữ viết tắt.
   document.addEventListener("error", e => {
     const img = e.target;
     if (img.tagName !== "IMG") return;
-    if (!img.dataset.retry) { img.dataset.retry = 1; setTimeout(() => img.src += "&r=1", 800); return; }
+    if (img.dataset.wiki) { img.src = img.dataset.wiki; img.dataset.wiki = ""; return; }
     img.parentElement.textContent = img.dataset.n;
   }, true);
 
@@ -66,8 +67,10 @@
     s ? hero(s) : home();
     scrollTo(0, 0);
   }
-  addEventListener("hashchange", route);
-  route();
+  fetch("data/survivors.json")
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => { SURVIVORS = d.survivors; addEventListener("hashchange", route); route(); })
+    .catch(err => { app.innerHTML = `<p class="empty">Không tải được dữ liệu (${err.message}). Mở qua web server, không mở trực tiếp file.</p>`; });
 </script>
 </body>
 </html>
