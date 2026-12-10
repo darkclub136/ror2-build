@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoR2 Build</title>
+<style>
+  :root { --bg:#0f1115; --card:#181b22; --line:#2a2f3a; --text:#e6e8ee; --muted:#9aa3b2; --accent:#f2c14e; --void:#b57cf0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:20px 16px 48px; }
+  h1 { font-size:22px; margin:0 0 16px; display:flex; align-items:center; gap:12px; }
+  a { color:inherit; text-decoration:none; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(130px,1fr)); gap:12px; }
+  .hero { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 8px; text-align:center; }
+  .hero:hover, .hero:focus-visible { border-color:var(--accent); outline:none; }
+  .icon { width:72px; height:72px; margin:0 auto 8px; border-radius:8px; background:#222733; display:grid; place-items:center; overflow:hidden; font-weight:700; color:var(--muted); }
+  .icon img { width:100%; height:100%; object-fit:contain; }
+  .tag { display:inline-block; font-size:11px; padding:1px 6px; border-radius:4px; border:1px solid var(--line); color:var(--muted); margin-left:4px; vertical-align:middle; }
+  .tag.SotV { color:var(--void); border-color:var(--void); }
+  .count { font-size:12px; color:var(--muted); }
+  .back { font-size:14px; color:var(--muted); border:1px solid var(--line); border-radius:6px; padding:4px 10px; }
+  .back:hover { color:var(--text); }
+  .styles { display:grid; gap:12px; }
+  .style { background:var(--card); border:1px solid var(--line); border-left:3px solid var(--accent); border-radius:10px; padding:14px 16px; }
+  .style h2 { font-size:17px; margin:0 0 4px; }
+  .style p { margin:0 0 8px; }
+  .skills { font-size:13px; color:var(--muted); }
+  .empty { color:var(--muted); }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="data.js"></script>
+<script>
+  const app = document.getElementById("app");
+  const initials = n => n.split(/[\s-]+/).map(w => w[0]).join("").slice(0, 2);
+  const icon = s => `<div class="icon"><img src="${s.icon}" alt="" referrerpolicy="no-referrer" loading="lazy" data-n="${initials(s.name)}"></div>`;
+  const tags = s => (s.dlc ? `<span class="tag ${s.dlc}">${s.dlc}</span>` : "") + (s.hidden ? `<span class="tag">Ẩn</span>` : "");
+
+  // Wiki CDN hay chặn tạm khi tải nhiều ảnh: thử lại 1 lần, vẫn lỗi thì hiện chữ viết tắt.
+  document.addEventListener("error", e => {
+    const img = e.target;
+    if (img.tagName !== "IMG") return;
+    if (!img.dataset.retry) { img.dataset.retry = 1; setTimeout(() => img.src += "&r=1", 800); return; }
+    img.parentElement.textContent = img.dataset.n;
+  }, true);
+
+  function home() {
+    document.title = "RoR2 Build – Chọn tướng";
+    app.innerHTML = `<h1>Chọn tướng</h1><div class="grid">${SURVIVORS.map(s => `
+      <a class="hero" href="#/${s.id}">${icon(s)}<div>${s.name}${tags(s)}</div>
+        <div class="count">${s.styles.length ? s.styles.length + " lối chơi" : "Đang cập nhật"}</div></a>`).join("")}</div>`;
+  }
+
+  function hero(s) {
+    document.title = `RoR2 Build – ${s.name}`;
+    app.innerHTML = `<h1><a class="back" href="#/">← Tướng</a>${s.name}${tags(s)}</h1>
+      <div class="styles">${s.styles.length ? s.styles.map(st => `
+        <div class="style"><h2>${st.name}</h2><p>${st.desc}</p><div class="skills">${st.skills}</div></div>`).join("")
+        : `<p class="empty">Đang cập nhật.</p>`}</div>`;
+  }
+
+  function route() {
+    const s = SURVIVORS.find(x => x.id === location.hash.slice(2));
+    s ? hero(s) : home();
+    scrollTo(0, 0);
+  }
+  addEventListener("hashchange", route);
+  route();
+</script>
+</body>
+</html>
