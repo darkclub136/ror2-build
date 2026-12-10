@@ -8,7 +8,7 @@
       "styles": [
         {
           "name": "Spam tên lửa / equipment",
-          "desc": "Gesture of the Drowned bắt equipment tự kích hoạt liên tục, Fuel Cell thêm lượt và giảm hồi. Mỗi lần bắn ra cả bầy tên lửa. Tránh equipment cần chọn thời điểm như Preon Accumulator.",
+          "desc": "Gesture of the Drowned bắt equipment tự kích liên tục, Fuel Cell thêm lượt và giảm hồi, Pocket I.C.B.M. mỗi lần bắn thêm 2 tên lửa, Bottled Chaos kích thêm hiệu ứng equipment ngẫu nhiên. Đừng lấy Lysate Cell (làm biến mất Fuel Cell). Tránh equipment cần chọn thời điểm như Preon Accumulator.",
           "core": [
             "gesture-of-the-drowned",
             "fuel-cell",
@@ -19,18 +19,17 @@
         },
         {
           "name": "Spam skill (giảm hồi chiêu)",
-          "desc": "Dồn giảm hồi chiêu để bấm skill mạnh liên tục. Brainstalks: giết elite thì skill không hồi chiêu vài giây. Bandolier: giết có thể rơi hộp đạn hồi toàn bộ skill.",
+          "desc": "Dồn giảm hồi chiêu để bấm skill mạnh liên tục. Purity giảm thẳng 2 giây nhưng làm xui, nên đừng đi chung đồ dựa vào tỉ lệ. Light Flux Pauldron giảm 50% hồi chiêu nhưng giảm 50% tốc đánh, hợp tướng sống bằng skill (Mercenary, Artificer), không hợp tướng bắn thường.",
           "core": [
             "alien-head",
             "purity",
             "light-flux-pauldron",
-            "brainstalks",
-            "bandolier"
+            "brainstalks"
           ]
         },
         {
           "name": "Nổ dây chuyền khi giết",
-          "desc": "Mỗi con chết gây nổ, cột lửa, dao bay sang con khác. Dọn bầy quái cực nhanh.",
+          "desc": "Mỗi con chết gây nổ, cột lửa, dao bay sang con khác, dọn bầy quái cực nhanh. Đừng lấy Voidsent Flame (làm biến mất Will-o'-the-wisp).",
           "core": [
             "will-o-the-wisp",
             "gasoline",
@@ -41,7 +40,7 @@
         },
         {
           "name": "Kích hiệu ứng khi đánh trúng (proc)",
-          "desc": "Đánh càng nhanh càng kích nhiều sét, bom, tên lửa. 57 Leaf Clover tăng may mắn cho mọi tỉ lệ.",
+          "desc": "Đánh càng nhanh càng kích nhiều sét, bom, tên lửa. 57 Leaf Clover tăng may mắn cho mọi tỉ lệ. Tránh Purity (làm xui).",
           "core": [
             "soldiers-syringe",
             "ukulele",
@@ -52,18 +51,17 @@
           ]
         },
         {
-          "name": "Chảy máu / Collapse",
-          "desc": "Tri-Tip Dagger gây chảy máu, Shatterspleen làm đòn chí mạng gây chảy máu và địch nổ khi chết. Needletick là bản Void của Tri-Tip Dagger.",
+          "name": "Chảy máu",
+          "desc": "Tri-Tip Dagger gây chảy máu khi đánh trúng. Shatterspleen làm mọi đòn chí mạng gây chảy máu, và địch đang chảy máu nổ lan khi chết. Needletick là bản Void, nhưng sẽ làm biến mất Tri-Tip Dagger.",
           "core": [
             "tri-tip-dagger",
             "shatterspleen",
-            "needletick",
             "lens-makers-glasses"
           ]
         },
         {
           "name": "Chí mạng",
-          "desc": "Lens-Maker's Glasses đủ 10 cái là 100% chí mạng, sau đó tăng sát thương chí mạng và hồi máu khi chí mạng.",
+          "desc": "Lens-Maker's Glasses đủ 10 cái là 100% chí mạng, rồi tăng sát thương chí mạng (Laser Scope), hồi máu (Harvester's Scythe) và tốc đánh (Predatory Instincts) khi chí mạng. Đừng lấy Lost Seer's Lenses (làm biến mất Lens-Maker's).",
           "core": [
             "lens-makers-glasses",
             "laser-scope",
@@ -73,46 +71,45 @@
         },
         {
           "name": "Đòn nặng kích Band",
-          "desc": "Band chỉ kích khi 1 đòn gây trên 400% sát thương. Hợp tướng có skill đánh nặng như Railgunner, Loader, MUL-T.",
+          "desc": "Band kích khi 1 đòn gây trên 400% sát thương. Band hồi 10 giây, nên mạnh ở phát mở màn và đánh boss. Hợp skill đánh nặng: Railgunner, Loader, Ballista, Orbital Probe. Chọn Kjaro + Runald hoặc Singularity Band, không lấy cả hai.",
           "core": [
             "kjaros-band",
             "runalds-band",
-            "singularity-band",
-            "alien-head"
+            "lens-makers-glasses"
           ]
         },
         {
           "name": "Đốt",
-          "desc": "Ignition Tank tăng mạnh sát thương đốt. Gasoline đốt bầy quái khi giết, Kjaro's Band thêm lốc lửa.",
+          "desc": "Ignition Tank tăng thêm 300% sát thương đốt. Gasoline đốt bầy quái khi giết, Molotov 6-Pack ném 6 bình gây đốt diện rộng. Hợp tướng tự gây đốt như Artificer.",
           "core": [
             "ignition-tank",
             "gasoline",
-            "kjaros-band",
-            "will-o-the-wisp"
+            "molotov-6-pack"
           ]
         },
         {
           "name": "Pháo kính",
-          "desc": "Shaped Glass gấp đôi sát thương nhưng mất nửa máu. Giết trước khi bị giết.",
+          "desc": "Shaped Glass gấp đôi sát thương nhưng mất nửa máu: giết trước khi bị giết. Bù bằng chặn đòn (Tougher Times, không bị ảnh hưởng bởi may mắn) và cơ động để né.",
           "core": [
             "shaped-glass",
-            "lens-makers-glasses",
+            "tougher-times",
             "hopoo-feather",
-            "energy-drink"
+            "wax-quail"
           ]
         },
         {
           "name": "Khiên Transcendence",
-          "desc": "Transcendence đổi gần hết máu thành khiên tự hồi. Plasma Shrimp bắn tên lửa khi còn khiên.",
+          "desc": "Transcendence đổi gần hết máu thành khiên tự hồi, mọi món tăng máu thành tăng khiên. Plasma Shrimp bắn tên lửa mỗi đòn khi còn khiên, nên gần như luôn kích.",
           "core": [
             "transcendence",
             "personal-shield-generator",
-            "plasma-shrimp"
+            "plasma-shrimp",
+            "bison-steak"
           ]
         },
         {
           "name": "Đội quân lính / drone",
-          "desc": "Để lính và drone đánh thay. Spare Drone Parts tăng tốc đánh và giảm hồi chiêu cho drone.",
+          "desc": "Để lính và drone đánh thay. Spare Drone Parts tăng tốc đánh, giảm hồi chiêu và cho drone bắn tên lửa. Đừng lấy Newly Hatched Zoea: nó làm biến mất mọi món vàng (boss).",
           "core": [
             "spare-drone-parts",
             "empathy-cores",
@@ -123,7 +120,7 @@
         },
         {
           "name": "Trâu bò hồi máu",
-          "desc": "Nhiều máu, giảm sát thương nhận vào, hồi máu tràn thành giáp ảo (barrier).",
+          "desc": "Nhiều máu, trừ thẳng sát thương mỗi đòn, hồi máu mạnh. Hồi tràn máu thành giáp ảo nhờ Aegis.",
           "core": [
             "bison-steak",
             "repulsion-armor-plate",
@@ -141,7 +138,7 @@
       "styles": [
         {
           "name": "Spam Phase Round",
-          "desc": "Backup Magazine thêm lượt Phase Round, Alien Head và Purity giảm hồi chiêu. Phase Round xuyên địch, mỗi lần xuyên mạnh thêm 40%.",
+          "desc": "Backup Magazine thêm lượt Phase Round, Alien Head và Purity giảm hồi chiêu. Phase Round xuyên địch, mỗi lần xuyên mạnh thêm 40%, quét cả hàng quái.",
           "skills": "Double Tap / Phase Round / Tactical Dive / Suppressive Fire",
           "core": [
             "backup-magazine",
@@ -152,7 +149,7 @@
         },
         {
           "name": "Bắn nhanh kích proc",
-          "desc": "Double Tap bắn liên tục, Suppressive Fire bắn nhiều viên hơn khi tốc đánh cao. Mỗi viên đều kích đồ.",
+          "desc": "Double Tap bắn liên tục, mỗi viên đều kích đồ. Suppressive Fire bắn nhiều viên hơn khi tốc đánh cao.",
           "skills": "Double Tap / Phase Round / Tactical Slide / Suppressive Fire",
           "core": [
             "soldiers-syringe",
@@ -163,15 +160,14 @@
           ]
         },
         {
-          "name": "Lựu đạn kích Band",
-          "desc": "Frag Grenade nổ 700%, đủ kích Band. Lysate Cell thêm lượt lựu đạn.",
-          "skills": "Double Tap / Phase Round / Tactical Dive / Frag Grenade",
+          "name": "Spam Suppressive Fire",
+          "desc": "Suppressive Fire gây choáng, số viên tăng theo tốc đánh. Lysate Cell thêm lượt, giảm hồi chiêu để gần như luôn khoá được địch.",
+          "skills": "Double Tap / Phase Round / Tactical Dive / Suppressive Fire",
           "core": [
-            "kjaros-band",
-            "runalds-band",
-            "singularity-band",
             "lysate-cell",
-            "alien-head"
+            "alien-head",
+            "soldiers-syringe",
+            "ukulele"
           ]
         }
       ]
@@ -183,7 +179,7 @@
       "styles": [
         {
           "name": "Flurry chí mạng",
-          "desc": "Flurry chí mạng thì bắn 6 mũi thay vì 3. Dồn chí mạng rồi tăng sát thương chí mạng.",
+          "desc": "Flurry chí mạng thì bắn 6 mũi thay vì 3. Dồn chí mạng trước, rồi tăng sát thương chí mạng. Shatterspleen làm chí mạng gây chảy máu và nổ lan.",
           "skills": "Flurry / Laser Glaive / Phase Blink / Ballista",
           "core": [
             "lens-makers-glasses",
@@ -194,20 +190,8 @@
           ]
         },
         {
-          "name": "Ballista kích Band",
-          "desc": "Ballista bắn 3 phát 900%, mỗi phát đều kích Band. Lysate Cell thêm lượt Ballista.",
-          "skills": "Strafe / Laser Glaive / Blink / Ballista",
-          "core": [
-            "kjaros-band",
-            "runalds-band",
-            "singularity-band",
-            "lysate-cell",
-            "alien-head"
-          ]
-        },
-        {
           "name": "Thả diều proc",
-          "desc": "Strafe tự khoá mục tiêu nên vừa chạy vừa bắn được. Tốc đánh cao để kích đồ liên tục.",
+          "desc": "Strafe tự khoá mục tiêu và có Agile (bắn khi đang chạy), nên vừa chạy vừa kích đồ liên tục.",
           "skills": "Strafe / Laser Glaive / Blink / Arrow Rain",
           "core": [
             "soldiers-syringe",
@@ -215,6 +199,17 @@
             "atg-missile-mk-1",
             "sticky-bomb",
             "energy-drink"
+          ]
+        },
+        {
+          "name": "Ballista hạ boss",
+          "desc": "Ballista bắn 3 phát 900%, phát đầu kích Band. Band hồi 10 giây, nên mạnh ở phát mở màn và đánh boss. Lysate Cell thêm lượt Ballista.",
+          "skills": "Strafe / Laser Glaive / Blink / Ballista",
+          "core": [
+            "kjaros-band",
+            "runalds-band",
+            "lysate-cell",
+            "laser-scope"
           ]
         }
       ]
@@ -226,7 +221,7 @@
       "styles": [
         {
           "name": "Đâm sau lưng chảy máu",
-          "desc": "Đòn từ sau lưng luôn chí mạng, Shatterspleen làm chí mạng gây chảy máu và địch nổ khi chết. Hardlight Afterburner thêm Smoke Bomb để tàng hình vòng ra sau.",
+          "desc": "Đòn từ sau lưng luôn chí mạng. Shatterspleen làm chí mạng gây chảy máu và địch nổ khi chết. Hardlight Afterburner thêm 2 Smoke Bomb để tàng hình vòng ra sau.",
           "skills": "Burst / Serrated Dagger / Smoke Bomb / Lights Out",
           "core": [
             "shatterspleen",
@@ -237,7 +232,7 @@
         },
         {
           "name": "Lights Out reset",
-          "desc": "Kết liễu bằng Lights Out thì hồi toàn bộ skill. Dồn sát thương chí mạng để 1 phát chắc chết.",
+          "desc": "Kết liễu bằng Lights Out thì hồi toàn bộ skill. Dồn sát thương chí mạng để 1 phát chắc chết rồi xoay vòng liên tục. Lysate Cell thêm lượt.",
           "skills": "Burst / Serrated Dagger / Smoke Bomb / Lights Out",
           "core": [
             "lens-makers-glasses",
@@ -247,15 +242,14 @@
           ]
         },
         {
-          "name": "Desperado kích Band",
-          "desc": "Desperado 600% kích Band, mỗi lần kết liễu được thêm 10% sát thương Desperado.",
+          "name": "Desperado cộng dồn",
+          "desc": "Mỗi lần kết liễu bằng Desperado được 1 token, mỗi token +10% sát thương Desperado. Phát 600% còn kích Band. Band hồi 10 giây, nên mạnh ở phát mở màn và đánh boss.",
           "skills": "Blast / Serrated Shiv / Smoke Bomb / Desperado",
           "core": [
-            "kjaros-band",
-            "runalds-band",
-            "singularity-band",
+            "lens-makers-glasses",
+            "laser-scope",
             "lysate-cell",
-            "alien-head"
+            "kjaros-band"
           ]
         }
       ]
@@ -267,7 +261,7 @@
       "styles": [
         {
           "name": "Nailgun proc",
-          "desc": "Súng đinh bắn rất nhanh nên kích đồ liên tục. Retool đổi sang Rebar khi cần bắn xa.",
+          "desc": "Súng đinh bắn rất nhanh nên kích đồ liên tục. Retool đổi sang Rebar (xuyên 600%) khi cần bắn xa.",
           "skills": "Auto-Nailgun + Rebar Puncher / Blast Canister / Transport Mode / Retool",
           "core": [
             "soldiers-syringe",
@@ -278,15 +272,15 @@
           ]
         },
         {
-          "name": "Power Mode: đinh + Rebar kích Band",
-          "desc": "Power Mode dùng cả 2 đòn cùng lúc: đinh kích proc, Rebar 600% kích Band. Đứng yên nên cần trâu.",
+          "name": "Power Mode pháo đài",
+          "desc": "Power Mode dùng cả 2 đòn cùng lúc: đinh kích proc, Rebar 600% kích Band. +100 giáp nhưng chậm 60%, nên cần trâu.",
           "skills": "Auto-Nailgun + Rebar Puncher / Blast Canister / Transport Mode / Power Mode",
           "core": [
             "kjaros-band",
             "runalds-band",
-            "singularity-band",
             "repulsion-armor-plate",
-            "ukulele"
+            "ukulele",
+            "bison-steak"
           ]
         },
         {
@@ -308,8 +302,8 @@
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/d/d8/Engineer.png/revision/latest/scale-to-width-down/128?cb=20200129200649",
       "styles": [
         {
-          "name": "Turret đứng thủ proc",
-          "desc": "Turret được hưởng toàn bộ đồ của bạn và đứng yên, nên Bustling Fungus hồi máu cho turret liên tục.",
+          "name": "Turret đứng thủ",
+          "desc": "Turret hưởng toàn bộ đồ của bạn và đứng yên, nên Bustling Fungus hồi máu cho turret liên tục. Đừng lấy Weeping Fungus (làm biến mất Bustling Fungus).",
           "skills": "Bouncing Grenades / Pressure Mines / Bubble Shield / TR12 Gauss Auto-Turret",
           "core": [
             "bustling-fungus",
@@ -320,15 +314,14 @@
           ]
         },
         {
-          "name": "Mìn + Harpoon kích Band",
-          "desc": "Spider Mines 600% và Thermal Harpoons 500% đều kích Band. Backup Magazine thêm mìn, Hardlight Afterburner thêm Harpoon.",
+          "name": "Turret di động trâu bò",
+          "desc": "Turret Carbonizer đi theo bạn và làm chậm địch. Turret cũng hưởng đồ tăng máu và giáp, nên bạn và turret đều trâu.",
           "skills": "Bouncing Grenades / Spider Mines / Thermal Harpoons / TR58 Carbonizer Turret",
           "core": [
-            "kjaros-band",
-            "runalds-band",
-            "singularity-band",
-            "backup-magazine",
-            "hardlight-afterburner"
+            "bison-steak",
+            "repulsion-armor-plate",
+            "titanic-knurl",
+            "ukulele"
           ]
         },
         {
@@ -351,36 +344,35 @@
       "styles": [
         {
           "name": "Đốt",
-          "desc": "Flamethrower và Flame Bolt gây đốt, Ignition Tank tăng mạnh sát thương đốt. Lysate Cell thêm lượt Flamethrower.",
+          "desc": "Flame Bolt và Flamethrower gây đốt, Ignition Tank tăng thêm 300% sát thương đốt. Lysate Cell thêm lượt Flamethrower.",
           "skills": "Flame Bolt / Charged Nano-Bomb / Snapfreeze / Flamethrower",
           "core": [
             "ignition-tank",
             "gasoline",
             "lysate-cell",
-            "kjaros-band"
+            "alien-head"
           ]
         },
         {
           "name": "Nano-Bomb kích Band",
-          "desc": "Nano-Bomb tích đầy 2000% kích Band. Backup Magazine thêm lượt Nano-Bomb.",
+          "desc": "Nano-Bomb tích đầy 2000% kích Band và gây choáng. Band hồi 10 giây, nên mạnh ở phát mở màn và đánh boss. Backup Magazine thêm lượt Nano-Bomb.",
           "skills": "Plasma Bolt / Charged Nano-Bomb / Snapfreeze / Ion Surge",
           "core": [
             "kjaros-band",
             "runalds-band",
-            "singularity-band",
             "backup-magazine",
             "alien-head"
           ]
         },
         {
           "name": "Spam Ion Surge",
-          "desc": "Ion Surge 800% vừa đánh vừa bay lên, giảm hồi chiêu để bay liên tục và né đòn.",
+          "desc": "Ion Surge 800% vừa đánh vừa bay lên. Giảm hồi chiêu để gần như bay liên tục, né đòn trên không. Brainstalks: giết elite thì bay không giới hạn vài giây.",
           "skills": "Flame Bolt / Charged Nano-Bomb / Snapfreeze / Ion Surge",
           "core": [
             "lysate-cell",
             "alien-head",
             "purity",
-            "kjaros-band"
+            "brainstalks"
           ]
         }
       ]
@@ -392,23 +384,23 @@
       "styles": [
         {
           "name": "Spam Eviscerate",
-          "desc": "Eviscerate chém liên tục và không bị đánh trúng trong lúc chém. Giảm hồi chiêu để gần như luôn bất tử.",
+          "desc": "Eviscerate chém liên tục và không bị đánh trúng trong lúc chém. Giảm hồi chiêu để gần như luôn bất tử. Light Flux Pauldron hợp ở đây vì Mercenary sống bằng skill.",
           "skills": "Laser Sword / Whirlwind / Blinding Assault / Eviscerate",
           "core": [
             "alien-head",
             "purity",
             "lysate-cell",
-            "brainstalks"
+            "brainstalks",
+            "light-flux-pauldron"
           ]
         },
         {
           "name": "Focused Assault kích Band",
-          "desc": "Focused Assault lướt 700% kích Band và gây Expose. Hardlight Afterburner thêm 2 lượt lướt.",
+          "desc": "Focused Assault lướt 700% kích Band và gây Expose. Band hồi 10 giây, nên mạnh ở phát mở màn và đánh boss. Hardlight Afterburner thêm 2 lượt lướt.",
           "skills": "Laser Sword / Whirlwind / Focused Assault / Slicing Winds",
           "core": [
             "kjaros-band",
             "runalds-band",
-            "singularity-band",
             "hardlight-afterburner"
           ]
         },
@@ -433,7 +425,7 @@
       "styles": [
         {
           "name": "Hồi máu thành sát thương",
-          "desc": "Skill tốn máu rồi hồi lại liên tục. N'kuhana's Opinion biến lượng hồi máu thành đầu lâu gây sát thương.",
+          "desc": "Skill tốn máu rồi hồi lại liên tục. N'kuhana's Opinion biến lượng hồi máu thành đầu lâu gây sát thương, Rejuvenation Rack gấp đôi hồi máu.",
           "skills": "DIRECTIVE: Inject / Seed Barrage / Bramble Volley / DIRECTIVE: Harvest",
           "core": [
             "nkuhanas-opinion",
@@ -444,7 +436,7 @@
         },
         {
           "name": "Spam Tangling Growth",
-          "desc": "Tangling Growth trói và hồi máu theo số địch trúng. Giảm hồi chiêu và thêm lượt để trói liên tục.",
+          "desc": "Tangling Growth trói và hồi máu theo số địch trúng. Thêm lượt và giảm hồi chiêu để trói liên tục.",
           "skills": "DIRECTIVE: Inject / DIRECTIVE: Drill / DIRECTIVE: Disperse / Tangling Growth",
           "core": [
             "lysate-cell",
@@ -462,12 +454,11 @@
       "styles": [
         {
           "name": "Đấm kích Band",
-          "desc": "Thunder Gauntlet 2100% và Thunderslam 2000% kích Band rất mạnh. Hardlight Afterburner thêm 2 lượt đấm.",
+          "desc": "Thunder Gauntlet 2100% và Thunderslam 2000% kích Band rất mạnh. Band hồi 10 giây, nên mạnh ở phát mở màn và đánh boss. Hardlight Afterburner thêm 2 lượt đấm.",
           "skills": "Knuckleboom / Spiked Fist / Thunder Gauntlet / Thunderslam",
           "core": [
             "kjaros-band",
             "runalds-band",
-            "singularity-band",
             "hardlight-afterburner",
             "alien-head"
           ]
@@ -503,7 +494,7 @@
         },
         {
           "name": "Spam Epidemic",
-          "desc": "Epidemic lây độc sang tối đa 20 mục tiêu. Giảm hồi chiêu để cả bản đồ luôn trúng độc.",
+          "desc": "Epidemic lây độc sang tối đa 20 mục tiêu. Thêm lượt và giảm hồi chiêu để cả bầy quái luôn trúng độc.",
           "skills": "Poison / Vicious Wounds / Neurotoxin / Caustic Leap / Epidemic",
           "core": [
             "lysate-cell",
@@ -542,13 +533,12 @@
           ]
         },
         {
-          "name": "Orbital Probe kích Band",
-          "desc": "Mỗi Orbital Probe 1000% kích Band. Hardlight Afterburner thêm 2 lượt Probe.",
+          "name": "Orbital Probe hạ boss",
+          "desc": "Mỗi Orbital Probe 1000%, phát đầu kích Band. Band hồi 10 giây, nên mạnh ở phát mở màn và đánh boss. Hardlight Afterburner thêm 2 lượt Probe.",
           "skills": "Vulcan Shotgun / Power Tazer / Orbital Probe / Beacon: Healing + Beacon: Shocking",
           "core": [
             "kjaros-band",
             "runalds-band",
-            "singularity-band",
             "hardlight-afterburner",
             "alien-head"
           ]
@@ -563,25 +553,24 @@
       "styles": [
         {
           "name": "M99 kích Band",
-          "desc": "Mỗi phát M99 1000% đều kích Band. Tỉ lệ chí mạng được chuyển thành sát thương chí mạng, nên Lens-Maker's Glasses vẫn có lợi.",
+          "desc": "Mỗi phát M99 1000% đều đủ kích Band. Band hồi 10 giây, nên mạnh ở phát mở màn và đánh boss. Tỉ lệ chí mạng được chuyển thành sát thương chí mạng, nên Lens-Maker's Glasses vẫn có lợi.",
           "skills": "XQR Smart Round System / M99 Sniper / Concussion Device / Supercharge",
           "core": [
             "kjaros-band",
             "runalds-band",
-            "singularity-band",
             "laser-scope",
             "lens-makers-glasses"
           ]
         },
         {
-          "name": "HH44 + Cryocharge",
-          "desc": "HH44 bắn nhanh hơn, bắn trúng điểm yếu là chí mạng. Cryocharge xuyên và đóng băng 2000%.",
+          "name": "HH44 bắn điểm yếu",
+          "desc": "HH44 bắn nhanh, bắn trúng điểm yếu là chí mạng: hồi máu (Harvester's Scythe) và tăng tốc đánh (Predatory Instincts). Cryocharge xuyên và đóng băng 2000%.",
           "skills": "XQR Smart Round System / HH44 Marksman / Polar Field Device / Cryocharge",
           "core": [
             "laser-scope",
             "lens-makers-glasses",
-            "runalds-band",
-            "singularity-band"
+            "harvesters-scythe",
+            "predatory-instincts"
           ]
         }
       ]

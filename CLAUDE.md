@@ -36,6 +36,10 @@ Site tĩnh tra cứu lối chơi Risk of Rain 2, đẩy lên GitHub Pages (nhán
 
 **Style là chiến thuật**, không phải bộ skill. Ví dụ: "spam tên lửa" gồm Gesture of the Drowned, Fuel Cell, Disposable Missile Launcher, Pocket I.C.B.M. Mỗi style xoay quanh vài món chủ chốt (`core`) hợp nhau. Style của tướng ghép bộ skill với chiến thuật đồ hợp với bộ skill đó (VD: skill đánh trên 400% thì kích Band). Mọi id trong `core` phải có trong `items.json`.
 
+**Không để món Void chung với món gốc nó làm biến mất** (VD Singularity Band làm biến mất Kjaro's Band và Runald's Band; Needletick làm biến mất Tri-Tip Dagger; Newly Hatched Zoea làm biến mất mọi đồ boss). Không để chung cặp món phá nhau (Purity làm xui nên phá đồ dựa vào tỉ lệ; Light Flux Pauldron giảm 50% tốc đánh). Band hồi 10 giây: là build dồn sát thương phát đầu, không phải spam.
+
+Sửa xong thì chạy `node tools/check-data.mjs` để kiểm tra.
+
 Thêm lối chơi: thêm 1 object vào `styles` của tướng đó. Tên skill phải khớp đúng tên trên wiki (`Module:Skills/Data`) của tướng đó. `skills` có thể bỏ trống.
 
 Ô đầu tiên trong `survivors` là `"id": "any"`, `"generic": true`: các build không theo tướng nào. Ô này dùng `icon` (đường dẫn ảnh riêng) thay vì `img/survivors/<id>.png`.
