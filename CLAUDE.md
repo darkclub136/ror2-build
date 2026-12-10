@@ -24,12 +24,17 @@ Site tĩnh tra cứu lối chơi Risk of Rain 2, đẩy lên GitHub Pages (nhán
       "hidden": true,              // tuỳ chọn: tướng ẩn (Heretic)
       "iconUrl": "https://static.wikia.nocookie.net/...",
       "styles": [
-        { "name": "M99 bắn tỉa", "desc": "1–2 câu", "skills": "Primary / Secondary / Utility / Special" }
+        { "name": "M99 kích Band",            // tên chiến thuật
+          "desc": "1–2 câu: chiến thuật là gì, vì sao các món hợp nhau",
+          "skills": "Primary / Secondary / Utility / Special",   // tuỳ chọn
+          "core": ["kjaros-band", "runalds-band", "laser-scope"] } // 3–6 món chủ chốt, id trong items.json
       ]
     }
   ]
 }
 ```
+
+**Style là chiến thuật**, không phải bộ skill. Ví dụ: "spam tên lửa" gồm Gesture of the Drowned, Fuel Cell, Disposable Missile Launcher, Pocket I.C.B.M. Mỗi style xoay quanh vài món chủ chốt (`core`) hợp nhau. Style của tướng ghép bộ skill với chiến thuật đồ hợp với bộ skill đó (VD: skill đánh trên 400% thì kích Band). Mọi id trong `core` phải có trong `items.json`.
 
 Thêm lối chơi: thêm 1 object vào `styles` của tướng đó. Tên skill phải khớp đúng tên trên wiki (`Module:Skills/Data`) của tướng đó. `skills` có thể bỏ trống.
 

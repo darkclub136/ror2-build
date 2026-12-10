@@ -28,13 +28,19 @@
   .style p { margin:0 0 8px; }
   .skills { font-size:13px; color:var(--muted); }
   .empty { color:var(--muted); }
+  .core { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
+  .item { display:flex; align-items:center; gap:6px; padding:3px 8px 3px 3px; border:1px solid var(--r,#888); border-radius:6px; font-size:13px; background:#12151b; }
+  .item img { width:28px; height:28px; }
+  .item:hover { background:#1f2430; }
+  .common{--r:#c8ccd4} .uncommon{--r:#5fcf5f} .legendary{--r:#e5534b} .boss{--r:#e6c84b} .void{--r:#b57cf0}
+  .lunar,.lunar_equipment{--r:#4ea4f2} .equipment{--r:#f29a3e} .elite{--r:#f2b33e}
 </style>
 </head>
 <body>
 <main id="app"></main>
 <script>
   // Toàn bộ dữ liệu nằm trong data/survivors.json. Ảnh tướng: img/survivors/<id>.png.
-  let SURVIVORS = [];
+  let SURVIVORS = [], ITEMS = {};
   const app = document.getElementById("app");
   const initials = n => n.split(/[\s-]+/).map(w => w[0]).join("").slice(0, 2);
   const icon = s => `<div class="icon"><img src="${s.icon || `img/survivors/${s.id}.png`}" alt="" referrerpolicy="no-referrer" data-wiki="${s.iconUrl || ""}" data-n="${initials(s.name)}"></div>`;
@@ -55,11 +61,16 @@
         <div class="count">${s.styles.length ? s.styles.length + " lối chơi" : "Đang cập nhật"}</div></a>`).join("")}</div>`;
   }
 
+  // Món chủ chốt: lấy tên, độ hiếm, link Wiki từ data/items.json theo id.
+  const core = st => st.core ? `<div class="core">${st.core.map(id => ITEMS[id]).filter(Boolean).map(i => `
+    <a class="item ${i.rarity}" href="https://riskofrain2.fandom.com/wiki/${encodeURIComponent(i.wiki)}" target="_blank" rel="noopener" title="${i.desc.replace(/"/g, "&quot;")}">
+      <img src="img/items/${i.id}.png" alt="" loading="lazy">${i.name}</a>`).join("")}</div>` : "";
+
   function hero(s) {
     document.title = `RoR2 Build – ${s.name}`;
     app.innerHTML = `<h1><a class="back" href="#/">← Tướng</a>${s.name}${tags(s)}</h1>
       <div class="styles">${s.styles.length ? s.styles.map(st => `
-        <div class="style"><h2>${st.name}</h2><p>${st.desc}</p>${st.skills ? `<div class="skills">${st.skills}</div>` : ""}</div>`).join("")
+        <div class="style"><h2>${st.name}</h2><p>${st.desc}</p>${st.skills ? `<div class="skills">${st.skills}</div>` : ""}${core(st)}</div>`).join("")
         : `<p class="empty">Đang cập nhật.</p>`}</div>`;
   }
 
@@ -68,9 +79,13 @@
     s ? hero(s) : home();
     scrollTo(0, 0);
   }
-  fetch("data/survivors.json")
-    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(d => { SURVIVORS = d.survivors; addEventListener("hashchange", route); route(); })
+  const load = f => fetch(f).then(r => { if (!r.ok) throw new Error(f + " " + r.status); return r.json(); });
+  Promise.all([load("data/survivors.json"), load("data/items.json")])
+    .then(([d, it]) => {
+      SURVIVORS = d.survivors;
+      ITEMS = Object.fromEntries(it.items.map(i => [i.id, i]));
+      addEventListener("hashchange", route); route();
+    })
     .catch(err => { app.innerHTML = `<p class="empty">Không tải được dữ liệu (${err.message}). Mở qua web server, không mở trực tiếp file.</p>`; });
 </script>
 </body>
