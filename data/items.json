@@ -1,0 +1,2799 @@
+{
+  "source": "https://riskofrain2.wiki.gg",
+  "items": [
+    {
+      "id": "armor-piercing-rounds",
+      "name": "Armor-Piercing Rounds",
+      "rarity": "common",
+      "desc": "Deal an additional 20% damage (+20% per stack) to bosses.",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "20%",
+          "stack": "Linear",
+          "add": "+20%"
+        }
+      ],
+      "wiki": "Armor-Piercing_Rounds"
+    },
+    {
+      "id": "backup-magazine",
+      "name": "Backup Magazine",
+      "rarity": "common",
+      "desc": "Add +1 (+1 per stack) charge of your Secondary skill.",
+      "stats": [
+        {
+          "stat": "Charge",
+          "value": "1",
+          "stack": "Linear",
+          "add": "+1"
+        }
+      ],
+      "wiki": "Backup_Magazine"
+    },
+    {
+      "id": "bison-steak",
+      "name": "Bison Steak",
+      "rarity": "common",
+      "desc": "Increases maximum health by 25 (+25 per stack).",
+      "stats": [
+        {
+          "stat": "Health",
+          "value": "25",
+          "stack": "Linear",
+          "add": "+25"
+        }
+      ],
+      "wiki": "Bison_Steak"
+    },
+    {
+      "id": "bundle-of-fireworks",
+      "name": "Bundle of Fireworks",
+      "rarity": "common",
+      "desc": "Activating an interactable launches 8 (+4 per stack) fireworks that deal 300% base damage.",
+      "stats": [
+        {
+          "stat": "Fireworks",
+          "value": "8",
+          "stack": "Linear",
+          "add": "+4"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "1.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "wiki": "Bundle_of_Fireworks"
+    },
+    {
+      "id": "bustling-fungus",
+      "name": "Bustling Fungus",
+      "rarity": "common",
+      "desc": "After standing still for 1 second, create a zone that heals for 4.5% (+2.25% per stack) of your health every second to all allies within 3m (+1.5m per stack).",
+      "stats": [
+        {
+          "stat": "Health per Second",
+          "value": "4.5%",
+          "stack": "Linear",
+          "add": "+2.25%"
+        },
+        {
+          "stat": "Radius",
+          "value": "3m",
+          "stack": "Linear",
+          "add": "+1.5m"
+        }
+      ],
+      "corrupts": "Weeping Fungus",
+      "wiki": "Bustling_Fungus"
+    },
+    {
+      "id": "cautious-slug",
+      "name": "Cautious Slug",
+      "rarity": "common",
+      "desc": "Increases base health regeneration by +3 hp/s (+3 hp/s per stack) while outside of combat.",
+      "stats": [
+        {
+          "stat": "Health Regen",
+          "value": "3",
+          "stack": "Linear",
+          "add": "+3"
+        }
+      ],
+      "wiki": "Cautious_Slug"
+    },
+    {
+      "id": "crowbar",
+      "name": "Crowbar",
+      "rarity": "common",
+      "desc": "Deal +75% (+75% per stack) damage to enemies above 90% health.",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "75%",
+          "stack": "Linear",
+          "add": "+75%"
+        }
+      ],
+      "wiki": "Crowbar"
+    },
+    {
+      "id": "delicate-watch",
+      "name": "Delicate Watch",
+      "rarity": "common",
+      "dlc": "SotV",
+      "desc": "Increase damage by 20% (+20% per stack). Taking damage to below 25% health breaks this item.",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "20%",
+          "stack": "Linear",
+          "add": "+20%"
+        }
+      ],
+      "wiki": "Delicate_Watch"
+    },
+    {
+      "id": "energy-drink",
+      "name": "Energy Drink",
+      "rarity": "common",
+      "desc": "Sprint speed is improved by 25% (+25% per stack).",
+      "stats": [
+        {
+          "stat": "Sprint Speed",
+          "value": "25%",
+          "stack": "Linear",
+          "add": "+25%"
+        }
+      ],
+      "wiki": "Energy_Drink"
+    },
+    {
+      "id": "focus-crystal",
+      "name": "Focus Crystal",
+      "rarity": "common",
+      "desc": "Increase damage to enemies within 13m by 20% (+20% per stack).",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "20%",
+          "stack": "Linear",
+          "add": "+20%"
+        }
+      ],
+      "wiki": "Focus_Crystal"
+    },
+    {
+      "id": "gasoline",
+      "name": "Gasoline",
+      "rarity": "common",
+      "desc": "Killing an enemy ignites all enemies within 12m (+4m per stack) for 150% base damage. Additionally, enemies burn for 150% (+75% per stack) base damage.",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "150%",
+          "stack": "Linear",
+          "add": "+75%"
+        },
+        {
+          "stat": "Radius",
+          "value": "12m",
+          "stack": "Linear",
+          "add": "+4m"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "0.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "wiki": "Gasoline"
+    },
+    {
+      "id": "item-scrap-white",
+      "name": "Item Scrap, White",
+      "rarity": "common",
+      "desc": "Does nothing. Prioritized when used with 3D Printers.",
+      "wiki": "Item_Scrap,_White"
+    },
+    {
+      "id": "lens-makers-glasses",
+      "name": "Lens-Maker's Glasses",
+      "rarity": "common",
+      "desc": "Your attacks have a 10% (+10% per stack) chance to 'Critically Strike', dealing double damage.",
+      "stats": [
+        {
+          "stat": "Critical Chance",
+          "value": "10%",
+          "stack": "Linear",
+          "add": "+10%"
+        }
+      ],
+      "corrupts": "Lost Seer's Lenses",
+      "wiki": "Lens-Maker's_Glasses"
+    },
+    {
+      "id": "medkit",
+      "name": "Medkit",
+      "rarity": "common",
+      "desc": "2 seconds after getting hurt, heal for 20 plus an additional 5% (+5% per stack) of maximum health.",
+      "stats": [
+        {
+          "stat": "Heal",
+          "value": "5%",
+          "stack": "Linear",
+          "add": "+5%"
+        }
+      ],
+      "wiki": "Medkit"
+    },
+    {
+      "id": "mocha",
+      "name": "Mocha",
+      "rarity": "common",
+      "dlc": "SotV",
+      "desc": "Increases attack speed by 7.5% (+7.5% per stack) and movement speed by 7% (+7% per stack).",
+      "stats": [
+        {
+          "stat": "Attack Speed",
+          "value": "7.5%",
+          "stack": "Linear",
+          "add": "+7.5%"
+        },
+        {
+          "stat": "Movement Speed",
+          "value": "7%",
+          "stack": "Linear",
+          "add": "+7%"
+        }
+      ],
+      "wiki": "Mocha"
+    },
+    {
+      "id": "monster-tooth",
+      "name": "Monster Tooth",
+      "rarity": "common",
+      "desc": "Killing an enemy spawns a healing orb that heals for 8 plus an additional 2% (+2% per stack) of maximum health.",
+      "stats": [
+        {
+          "stat": "Health per Orb",
+          "value": "2%",
+          "stack": "Linear",
+          "add": "+2%"
+        }
+      ],
+      "wiki": "Monster_Tooth"
+    },
+    {
+      "id": "oddly-shaped-opal",
+      "name": "Oddly-shaped Opal",
+      "rarity": "common",
+      "dlc": "SotV",
+      "desc": "Increase armor by 100 (+100 per stack) while out of danger.",
+      "stats": [
+        {
+          "stat": "Armor",
+          "value": "100",
+          "stack": "Linear",
+          "add": "+100"
+        }
+      ],
+      "wiki": "Oddly-shaped_Opal"
+    },
+    {
+      "id": "pauls-goat-hoof",
+      "name": "Paul's Goat Hoof",
+      "rarity": "common",
+      "desc": "Increases movement speed by 14% (+14% per stack).",
+      "stats": [
+        {
+          "stat": "Movement Speed",
+          "value": "14%",
+          "stack": "Linear",
+          "add": "+14%"
+        }
+      ],
+      "wiki": "Paul's_Goat_Hoof"
+    },
+    {
+      "id": "personal-shield-generator",
+      "name": "Personal Shield Generator",
+      "rarity": "common",
+      "desc": "Gain a shield equal to 8% (+8% per stack) of your maximum health. Recharges outside of danger.",
+      "stats": [
+        {
+          "stat": "Shield",
+          "value": "8%",
+          "stack": "Linear",
+          "add": "+8%"
+        }
+      ],
+      "wiki": "Personal_Shield_Generator"
+    },
+    {
+      "id": "power-elixir",
+      "name": "Power Elixir",
+      "rarity": "common",
+      "dlc": "SotV",
+      "desc": "Taking damage to below 25% health consumes this item, healing you for 75% of maximum health.",
+      "wiki": "Power_Elixir"
+    },
+    {
+      "id": "repulsion-armor-plate",
+      "name": "Repulsion Armor Plate",
+      "rarity": "common",
+      "desc": "Reduce all incoming damage by 5 (+5 per stack). Cannot be reduced below 1.",
+      "stats": [
+        {
+          "stat": "Damage Reduction",
+          "value": "5",
+          "stack": "Linear",
+          "add": "+5"
+        }
+      ],
+      "wiki": "Repulsion_Armor_Plate"
+    },
+    {
+      "id": "roll-of-pennies",
+      "name": "Roll of Pennies",
+      "rarity": "common",
+      "dlc": "SotV",
+      "desc": "Gain 3 (+3 per stack) gold on taking damage from an enemy. Scales over time.",
+      "stats": [
+        {
+          "stat": "Base Gold",
+          "value": "3",
+          "stack": "Linear",
+          "add": "+3"
+        }
+      ],
+      "wiki": "Roll_of_Pennies"
+    },
+    {
+      "id": "rusted-key",
+      "name": "Rusted Key",
+      "rarity": "common",
+      "desc": "A hidden cache containing an item (80%/20%) will appear in a random location on each stage. Opening the cache consumes this item.",
+      "corrupts": "Encrusted Key",
+      "wiki": "Rusted_Key"
+    },
+    {
+      "id": "soldiers-syringe",
+      "name": "Soldier's Syringe",
+      "rarity": "common",
+      "desc": "Increases attack speed by 15% (+15% per stack).",
+      "stats": [
+        {
+          "stat": "Attack Speed",
+          "value": "15%",
+          "stack": "Linear",
+          "add": "+15%"
+        }
+      ],
+      "wiki": "Soldier's_Syringe"
+    },
+    {
+      "id": "sticky-bomb",
+      "name": "Sticky Bomb",
+      "rarity": "common",
+      "desc": "5% (+5% per stack) chance on hit to attach a bomb to an enemy, detonating for 180% TOTAL damage.",
+      "stats": [
+        {
+          "stat": "Chance",
+          "value": "5%",
+          "stack": "Linear",
+          "add": "+5%"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "0.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "wiki": "Sticky_Bomb"
+    },
+    {
+      "id": "stun-grenade",
+      "name": "Stun Grenade",
+      "rarity": "common",
+      "desc": "5% (+5% on stack) chance on hit to stun enemies for 2 seconds.",
+      "stats": [
+        {
+          "stat": "Chance",
+          "value": "5%",
+          "stack": "Hyperbolic",
+          "add": "+5%"
+        }
+      ],
+      "wiki": "Stun_Grenade"
+    },
+    {
+      "id": "topaz-brooch",
+      "name": "Topaz Brooch",
+      "rarity": "common",
+      "desc": "Gain a temporary barrier on kill for 15 health (+15 per stack).",
+      "stats": [
+        {
+          "stat": "Barrier",
+          "value": "15",
+          "stack": "Linear",
+          "add": "+15"
+        }
+      ],
+      "wiki": "Topaz_Brooch"
+    },
+    {
+      "id": "tougher-times",
+      "name": "Tougher Times",
+      "rarity": "common",
+      "desc": "15% (+15% per stack) chance to block incoming damage. Unaffected by luck.",
+      "stats": [
+        {
+          "stat": "Block Chance",
+          "value": "15%",
+          "stack": "Hyperbolic",
+          "add": "+15%"
+        }
+      ],
+      "corrupts": "Safer Spaces",
+      "wiki": "Tougher_Times"
+    },
+    {
+      "id": "tri-tip-dagger",
+      "name": "Tri-Tip Dagger",
+      "rarity": "common",
+      "desc": "10% (+10% per stack) chance to bleed an enemy for 240% base damage.",
+      "stats": [
+        {
+          "stat": "Chance to Bleed",
+          "value": "10%",
+          "stack": "Linear",
+          "add": "+10%"
+        }
+      ],
+      "corrupts": "Needletick",
+      "wiki": "Tri-Tip_Dagger"
+    },
+    {
+      "id": "warbanner",
+      "name": "Warbanner",
+      "rarity": "common",
+      "desc": "On level up or starting the Teleporter event, drop a banner that strengthens all allies within 16m (+8m per stack). Raise attack and movement speed by 30%.",
+      "stats": [
+        {
+          "stat": "Radius",
+          "value": "16m",
+          "stack": "Linear",
+          "add": "+8m"
+        }
+      ],
+      "wiki": "Warbanner"
+    },
+    {
+      "id": "atg-missile-mk-1",
+      "name": "AtG Missile Mk. 1",
+      "rarity": "uncommon",
+      "desc": "10% chance to fire a missile that deals 300% (+300% per stack) TOTAL damage.",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "300%",
+          "stack": "Linear",
+          "add": "+300%"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "1.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "corrupts": "Plasma Shrimp",
+      "wiki": "AtG_Missile_Mk._1"
+    },
+    {
+      "id": "bandolier",
+      "name": "Bandolier",
+      "rarity": "uncommon",
+      "desc": "18% (+10% per stack) chance on kill to drop an ammo pack that resets all skill cooldowns.",
+      "stats": [
+        {
+          "stat": "Chance",
+          "value": "18%",
+          "stack": "Special",
+          "add": "+10%"
+        }
+      ],
+      "wiki": "Bandolier"
+    },
+    {
+      "id": "berzerkers-pauldron",
+      "name": "Berzerker's Pauldron",
+      "rarity": "uncommon",
+      "desc": "Killing 4 enemies within 1 second sends you into a frenzy for 6s (+4s per stack). Increases movement speed by 50% and attack speed by 100%.",
+      "stats": [
+        {
+          "stat": "Frenzy Duration",
+          "value": "6s",
+          "stack": "Linear",
+          "add": "+4s"
+        }
+      ],
+      "wiki": "Berzerker's_Pauldron"
+    },
+    {
+      "id": "chronobauble",
+      "name": "Chronobauble",
+      "rarity": "uncommon",
+      "desc": "Slow enemies on hit for -60% movement speed for 2s (+2s per stack).",
+      "stats": [
+        {
+          "stat": "Slow Duration",
+          "value": "2s",
+          "stack": "Linear",
+          "add": "+2s"
+        }
+      ],
+      "corrupts": "Tentabauble",
+      "wiki": "Chronobauble"
+    },
+    {
+      "id": "death-mark",
+      "name": "Death Mark",
+      "rarity": "uncommon",
+      "desc": "Enemies with 4 or more debuffs are marked for death, increasing damage taken by 50% from all sources for 7 (+7 per stack) seconds.",
+      "stats": [
+        {
+          "stat": "Debuff Duration",
+          "value": "7s",
+          "stack": "Linear",
+          "add": "+7s"
+        }
+      ],
+      "wiki": "Death_Mark"
+    },
+    {
+      "id": "fuel-cell",
+      "name": "Fuel Cell",
+      "rarity": "uncommon",
+      "desc": "Hold an additional equipment charge (+1 per stack). Reduce equipment cooldown by 15% (+15% per stack).",
+      "stats": [
+        {
+          "stat": "Charges",
+          "value": "1",
+          "stack": "Linear",
+          "add": "+1"
+        },
+        {
+          "stat": "Cooldown Reduction",
+          "value": "15%",
+          "stack": "Exponential",
+          "add": "+15%"
+        }
+      ],
+      "corrupts": "Lysate Cell",
+      "wiki": "Fuel_Cell"
+    },
+    {
+      "id": "ghors-tome",
+      "name": "Ghor's Tome",
+      "rarity": "uncommon",
+      "desc": "4% (+4% on stack) chance on kill to drop a treasure worth $25. Scales over time.",
+      "stats": [
+        {
+          "stat": "Drop Chance",
+          "value": "4%",
+          "stack": "Linear",
+          "add": "+4%"
+        }
+      ],
+      "wiki": "Ghor's_Tome"
+    },
+    {
+      "id": "harvesters-scythe",
+      "name": "Harvester's Scythe",
+      "rarity": "uncommon",
+      "desc": "Gain 5% critical chance. Critical strikes heal for 8 (+4 per stack) health.",
+      "stats": [
+        {
+          "stat": "Heal",
+          "value": "8",
+          "stack": "Linear",
+          "add": "+4"
+        },
+        {
+          "stat": "Crit chance",
+          "value": "5%",
+          "stack": "None",
+          "add": ""
+        }
+      ],
+      "wiki": "Harvester's_Scythe"
+    },
+    {
+      "id": "hopoo-feather",
+      "name": "Hopoo Feather",
+      "rarity": "uncommon",
+      "desc": "Gain +1 (+1 per stack) maximum jump count.",
+      "stats": [
+        {
+          "stat": "Extra Jump",
+          "value": "1",
+          "stack": "Linear",
+          "add": "+1"
+        }
+      ],
+      "wiki": "Hopoo_Feather"
+    },
+    {
+      "id": "hunters-harpoon",
+      "name": "Hunter's Harpoon",
+      "rarity": "uncommon",
+      "dlc": "SotV",
+      "desc": "Killing an enemy increases movement speed by 125%, fading over 1 (+0.5 per stack) seconds.",
+      "stats": [
+        {
+          "stat": "Duration",
+          "value": "1s",
+          "stack": "Linear",
+          "add": "+0.5s"
+        }
+      ],
+      "wiki": "Hunter's_Harpoon"
+    },
+    {
+      "id": "ignition-tank",
+      "name": "Ignition Tank",
+      "rarity": "uncommon",
+      "dlc": "SotV",
+      "desc": "Ignite effects deal +300% (+300% per stack) more damage over time.",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "300%",
+          "stack": "Linear",
+          "add": "+300%"
+        }
+      ],
+      "wiki": "Ignition_Tank"
+    },
+    {
+      "id": "infusion",
+      "name": "Infusion",
+      "rarity": "uncommon",
+      "desc": "Killing an enemy increases your health permanently by 1 (+1 per stack), up to a maximum of 100 (+100 per stack) health.",
+      "stats": [
+        {
+          "stat": "Max Health Increase",
+          "value": "100",
+          "stack": "Linear",
+          "add": "+100"
+        },
+        {
+          "stat": "Health Per Kill",
+          "value": "1",
+          "stack": "Linear",
+          "add": "+1"
+        }
+      ],
+      "wiki": "Infusion"
+    },
+    {
+      "id": "item-scrap-green",
+      "name": "Item Scrap, Green",
+      "rarity": "uncommon",
+      "desc": "Does nothing. Prioritized when used with 3D Printers.",
+      "wiki": "Item_Scrap,_Green"
+    },
+    {
+      "id": "kjaros-band",
+      "name": "Kjaro's Band",
+      "rarity": "uncommon",
+      "desc": "Hits that deal more than 400% damage also blasts enemies with a runic flame tornado, dealing 300% (+300% per stack) TOTAL damage over time. Recharges every 10 seconds.",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "300%",
+          "stack": "Linear",
+          "add": "+300%"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "0.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "corrupts": "Singularity Band",
+      "wiki": "Kjaro's_Band"
+    },
+    {
+      "id": "leeching-seed",
+      "name": "Leeching Seed",
+      "rarity": "uncommon",
+      "desc": "Dealing damage heals you for 1 (+1 per stack) health.",
+      "stats": [
+        {
+          "stat": "Heal",
+          "value": "1",
+          "stack": "Linear",
+          "add": "+1"
+        }
+      ],
+      "wiki": "Leeching_Seed"
+    },
+    {
+      "id": "lepton-daisy",
+      "name": "Lepton Daisy",
+      "rarity": "uncommon",
+      "desc": "Release a healing nova during the Teleporter event, healing all nearby allies for 50% of their maximum health. Occurs 1 (+1 per stack) times.",
+      "stats": [
+        {
+          "stat": "Healing Nova",
+          "value": "1",
+          "stack": "Linear",
+          "add": "+1"
+        }
+      ],
+      "wiki": "Lepton_Daisy"
+    },
+    {
+      "id": "old-guillotine",
+      "name": "Old Guillotine",
+      "rarity": "uncommon",
+      "desc": "Instantly kill Elite monsters below 13% (+13% per stack) health.",
+      "stats": [
+        {
+          "stat": "Threshold",
+          "value": "13%",
+          "stack": "Hyperbolic",
+          "add": "+13%"
+        }
+      ],
+      "wiki": "Old_Guillotine"
+    },
+    {
+      "id": "old-war-stealthkit",
+      "name": "Old War Stealthkit",
+      "rarity": "uncommon",
+      "desc": "Falling below 25% health causes you to gain 40% movement speed and invisibility for 5s. Recharges every 30 seconds (-50% per stack).",
+      "stats": [
+        {
+          "stat": "Cooldown",
+          "value": "30s",
+          "stack": "Exponential",
+          "add": "-50%"
+        }
+      ],
+      "wiki": "Old_War_Stealthkit"
+    },
+    {
+      "id": "predatory-instincts",
+      "name": "Predatory Instincts",
+      "rarity": "uncommon",
+      "desc": "Critical strikes increase attack speed by 12%. Maximum cap of 36% (+24% per stack) attack speed.",
+      "stats": [
+        {
+          "stat": "Attack Speed Cap",
+          "value": "36%",
+          "stack": "Linear",
+          "add": "+24%"
+        },
+        {
+          "stat": "Crit chance",
+          "value": "5%",
+          "stack": "None",
+          "add": ""
+        }
+      ],
+      "wiki": "Predatory_Instincts"
+    },
+    {
+      "id": "razorwire",
+      "name": "Razorwire",
+      "rarity": "uncommon",
+      "desc": "Getting hit causes you to explode in a burst of razors, dealing 160% damage. Hits up to 5 (+2 per stack) targets in a 25m (+10m per stack) radius",
+      "stats": [
+        {
+          "stat": "Targets",
+          "value": "5",
+          "stack": "Linear",
+          "add": "+2"
+        },
+        {
+          "stat": "Radius",
+          "value": "25m",
+          "stack": "Linear",
+          "add": "+10m"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "0.5",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "wiki": "Razorwire"
+    },
+    {
+      "id": "red-whip",
+      "name": "Red Whip",
+      "rarity": "uncommon",
+      "desc": "Leaving combat boosts your movement speed by 30% (+30% per stack).",
+      "stats": [
+        {
+          "stat": "Movement Speed",
+          "value": "30%",
+          "stack": "Linear",
+          "add": "+30%"
+        }
+      ],
+      "wiki": "Red_Whip"
+    },
+    {
+      "id": "regenerating-scrap",
+      "name": "Regenerating Scrap",
+      "rarity": "uncommon",
+      "dlc": "SotV",
+      "desc": "Does nothing. Prioritized when used with Uncommon 3D Printers. At the start of each stage, it regenerates.",
+      "wiki": "Regenerating_Scrap"
+    },
+    {
+      "id": "rose-buckler",
+      "name": "Rose Buckler",
+      "rarity": "uncommon",
+      "desc": "Increase armor by 30 (+30 per stack) while sprinting.",
+      "stats": [
+        {
+          "stat": "Armor",
+          "value": "30",
+          "stack": "Linear",
+          "add": "+30"
+        }
+      ],
+      "wiki": "Rose_Buckler"
+    },
+    {
+      "id": "runalds-band",
+      "name": "Runald's Band",
+      "rarity": "uncommon",
+      "desc": "Hits that deal more than 400% damage also blasts enemies with a runic ice blast, slowing them by 80% for 3s (+3s per stack) and dealing 250% (+250% per stack) TOTAL damage. Recharges every 10 seconds.",
+      "stats": [
+        {
+          "stat": "Slow Duration",
+          "value": "3s",
+          "stack": "Linear",
+          "add": "+3s"
+        },
+        {
+          "stat": "Damage",
+          "value": "250%",
+          "stack": "Linear",
+          "add": "+250%"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "0.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "corrupts": "Singularity Band",
+      "wiki": "Runald's_Band"
+    },
+    {
+      "id": "shipping-request-form",
+      "name": "Shipping Request Form",
+      "rarity": "uncommon",
+      "dlc": "SotV",
+      "desc": "A delivery containing 2 items (79%/20%/1%) will appear in a random location on each stage. (Increases rarity chances of the items per stack).",
+      "stats": [
+        {
+          "stat": "Rarity",
+          "value": "",
+          "stack": "Special",
+          "add": ""
+        }
+      ],
+      "wiki": "Shipping_Request_Form"
+    },
+    {
+      "id": "shuriken",
+      "name": "Shuriken",
+      "rarity": "uncommon",
+      "dlc": "SotV",
+      "desc": "Activating your Primary skill also throws a shuriken that deals 400% (+100% per stack) base damage. You can hold up to 3 (+1 per stack) shurikens which all reload over 10 seconds.",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "400%",
+          "stack": "Linear",
+          "add": "+100%"
+        },
+        {
+          "stat": "Shurikens",
+          "value": "3",
+          "stack": "Linear",
+          "add": "+1"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "1.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "wiki": "Shuriken"
+    },
+    {
+      "id": "squid-polyp",
+      "name": "Squid Polyp",
+      "rarity": "uncommon",
+      "desc": "Activating an interactable summons a Squid Turret that attacks nearby enemies at 100% (+100% per stack) attack speed. Lasts 30 seconds.",
+      "stats": [
+        {
+          "stat": "Attack Speed",
+          "value": "100%",
+          "stack": "Linear",
+          "add": "+100%"
+        }
+      ],
+      "wiki": "Squid_Polyp"
+    },
+    {
+      "id": "ukulele",
+      "name": "Ukulele",
+      "rarity": "uncommon",
+      "desc": "25% chance to fire chain lightning for 80% TOTAL damage on up to 3 (+2 per stack) targets within 20m (+2m per stack).",
+      "stats": [
+        {
+          "stat": "Targets",
+          "value": "3",
+          "stack": "Linear",
+          "add": "+2"
+        },
+        {
+          "stat": "Radius",
+          "value": "20m",
+          "stack": "Linear",
+          "add": "+2m"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "0.2",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "corrupts": "Polylute",
+      "wiki": "Ukulele"
+    },
+    {
+      "id": "war-horn",
+      "name": "War Horn",
+      "rarity": "uncommon",
+      "desc": "Activating your Equipment gives you +70% attack speed for 8s (+4s per stack).",
+      "stats": [
+        {
+          "stat": "Duration",
+          "value": "8s",
+          "stack": "Linear",
+          "add": "+4s"
+        }
+      ],
+      "wiki": "War_Horn"
+    },
+    {
+      "id": "wax-quail",
+      "name": "Wax Quail",
+      "rarity": "uncommon",
+      "desc": "Jumping while sprinting boosts you forward by 10m (+10m per stack).",
+      "stats": [
+        {
+          "stat": "Boost",
+          "value": "10m",
+          "stack": "Linear",
+          "add": "+10m"
+        }
+      ],
+      "wiki": "Wax_Quail"
+    },
+    {
+      "id": "will-o-the-wisp",
+      "name": "Will-o'-the-wisp",
+      "rarity": "uncommon",
+      "desc": "On killing an enemy, spawn a lava pillar in a 12m (+2.4m per stack) radius for 350% (+280% per stack) base damage.",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "350%",
+          "stack": "Linear",
+          "add": "+280%"
+        },
+        {
+          "stat": "Radius",
+          "value": "12m",
+          "stack": "Linear",
+          "add": "+2.4m"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "1.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "corrupts": "Voidsent Flame",
+      "wiki": "Will-o'-the-wisp"
+    },
+    {
+      "id": "57-leaf-clover",
+      "name": "57 Leaf Clover",
+      "rarity": "legendary",
+      "desc": "All random effects are rolled +1 (+1 per stack) times for a favorable outcome.",
+      "stats": [
+        {
+          "stat": "Luck",
+          "value": "1",
+          "stack": "Linear",
+          "add": "+1"
+        }
+      ],
+      "corrupts": "Benthic Bloom",
+      "wiki": "57_Leaf_Clover"
+    },
+    {
+      "id": "aegis",
+      "name": "Aegis",
+      "rarity": "legendary",
+      "desc": "Healing past full grants you a temporary barrier for 50% (+50% per stack) of the amount you healed.",
+      "stats": [
+        {
+          "stat": "Healing Converted",
+          "value": "50%",
+          "stack": "Linear",
+          "add": "+50%"
+        }
+      ],
+      "wiki": "Aegis"
+    },
+    {
+      "id": "alien-head",
+      "name": "Alien Head",
+      "rarity": "legendary",
+      "desc": "Reduce skill cooldowns by 25% (+25% per stack).",
+      "stats": [
+        {
+          "stat": "Cooldown",
+          "value": "25%",
+          "stack": "Exponential",
+          "add": "+25%"
+        }
+      ],
+      "wiki": "Alien_Head"
+    },
+    {
+      "id": "bens-raincoat",
+      "name": "Ben's Raincoat",
+      "rarity": "legendary",
+      "dlc": "SotV",
+      "desc": "Prevents 1 (+1 per stack) debuff and instead grants a temporary barrier for 10% of maximum health. Recharges every 5 seconds.",
+      "stats": [
+        {
+          "stat": "Debuffs Blocked",
+          "value": "1",
+          "stack": "Linear",
+          "add": "+1"
+        },
+        {
+          "stat": "Cooldown",
+          "value": "5s",
+          "stack": "None",
+          "add": ""
+        }
+      ],
+      "wiki": "Ben's_Raincoat"
+    },
+    {
+      "id": "bottled-chaos",
+      "name": "Bottled Chaos",
+      "rarity": "legendary",
+      "dlc": "SotV",
+      "desc": "Trigger a random equipment effect 1 (+1 per stack) time(s).",
+      "stats": [
+        {
+          "stat": "Effects",
+          "value": "1",
+          "stack": "Linear",
+          "add": "+1"
+        }
+      ],
+      "wiki": "Bottled_Chaos"
+    },
+    {
+      "id": "brainstalks",
+      "name": "Brainstalks",
+      "rarity": "legendary",
+      "desc": "Upon killing an elite monster, enter a frenzy for 4s (+4s per stack) where skills have no cooldowns.",
+      "stats": [
+        {
+          "stat": "Duration",
+          "value": "4s",
+          "stack": "Linear",
+          "add": "+4s"
+        }
+      ],
+      "wiki": "Brainstalks"
+    },
+    {
+      "id": "brilliant-behemoth",
+      "name": "Brilliant Behemoth",
+      "rarity": "legendary",
+      "desc": "All your attacks explode in a 4m  (+1.5m per stack) radius for a bonus 60% TOTAL damage to nearby enemies.",
+      "stats": [
+        {
+          "stat": "Explosion Radius",
+          "value": "4m",
+          "stack": "Linear",
+          "add": "+2.5m"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "0.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "wiki": "Brilliant_Behemoth"
+    },
+    {
+      "id": "ceremonial-dagger",
+      "name": "Ceremonial Dagger",
+      "rarity": "legendary",
+      "desc": "Killing an enemy fires out 3 homing daggers that deal 150% (+150% per stack) base damage.",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "150%",
+          "stack": "Linear",
+          "add": "+150%"
+        }
+      ],
+      "wiki": "Ceremonial_Dagger"
+    },
+    {
+      "id": "defensive-microbots",
+      "name": "Defensive Microbots",
+      "rarity": "legendary",
+      "desc": "Shoot down 1 (+1 per stack) projectiles within 20m every 0.5 seconds. Recharge rate scales with attack speed.",
+      "stats": [
+        {
+          "stat": "Projectiles Shot",
+          "value": "1",
+          "stack": "Linear",
+          "add": "+1"
+        }
+      ],
+      "wiki": "Defensive_Microbots"
+    },
+    {
+      "id": "dios-best-friend",
+      "name": "Dio's Best Friend",
+      "rarity": "legendary",
+      "desc": "Upon death, this item will be consumed and you will return to life with 3 seconds of invulnerability.",
+      "stats": [
+        {
+          "stat": "Uses",
+          "value": "1",
+          "stack": "Linear",
+          "add": "+1"
+        }
+      ],
+      "corrupts": "Pluripotent Larva",
+      "wiki": "Dio's_Best_Friend"
+    },
+    {
+      "id": "frost-relic",
+      "name": "Frost Relic",
+      "rarity": "legendary",
+      "desc": "Killing an enemy surrounds you with an ice storm that deals 1200% damage per second and slows enemies by 80% for 1.5s. The storm grows with every kill, increasing its radius by 2m. Stacks up to 18m (+12m per stack).",
+      "stats": [
+        {
+          "stat": "Maximum Radius",
+          "value": "18m",
+          "stack": "Linear",
+          "add": "+12m"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "0.2",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "wiki": "Frost_Relic"
+    },
+    {
+      "id": "h3ad-5t-v2",
+      "name": "H3AD-5T v2",
+      "rarity": "legendary",
+      "desc": "Increase jump height. Creates a 5m-100m radius kinetic explosion on hitting the ground, dealing 1000%-10000% base damage that scales up with fall distance. Recharges in 10 (-50% per stack) seconds.",
+      "stats": [
+        {
+          "stat": "Cooldown",
+          "value": "10s",
+          "stack": "Reciprocal",
+          "add": "+1"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "1.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "wiki": "H3AD-5T_v2"
+    },
+    {
+      "id": "happiest-mask",
+      "name": "Happiest Mask",
+      "rarity": "legendary",
+      "desc": "Killing enemies has a 7% chance to spawn a ghost of the killed enemy with 1500% damage. Lasts 30s (+30s per stack).",
+      "stats": [
+        {
+          "stat": "Ghost Duration",
+          "value": "30s",
+          "stack": "Linear",
+          "add": "+30s"
+        }
+      ],
+      "wiki": "Happiest_Mask"
+    },
+    {
+      "id": "hardlight-afterburner",
+      "name": "Hardlight Afterburner",
+      "rarity": "legendary",
+      "desc": "Add +2 (+2 per stack) charges of your Utility skill. Reduces Utility skill cooldown by 33%.",
+      "stats": [
+        {
+          "stat": "Charges",
+          "value": "2",
+          "stack": "Linear",
+          "add": "+2"
+        }
+      ],
+      "wiki": "Hardlight_Afterburner"
+    },
+    {
+      "id": "interstellar-desk-plant",
+      "name": "Interstellar Desk Plant",
+      "rarity": "legendary",
+      "desc": "On kill, plant a healing fruit seed that grows into a plant after 5 seconds. The plant heals for 10% of maximum health every second to all allies within 5m (+5m per stack). Lasts 10 seconds.",
+      "stats": [
+        {
+          "stat": "Radius",
+          "value": "10m",
+          "stack": "Linear",
+          "add": "+5m"
+        }
+      ],
+      "wiki": "Interstellar_Desk_Plant"
+    },
+    {
+      "id": "item-scrap-red",
+      "name": "Item Scrap, Red",
+      "rarity": "legendary",
+      "desc": "Does nothing. Prioritized when used with 3D Printers.",
+      "wiki": "Item_Scrap,_Red"
+    },
+    {
+      "id": "laser-scope",
+      "name": "Laser Scope",
+      "rarity": "legendary",
+      "dlc": "SotV",
+      "desc": "Critical Strikes deal an additional 100% damage (+100% per stack).",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "100%",
+          "stack": "Linear",
+          "add": "+100%"
+        }
+      ],
+      "wiki": "Laser_Scope"
+    },
+    {
+      "id": "nkuhanas-opinion",
+      "name": "N'kuhana's Opinion",
+      "rarity": "legendary",
+      "desc": "Store 100% (+100% per stack) of healing as Soul Energy. After your Soul Energy reaches 10% of your maximum health, fire a skull that deals 250% (+250% per stack) damage plus an amount equal to 250% of your Soul Energy.",
+      "stats": [
+        {
+          "stat": "Soul Energy conversion",
+          "value": "100%",
+          "stack": "Linear",
+          "add": "+100%"
+        },
+        {
+          "stat": "Damage (Base)",
+          "value": "250%",
+          "stack": "Linear",
+          "add": "+250%"
+        },
+        {
+          "stat": "Damage (Soul Energy)",
+          "value": "250%",
+          "stack": "None",
+          "add": ""
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "0.2",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "wiki": "N'kuhana's_Opinion"
+    },
+    {
+      "id": "pocket-icbm",
+      "name": "Pocket I.C.B.M.",
+      "rarity": "legendary",
+      "dlc": "SotV",
+      "desc": "All missile items and equipment fire an additional 2 missiles. Increase missile damage by 0% (+50% per stack).",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "0%",
+          "stack": "Linear",
+          "add": "+50%"
+        },
+        {
+          "stat": "Extra missiles",
+          "value": "2",
+          "stack": "None",
+          "add": ""
+        }
+      ],
+      "wiki": "Pocket_I.C.B.M."
+    },
+    {
+      "id": "rejuvenation-rack",
+      "name": "Rejuvenation Rack",
+      "rarity": "legendary",
+      "desc": "Heal +100% (+100% per stack) more.",
+      "stats": [
+        {
+          "stat": "Heal",
+          "value": "100%",
+          "stack": "Linear",
+          "add": "+100%"
+        }
+      ],
+      "wiki": "Rejuvenation_Rack"
+    },
+    {
+      "id": "resonance-disc",
+      "name": "Resonance Disc",
+      "rarity": "legendary",
+      "desc": "Killing 4 enemies in 7 seconds charges the Resonance Disc. The disc launches itself toward a target for 300% base damage (+300% per stack), piercing all enemies it doesn't kill, and then explodes for 4000% base damage (+4000% per stack). Returns to the user, striking all enemies along the way for 300% base damage (+300% per stack).",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "300%",
+          "stack": "Linear",
+          "add": "+300%"
+        },
+        {
+          "stat": "Explosion",
+          "value": "4000%",
+          "stack": "Linear",
+          "add": "+4000%"
+        }
+      ],
+      "wiki": "Resonance_Disc"
+    },
+    {
+      "id": "sentient-meat-hook",
+      "name": "Sentient Meat Hook",
+      "rarity": "legendary",
+      "desc": "20% (+20% per stack) chance on hit to fire homing hooks at up to 10 (+5 per stack) enemies for 100% TOTAL damage.",
+      "stats": [
+        {
+          "stat": "Chance",
+          "value": "20%",
+          "stack": "Hyperbolic",
+          "add": "+20%"
+        },
+        {
+          "stat": "Targets",
+          "value": "10",
+          "stack": "Linear",
+          "add": "+5"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "0.33",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "wiki": "Sentient_Meat_Hook"
+    },
+    {
+      "id": "shattering-justice",
+      "name": "Shattering Justice",
+      "rarity": "legendary",
+      "desc": "After hitting an enemy 5 times, reduce their armor by 60 for 8 (+8 per stack) seconds.",
+      "stats": [
+        {
+          "stat": "Duration",
+          "value": "8s",
+          "stack": "Linear",
+          "add": "+8s"
+        }
+      ],
+      "wiki": "Shattering_Justice"
+    },
+    {
+      "id": "soulbound-catalyst",
+      "name": "Soulbound Catalyst",
+      "rarity": "legendary",
+      "desc": "Kills reduce equipment cooldown by 4s (+2s per stack).",
+      "stats": [
+        {
+          "stat": "Cooldown Reduction",
+          "value": "4s",
+          "stack": "Linear",
+          "add": "+2s"
+        }
+      ],
+      "wiki": "Soulbound_Catalyst"
+    },
+    {
+      "id": "spare-drone-parts",
+      "name": "Spare Drone Parts",
+      "rarity": "legendary",
+      "dlc": "SotV",
+      "desc": "Gain Col. Droneman. Drones gain +25% (+25% per stack) attack speed and cooldown reduction. Drones gain 10% chance to fire a missile on hit, dealing 150% TOTAL damage. Drones gain an automatic chain gun that deals 6x50% damage, bouncing to 2 enemies.",
+      "stats": [
+        {
+          "stat": "Attack Speed",
+          "value": "25%",
+          "stack": "Linear",
+          "add": "+25%"
+        },
+        {
+          "stat": "Cooldown Reduction",
+          "value": "25%",
+          "stack": "Exponential",
+          "add": "+25%"
+        }
+      ],
+      "wiki": "Spare_Drone_Parts"
+    },
+    {
+      "id": "symbiotic-scorpion",
+      "name": "Symbiotic Scorpion",
+      "rarity": "legendary",
+      "dlc": "SotV",
+      "desc": "100% chance on hit to reduce armor by 2 (+2 per stack) permanently.",
+      "stats": [
+        {
+          "stat": "Armor Reduction",
+          "value": "2",
+          "stack": "Linear",
+          "add": "+2"
+        }
+      ],
+      "wiki": "Symbiotic_Scorpion"
+    },
+    {
+      "id": "unstable-tesla-coil",
+      "name": "Unstable Tesla Coil",
+      "rarity": "legendary",
+      "desc": "Fire out lightning that hits 3 (+2 per stack) enemies for 200% base damage every 0.5s. The Tesla Coil switches off every 10 seconds.",
+      "stats": [
+        {
+          "stat": "Targets",
+          "value": "3",
+          "stack": "Linear",
+          "add": "+2"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "0.3",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "wiki": "Unstable_Tesla_Coil"
+    },
+    {
+      "id": "wake-of-vultures",
+      "name": "Wake of Vultures",
+      "rarity": "legendary",
+      "desc": "Gain the power of any killed elite monster for 8s (+5s per stack).",
+      "stats": [
+        {
+          "stat": "Duration",
+          "value": "8s",
+          "stack": "Linear",
+          "add": "+5s"
+        }
+      ],
+      "wiki": "Wake_of_Vultures"
+    },
+    {
+      "id": "artifact-key",
+      "name": "Artifact Key",
+      "rarity": "boss",
+      "desc": "A stone shard with immense power.",
+      "wiki": "Artifact_Key"
+    },
+    {
+      "id": "charged-perforator",
+      "name": "Charged Perforator",
+      "rarity": "boss",
+      "desc": "10% chance on hit to down a lightning strike, dealing 500% (+500% per stack) damage.",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "500%",
+          "stack": "Linear",
+          "add": "+500%"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "1.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "corrupts": "Newly Hatched Zoea",
+      "wiki": "Charged_Perforator"
+    },
+    {
+      "id": "defense-nucleus",
+      "name": "Defense Nucleus",
+      "rarity": "boss",
+      "dlc": "SotV",
+      "desc": "Killing elite monsters spawns an Alpha Construct with bonus 300% damage and 300% health. Limited to 4 (+4 per stack).",
+      "stats": [
+        {
+          "stat": "Max Constructs",
+          "value": "4",
+          "stack": "Linear",
+          "add": "+4"
+        }
+      ],
+      "corrupts": "Newly Hatched Zoea",
+      "wiki": "Defense_Nucleus"
+    },
+    {
+      "id": "empathy-cores",
+      "name": "Empathy Cores",
+      "rarity": "boss",
+      "desc": "Every 30 seconds, summon two Solus Probes that gain +100% (+100% per stack) damage per ally on your team.",
+      "stats": [
+        {
+          "stat": "Probe Damage",
+          "value": "100%",
+          "stack": "Linear",
+          "add": "+100%"
+        }
+      ],
+      "corrupts": "Newly Hatched Zoea",
+      "wiki": "Empathy_Cores"
+    },
+    {
+      "id": "genesis-loop",
+      "name": "Genesis Loop",
+      "rarity": "boss",
+      "desc": "Falling below 25% health causes you to explode, dealing 6000% base damage. Recharges every 30 seconds (-50% per stack).",
+      "stats": [
+        {
+          "stat": "Recharge Speed",
+          "value": "100%",
+          "stack": "Linear",
+          "add": "+50%"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "1.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "corrupts": "Newly Hatched Zoea",
+      "wiki": "Genesis_Loop"
+    },
+    {
+      "id": "halcyon-seed",
+      "name": "Halcyon Seed",
+      "rarity": "boss",
+      "desc": "Summon Aurelionite during the teleporter event. It has 100% (+50% per stack) damage and 100% (+100% per stack) health.",
+      "stats": [
+        {
+          "stat": "Health",
+          "value": "100%",
+          "stack": "Linear",
+          "add": "+100%"
+        },
+        {
+          "stat": "Damage",
+          "value": "100%",
+          "stack": "Linear",
+          "add": "+50%"
+        }
+      ],
+      "corrupts": "Newly Hatched Zoea",
+      "wiki": "Halcyon_Seed"
+    },
+    {
+      "id": "irradiant-pearl",
+      "name": "Irradiant Pearl",
+      "rarity": "boss",
+      "desc": "Increases ALL stats by 10% (+10% per stack).",
+      "stats": [
+        {
+          "stat": "Health",
+          "value": "10%",
+          "stack": "Linear",
+          "add": "+10%"
+        },
+        {
+          "stat": "Health Regen",
+          "value": "+0.1",
+          "stack": "Linear",
+          "add": "+0.02"
+        },
+        {
+          "stat": "Movement Speed",
+          "value": "10%",
+          "stack": "Linear",
+          "add": "+10%"
+        },
+        {
+          "stat": "Damage",
+          "value": "10%",
+          "stack": "Linear",
+          "add": "+10%"
+        },
+        {
+          "stat": "Attack Speed",
+          "value": "10%",
+          "stack": "Linear",
+          "add": "+10%"
+        },
+        {
+          "stat": "Crit Chance",
+          "value": "10%",
+          "stack": "Linear",
+          "add": "+10%"
+        },
+        {
+          "stat": "Base Armor Multiplier",
+          "value": "10%",
+          "stack": "Linear",
+          "add": "+10%"
+        }
+      ],
+      "corrupts": "Newly Hatched Zoea",
+      "wiki": "Irradiant_Pearl"
+    },
+    {
+      "id": "item-scrap-yellow",
+      "name": "Item Scrap, Yellow",
+      "rarity": "boss",
+      "desc": "Does nothing. Prioritized when used with 3D Printers.",
+      "corrupts": "Newly Hatched Zoea",
+      "wiki": "Item_Scrap,_Yellow"
+    },
+    {
+      "id": "little-disciple",
+      "name": "Little Disciple",
+      "rarity": "boss",
+      "desc": "Fire a tracking wisp for 300% (+300% per stack) damage. Fires every 1.6 seconds while sprinting. Fire rate increases with movement speed.",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "300%",
+          "stack": "Linear",
+          "add": "+300%"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "1.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "corrupts": "Newly Hatched Zoea",
+      "wiki": "Little_Disciple"
+    },
+    {
+      "id": "mired-urn",
+      "name": "Mired Urn",
+      "rarity": "boss",
+      "desc": "While in combat, the nearest 1 (+1 per stack) enemies to you within 13m will be 'tethered' to you, dealing 100% damage per second, applying tar, and healing you for 100% of the damage dealt.",
+      "stats": [
+        {
+          "stat": "Tethered Enemies",
+          "value": "1",
+          "stack": "Linear",
+          "add": "+1"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "0.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "corrupts": "Newly Hatched Zoea",
+      "wiki": "Mired_Urn"
+    },
+    {
+      "id": "molten-perforator",
+      "name": "Molten Perforator",
+      "rarity": "boss",
+      "desc": "10% chance on hit to call forth 3 magma balls from an enemy, dealing 300% (+300% per stack) damage each.",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "300%",
+          "stack": "Linear",
+          "add": "+300%"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "0.7",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "corrupts": "Newly Hatched Zoea",
+      "wiki": "Molten_Perforator"
+    },
+    {
+      "id": "pearl",
+      "name": "Pearl",
+      "rarity": "boss",
+      "desc": "Increases maximum health by 10% (+10% per stack).",
+      "stats": [
+        {
+          "stat": "Health",
+          "value": "10%",
+          "stack": "Linear",
+          "add": "+10%"
+        }
+      ],
+      "corrupts": "Newly Hatched Zoea",
+      "wiki": "Pearl"
+    },
+    {
+      "id": "planula",
+      "name": "Planula",
+      "rarity": "boss",
+      "desc": "Heal from incoming damage for 15 (+15 per stack).",
+      "stats": [
+        {
+          "stat": "Healing",
+          "value": "15",
+          "stack": "Linear",
+          "add": "+15"
+        }
+      ],
+      "corrupts": "Newly Hatched Zoea",
+      "wiki": "Planula"
+    },
+    {
+      "id": "queens-gland",
+      "name": "Queen's Gland",
+      "rarity": "boss",
+      "desc": "Every 30 seconds, summon a Beetle Guard with bonus 300% damage and 100% health. Can have up to 1 (+1 per stack) Guards at a time.",
+      "stats": [
+        {
+          "stat": "Beetle Guard",
+          "value": "1",
+          "stack": "Linear",
+          "add": "+1"
+        }
+      ],
+      "corrupts": "Newly Hatched Zoea",
+      "wiki": "Queen's_Gland"
+    },
+    {
+      "id": "shatterspleen",
+      "name": "Shatterspleen",
+      "rarity": "boss",
+      "desc": "Critical Strikes bleed enemies for 240% base damage. Bleeding enemies explode on death for 400% (+400% per stack) damage, plus an additional 15% (+15% per stack) of their maximum health.",
+      "stats": [
+        {
+          "stat": "Damage (Base)",
+          "value": "400%",
+          "stack": "Linear",
+          "add": "+400%"
+        },
+        {
+          "stat": "Damage (Max HP)",
+          "value": "15%",
+          "stack": "Linear",
+          "add": "+15%"
+        },
+        {
+          "stat": "Crit chance",
+          "value": "5%",
+          "stack": "None",
+          "add": ""
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "1.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "corrupts": "Newly Hatched Zoea",
+      "wiki": "Shatterspleen"
+    },
+    {
+      "id": "titanic-knurl",
+      "name": "Titanic Knurl",
+      "rarity": "boss",
+      "desc": "Increase maximum health by 40 (+40 per stack) and base health regeneration by +1.6 hp/s (+1.6 hp/s per stack).",
+      "stats": [
+        {
+          "stat": "Maximum Health",
+          "value": "40",
+          "stack": "Linear",
+          "add": "+40"
+        },
+        {
+          "stat": "Health Regen",
+          "value": "1.6",
+          "stack": "Linear",
+          "add": "+1.6"
+        }
+      ],
+      "corrupts": "Newly Hatched Zoea",
+      "wiki": "Titanic_Knurl"
+    },
+    {
+      "id": "benthic-bloom",
+      "name": "Benthic Bloom",
+      "rarity": "void",
+      "dlc": "SotV",
+      "desc": "Upgrades 3 (+3 per stack) random items to items of the next higher rarity at the start of each stage. Corrupts all 57 Leaf Clovers.",
+      "stats": [
+        {
+          "stat": "Items upgraded",
+          "value": "3",
+          "stack": "Linear",
+          "add": "+3"
+        }
+      ],
+      "voidOf": "57 Leaf Clover",
+      "wiki": "Benthic_Bloom"
+    },
+    {
+      "id": "encrusted-key",
+      "name": "Encrusted Key",
+      "rarity": "void",
+      "dlc": "SotV",
+      "desc": "A hidden cache containing an item (60%/30%/10%) will appear in a random location on each stage. Opening the cache consumes this item. Corrupts all Rusted Keys.",
+      "voidOf": "Rusted Key",
+      "wiki": "Encrusted_Key"
+    },
+    {
+      "id": "lost-seers-lenses",
+      "name": "Lost Seer's Lenses",
+      "rarity": "void",
+      "dlc": "SotV",
+      "desc": "Your attacks have a 0.5% (+0.5% per stack) chance to instantly kill a non-Boss enemy. Corrupts all Lens-Maker's Glasses.",
+      "stats": [
+        {
+          "stat": "Kill chance",
+          "value": "0.5%",
+          "stack": "Linear",
+          "add": "+0.5%"
+        }
+      ],
+      "voidOf": "Lens-Maker's Glasses",
+      "wiki": "Lost_Seer's_Lenses"
+    },
+    {
+      "id": "lysate-cell",
+      "name": "Lysate Cell",
+      "rarity": "void",
+      "dlc": "SotV",
+      "desc": "Add +1 (+1 per stack) charge of your Special skill. Corrupts all Fuel Cells.",
+      "stats": [
+        {
+          "stat": "Charges",
+          "value": "1",
+          "stack": "Linear",
+          "add": "+1"
+        }
+      ],
+      "voidOf": "Fuel Cell",
+      "wiki": "Lysate_Cell"
+    },
+    {
+      "id": "needletick",
+      "name": "Needletick",
+      "rarity": "void",
+      "dlc": "SotV",
+      "desc": "10% (+10% per stack) chance to collapse an enemy for 400% base damage. Corrupts all Tri-Tip Daggers.",
+      "stats": [
+        {
+          "stat": "Chance to Collapse",
+          "value": "10%",
+          "stack": "Linear",
+          "add": "+10%"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "0.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "voidOf": "Tri-Tip Dagger",
+      "wiki": "Needletick"
+    },
+    {
+      "id": "newly-hatched-zoea",
+      "name": "Newly Hatched Zoea",
+      "rarity": "void",
+      "dlc": "SotV",
+      "desc": "Every 60 (-50% per stack) seconds, gain a random Void ally. Can have up to 1 (+1 per stack) allies at a time. Corrupts all yellow items.",
+      "stats": [
+        {
+          "stat": "Charge time",
+          "value": "60s",
+          "stack": "Reciprocal",
+          "add": "+1"
+        },
+        {
+          "stat": "Max allies",
+          "value": "1",
+          "stack": "Linear",
+          "add": "+1"
+        }
+      ],
+      "wiki": "Newly_Hatched_Zoea"
+    },
+    {
+      "id": "plasma-shrimp",
+      "name": "Plasma Shrimp",
+      "rarity": "void",
+      "dlc": "SotV",
+      "desc": "Gain a shield equal to 10% of your maximum health. While you have a shield, hitting an enemy fires a missile that deals 40% (+50% per stack) TOTAL damage. Corrupts all AtG Missile Mk. 1s.",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "40%",
+          "stack": "Linear",
+          "add": "+40%"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "0.2",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "voidOf": "AtG Missile Mk. 1",
+      "wiki": "Plasma_Shrimp"
+    },
+    {
+      "id": "pluripotent-larva",
+      "name": "Pluripotent Larva",
+      "rarity": "void",
+      "dlc": "SotV",
+      "desc": "Upon death, this item will be consumed and you will return to life with 3 seconds of invulnerability, and all of your items that can be corrupted will be. Corrupts all Dio's Best Friends.",
+      "stats": [
+        {
+          "stat": "Uses",
+          "value": "1",
+          "stack": "Linear",
+          "add": "+1"
+        }
+      ],
+      "voidOf": "Dio's Best Friend",
+      "wiki": "Pluripotent_Larva"
+    },
+    {
+      "id": "polylute",
+      "name": "Polylute",
+      "rarity": "void",
+      "dlc": "SotV",
+      "desc": "25% chance to fire lightning for 60% TOTAL damage up to 3 (+3 per stack) times. Corrupts all Ukuleles.",
+      "stats": [
+        {
+          "stat": "Hits",
+          "value": "3",
+          "stack": "Linear",
+          "add": "+3"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "0.2",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "voidOf": "Ukulele",
+      "wiki": "Polylute"
+    },
+    {
+      "id": "safer-spaces",
+      "name": "Safer Spaces",
+      "rarity": "void",
+      "dlc": "SotV",
+      "desc": "Blocks incoming damage once. Recharges after 15 seconds (-10% per stack) Corrupts all Tougher Times.",
+      "stats": [
+        {
+          "stat": "Recharge",
+          "value": "13.5s",
+          "stack": "Exponential",
+          "add": "-10%"
+        }
+      ],
+      "voidOf": "Tougher Times",
+      "wiki": "Safer_Spaces"
+    },
+    {
+      "id": "singularity-band",
+      "name": "Singularity Band",
+      "rarity": "void",
+      "dlc": "SotV",
+      "desc": "Hits that deal more than 400% damage also fire a black hole that draws enemies within 15m into its center. Lasts 5 seconds before collapsing, dealing 100% (+100% per stack) TOTAL damage. Recharges every 20 seconds. Corrupts all Runald's and Kjaro's Bands.",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "100%",
+          "stack": "Linear",
+          "add": "+100%"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "1.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "wiki": "Singularity_Band"
+    },
+    {
+      "id": "tentabauble",
+      "name": "Tentabauble",
+      "rarity": "void",
+      "dlc": "SotV",
+      "desc": "5% (+5% per stack) chance on hit to root enemies for 1s (+1s per stack). Corrupts all Chronobaubles.",
+      "stats": [
+        {
+          "stat": "Root chance",
+          "value": "5%",
+          "stack": "Hyperbolic",
+          "add": "+5%"
+        },
+        {
+          "stat": "Duration",
+          "value": "1s",
+          "stack": "Linear",
+          "add": "+1s"
+        }
+      ],
+      "voidOf": "Chronobauble",
+      "wiki": "Tentabauble"
+    },
+    {
+      "id": "voidsent-flame",
+      "name": "Voidsent Flame",
+      "rarity": "void",
+      "dlc": "SotV",
+      "desc": "Upon hitting an enemy at full health, spawn a lava pillar in a 12m (+2.4m per stack) radius for 260% (+156% per stack) base damage. Corrupts all Will-o'-the-wisps.",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "260%",
+          "stack": "Linear",
+          "add": "+156%"
+        },
+        {
+          "stat": "Radius",
+          "value": "12m",
+          "stack": "Linear",
+          "add": "+2.4m"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "1.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "voidOf": "Will-o'-the-wisp",
+      "wiki": "Voidsent_Flame"
+    },
+    {
+      "id": "weeping-fungus",
+      "name": "Weeping Fungus",
+      "rarity": "void",
+      "dlc": "SotV",
+      "desc": "Heals for 2% (+2% per stack) of your health every second while sprinting. Corrupts all Bustling Fungi.",
+      "stats": [
+        {
+          "stat": "HP per second",
+          "value": "2%",
+          "stack": "Linear",
+          "add": "+2%"
+        }
+      ],
+      "voidOf": "Bustling Fungus",
+      "wiki": "Weeping_Fungus"
+    },
+    {
+      "id": "beads-of-fealty",
+      "name": "Beads of Fealty",
+      "rarity": "lunar",
+      "desc": "Seems to do nothing... but...",
+      "wiki": "Beads_of_Fealty"
+    },
+    {
+      "id": "brittle-crown",
+      "name": "Brittle Crown",
+      "rarity": "lunar",
+      "desc": "30% chance on hit to gain 2 (+2 per stack) gold. Scales over time.rnrnLose gold on taking damage equal to 100% (+100% per stack) of the maximum health percentage you lost.",
+      "stats": [
+        {
+          "stat": "Gold Gained",
+          "value": "2",
+          "stack": "Linear",
+          "add": "+2"
+        },
+        {
+          "stat": "Gold Lost",
+          "value": "100%",
+          "stack": "Linear",
+          "add": "+100%"
+        }
+      ],
+      "wiki": "Brittle_Crown"
+    },
+    {
+      "id": "corpsebloom",
+      "name": "Corpsebloom",
+      "rarity": "lunar",
+      "desc": "Heal +100% (+100% per stack) more. All healing is applied over time. Can heal for a maximum of 10% (-50% per stack) of your health per second.",
+      "stats": [
+        {
+          "stat": "Heal",
+          "value": "100%",
+          "stack": "Linear",
+          "add": "+100%"
+        },
+        {
+          "stat": "Maximum Heal",
+          "value": "10%",
+          "stack": "Reciprocal",
+          "add": "+1"
+        }
+      ],
+      "wiki": "Corpsebloom"
+    },
+    {
+      "id": "defiant-gouge",
+      "name": "Defiant Gouge",
+      "rarity": "lunar",
+      "desc": "Using a Shrine summons enemies nearby. Scales over time.",
+      "stats": [
+        {
+          "stat": "Enemy Difficulty",
+          "value": "40%",
+          "stack": "Linear",
+          "add": "+40%"
+        }
+      ],
+      "wiki": "Defiant_Gouge"
+    },
+    {
+      "id": "egocentrism",
+      "name": "Egocentrism",
+      "rarity": "lunar",
+      "dlc": "SotV",
+      "desc": "Every 3 (-50% per stack) seconds, gain an orbiting bomb that detonates on impact for 360% damage, up to a maximum of 3 bombs (+1 per stack). Every 60 seconds, a random item is converted into this item.",
+      "stats": [
+        {
+          "stat": "Charge time",
+          "value": "3s",
+          "stack": "Reciprocal",
+          "add": "+1"
+        },
+        {
+          "stat": "Max orbs",
+          "value": "3",
+          "stack": "Linear",
+          "add": "+1"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "1.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "wiki": "Egocentrism"
+    },
+    {
+      "id": "essence-of-heresy",
+      "name": "Essence of Heresy",
+      "rarity": "lunar",
+      "desc": "Replace your Special Skill with Ruin.rnrnDealing damage adds a stack of Ruin for 10 (+10 per stack) seconds. Activating the skill detonates all Ruin stacks at unlimited range, dealing 300% damage plus 120% damage per stack of Ruin. Recharges after 8 (+8 per stack) seconds.",
+      "stats": [
+        {
+          "stat": "Ruin Duration",
+          "value": "10s",
+          "stack": "Linear",
+          "add": "+10s"
+        },
+        {
+          "stat": "Cooldown",
+          "value": "8s",
+          "stack": "Linear",
+          "add": "+8s"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "1.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "wiki": "Essence_of_Heresy"
+    },
+    {
+      "id": "eulogy-zero",
+      "name": "Eulogy Zero",
+      "rarity": "lunar",
+      "dlc": "SotV",
+      "desc": "Items have a 5% (+5% per stack) chance to become a Lunar item instead.",
+      "stats": [
+        {
+          "stat": "Effect chance",
+          "value": "5%",
+          "stack": "Linear",
+          "add": "+5%"
+        }
+      ],
+      "wiki": "Eulogy_Zero"
+    },
+    {
+      "id": "focused-convergence",
+      "name": "Focused Convergence",
+      "rarity": "lunar",
+      "desc": "Teleporters charge 30% (+30% per stack) faster, but the size of the Teleporter zone is 50% (-50% per stack) smaller.",
+      "stats": [
+        {
+          "stat": "Charge Speed",
+          "value": "30%",
+          "stack": "Linear",
+          "add": "+30%"
+        },
+        {
+          "stat": "Teleporter Zone",
+          "value": "100%",
+          "stack": "Reciprocal",
+          "add": "+2"
+        }
+      ],
+      "wiki": "Focused_Convergence"
+    },
+    {
+      "id": "gesture-of-the-drowned",
+      "name": "Gesture of the Drowned",
+      "rarity": "lunar",
+      "desc": "Reduce Equipment cooldown by 50% (+15% per stack). Forces your Equipment to activate whenever it is off cooldown.",
+      "stats": [
+        {
+          "stat": "Cooldown Reduction",
+          "value": "50%",
+          "stack": "Exponential",
+          "add": "15%"
+        }
+      ],
+      "wiki": "Gesture_of_the_Drowned"
+    },
+    {
+      "id": "hooks-of-heresy",
+      "name": "Hooks of Heresy",
+      "rarity": "lunar",
+      "desc": "Replace your Secondary Skill with Slicing Maelstrom. rnrnCharge up a projectile that deals 875% damage per second to nearby enemies, exploding after 3 seconds to deal 700% damage and root enemies for 3 (+3 per stack) seconds. Recharges after 5 (+5 per stack) seconds.",
+      "stats": [
+        {
+          "stat": "Root Duration",
+          "value": "3s",
+          "stack": "Linear",
+          "add": "+3s"
+        },
+        {
+          "stat": "Cooldown",
+          "value": "5s",
+          "stack": "Linear",
+          "add": "+5s"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "0.2 + 1.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "wiki": "Hooks_of_Heresy"
+    },
+    {
+      "id": "light-flux-pauldron",
+      "name": "Light Flux Pauldron",
+      "rarity": "lunar",
+      "dlc": "SotV",
+      "desc": "Decrease skill cooldowns by 50% (+50% per stack). Decrease attack speed by 50% (+50% per stack).",
+      "stats": [
+        {
+          "stat": "Skill Cooldowns",
+          "value": "50%",
+          "stack": "Exponential",
+          "add": "-50%"
+        },
+        {
+          "stat": "Attack Speed",
+          "value": "100%",
+          "stack": "Reciprocal",
+          "add": "+1"
+        }
+      ],
+      "wiki": "Light_Flux_Pauldron"
+    },
+    {
+      "id": "mercurial-rachis",
+      "name": "Mercurial Rachis",
+      "rarity": "lunar",
+      "desc": "Creates a Ward of Power in a random location nearby that buffs both enemies and allies within 16m (+50% per stack), causing them to deal +50% damage.",
+      "stats": [
+        {
+          "stat": "Range",
+          "value": "16m",
+          "stack": "Exponential",
+          "add": "+50%"
+        }
+      ],
+      "wiki": "Mercurial_Rachis"
+    },
+    {
+      "id": "purity",
+      "name": "Purity",
+      "rarity": "lunar",
+      "desc": "All skill cooldowns are reduced by 2 (+1 per stack) seconds. All random effects are rolled +1 (+1 per stack) times for an unfavorable outcome.",
+      "stats": [
+        {
+          "stat": "Cooldown Reduction",
+          "value": "2s",
+          "stack": "Linear",
+          "add": "+1s"
+        },
+        {
+          "stat": "Luck",
+          "value": "-1",
+          "stack": "Linear",
+          "add": "-1"
+        }
+      ],
+      "wiki": "Purity"
+    },
+    {
+      "id": "shaped-glass",
+      "name": "Shaped Glass",
+      "rarity": "lunar",
+      "desc": "Increase base damage by 100% (+100% per stack). Reduce maximum health by 50% (+50% per stack).",
+      "stats": [
+        {
+          "stat": "Damage",
+          "value": "100%",
+          "stack": "Exponential",
+          "add": "+100%"
+        },
+        {
+          "stat": "Health Reduction",
+          "value": "50%",
+          "stack": "Exponential",
+          "add": "-50%"
+        }
+      ],
+      "wiki": "Shaped_Glass"
+    },
+    {
+      "id": "stone-flux-pauldron",
+      "name": "Stone Flux Pauldron",
+      "rarity": "lunar",
+      "dlc": "SotV",
+      "desc": "Increase max health by 100% (+100% per stack). Reduce movement speed by 50% (+50% per stack).",
+      "stats": [
+        {
+          "stat": "Max Health",
+          "value": "100%",
+          "stack": "Linear",
+          "add": "+100%"
+        },
+        {
+          "stat": "Speed",
+          "value": "100%",
+          "stack": "Reciprocal",
+          "add": "+1"
+        }
+      ],
+      "wiki": "Stone_Flux_Pauldron"
+    },
+    {
+      "id": "strides-of-heresy",
+      "name": "Strides of Heresy",
+      "rarity": "lunar",
+      "desc": "Replace your Utility Skill with Shadowfade. rnrnFade away, becoming intangible and gaining +30% movement speed. Heal for 25% (+25% per stack) of your maximum health. Lasts 3 (+3 per stack) seconds.",
+      "stats": [
+        {
+          "stat": "Heal",
+          "value": "18.2%",
+          "stack": "Linear",
+          "add": "+18.2%"
+        },
+        {
+          "stat": "Duration",
+          "value": "3s",
+          "stack": "Linear",
+          "add": "+3s"
+        }
+      ],
+      "wiki": "Strides_of_Heresy"
+    },
+    {
+      "id": "transcendence",
+      "name": "Transcendence",
+      "rarity": "lunar",
+      "desc": "Convert all but 1 health into regenerating shields. Gain 50% (+25% per stack) maximum health.",
+      "stats": [
+        {
+          "stat": "Maximum Health",
+          "value": "50%",
+          "stack": "Linear",
+          "add": "+25%"
+        }
+      ],
+      "wiki": "Transcendence"
+    },
+    {
+      "id": "visions-of-heresy",
+      "name": "Visions of Heresy",
+      "rarity": "lunar",
+      "desc": "Replace your Primary Skill with Hungering Gaze.rnrnFire a flurry of tracking shards that detonate after a delay, dealing 120% base damage. Hold up to 12 charges (+12 per stack) that reload after 2 seconds (+2 per stack).",
+      "stats": [
+        {
+          "stat": "Charges",
+          "value": "12",
+          "stack": "Linear",
+          "add": "+12"
+        },
+        {
+          "stat": "Reload",
+          "value": "2s",
+          "stack": "Linear",
+          "add": "+2s"
+        },
+        {
+          "stat": "Proc Coefficient",
+          "value": "1.0",
+          "stack": "ProcCoeff",
+          "add": ""
+        }
+      ],
+      "wiki": "Visions_of_Heresy"
+    },
+    {
+      "id": "blast-shower",
+      "name": "Blast Shower",
+      "rarity": "equipment",
+      "desc": "Cleanse all negative effects. Includes debuffs, damage over time, and nearby projectiles.",
+      "cooldown": 20,
+      "wiki": "Blast_Shower"
+    },
+    {
+      "id": "disposable-missile-launcher",
+      "name": "Disposable Missile Launcher",
+      "rarity": "equipment",
+      "desc": "Fire a swarm of 12 missiles that deal 12x300% damage.",
+      "cooldown": 45,
+      "wiki": "Disposable_Missile_Launcher"
+    },
+    {
+      "id": "eccentric-vase",
+      "name": "Eccentric Vase",
+      "rarity": "equipment",
+      "desc": "Create a quantum tunnel of up to 1000m in length. Lasts 30 seconds.",
+      "cooldown": 45,
+      "wiki": "Eccentric_Vase"
+    },
+    {
+      "id": "executive-card",
+      "name": "Executive Card",
+      "rarity": "equipment",
+      "dlc": "SotV",
+      "desc": "Whenever you make a gold purchase, get 10% of the spent gold back. If the purchase is a multishop terminal, the other terminals will remain open.",
+      "cooldown": 0.1,
+      "wiki": "Executive_Card"
+    },
+    {
+      "id": "foreign-fruit",
+      "name": "Foreign Fruit",
+      "rarity": "equipment",
+      "desc": "Instantly heal for 50% of your maximum health.",
+      "cooldown": 45,
+      "wiki": "Foreign_Fruit"
+    },
+    {
+      "id": "forgive-me-please",
+      "name": "Forgive Me Please",
+      "rarity": "equipment",
+      "desc": "Throw a cursed doll out that triggers any On-Kill effects you have every 1 second for 8 seconds.",
+      "cooldown": 45,
+      "wiki": "Forgive_Me_Please"
+    },
+    {
+      "id": "fuel-array",
+      "name": "Fuel Array",
+      "rarity": "equipment",
+      "desc": "Looks like it could power something. EXTREMELY unstable...",
+      "wiki": "Fuel_Array"
+    },
+    {
+      "id": "gnarled-woodsprite",
+      "name": "Gnarled Woodsprite",
+      "rarity": "equipment",
+      "desc": "Gain a Woodsprite follower that heals for 1.5% of your maximum health/second. Can be sent to an ally to heal them for 10% of their maximum health.",
+      "cooldown": 15,
+      "wiki": "Gnarled_Woodsprite"
+    },
+    {
+      "id": "goobo-jr",
+      "name": "Goobo Jr.",
+      "rarity": "equipment",
+      "dlc": "SotV",
+      "desc": "Spawn a gummy clone that has 300% damage and 300% health. Expires in 30 seconds.",
+      "cooldown": 100,
+      "wiki": "Goobo_Jr."
+    },
+    {
+      "id": "gorags-opus",
+      "name": "Gorag's Opus",
+      "rarity": "equipment",
+      "desc": "All allies enter a frenzy for 7 seconds. Increases movement speed by 50% and attack speed by 100%.",
+      "cooldown": 45,
+      "wiki": "Gorag's_Opus"
+    },
+    {
+      "id": "jade-elephant",
+      "name": "Jade Elephant",
+      "rarity": "equipment",
+      "desc": "Gain 500 armor for 5 seconds.",
+      "cooldown": 45,
+      "wiki": "Jade_Elephant"
+    },
+    {
+      "id": "milky-chrysalis",
+      "name": "Milky Chrysalis",
+      "rarity": "equipment",
+      "desc": "Sprout wings and fly for 15 seconds. Gain +20% movement speed and boost forwards when jumping for the duration.",
+      "cooldown": 60,
+      "wiki": "Milky_Chrysalis"
+    },
+    {
+      "id": "molotov-6-pack",
+      "name": "Molotov (6-Pack)",
+      "rarity": "equipment",
+      "dlc": "SotV",
+      "desc": "Throw 6 molotov cocktails that ignites enemies for 500% base damage. Each molotov leaves a burning area for 200% damage per second.",
+      "cooldown": 45,
+      "wiki": "Molotov_(6-Pack)"
+    },
+    {
+      "id": "ocular-hud",
+      "name": "Ocular HUD",
+      "rarity": "equipment",
+      "desc": "Gain +100% Critical Strike Chance for 8 seconds.",
+      "cooldown": 60,
+      "wiki": "Ocular_HUD"
+    },
+    {
+      "id": "preon-accumulator",
+      "name": "Preon Accumulator",
+      "rarity": "equipment",
+      "desc": "Fires preon tendrils, zapping enemies within 35m for up to 600% damage/second. On contact, detonate in an enormous 20m explosion for 4000% damage.",
+      "cooldown": 140,
+      "wiki": "Preon_Accumulator"
+    },
+    {
+      "id": "primordial-cube",
+      "name": "Primordial Cube",
+      "rarity": "equipment",
+      "desc": "Fire a black hole that draws enemies within 30m into its center. Lasts 10 seconds",
+      "cooldown": 60,
+      "wiki": "Primordial_Cube"
+    },
+    {
+      "id": "radar-scanner",
+      "name": "Radar Scanner",
+      "rarity": "equipment",
+      "desc": "Reveal all interactables within 500m for 10 seconds.",
+      "cooldown": 45,
+      "wiki": "Radar_Scanner"
+    },
+    {
+      "id": "recycler",
+      "name": "Recycler",
+      "rarity": "equipment",
+      "desc": "Transform an Item or Equipment into a different one. Can only be converted into the same tier one time.",
+      "cooldown": 45,
+      "wiki": "Recycler"
+    },
+    {
+      "id": "remote-caffeinator",
+      "name": "Remote Caffeinator",
+      "rarity": "equipment",
+      "dlc": "SotV",
+      "desc": "Request an Eclipse Zero Vending Machine from the UES Safe Travels. Delivery guaranteed in 5 seconds, dealing 2000% damage. Heal up to 3 targets for 25% of their maximum health.",
+      "cooldown": 60,
+      "wiki": "Remote_Caffeinator"
+    },
+    {
+      "id": "royal-capacitor",
+      "name": "Royal Capacitor",
+      "rarity": "equipment",
+      "desc": "Call down a lightning strike on a targeted monster, dealing 3000% damage and stunning nearby monsters.",
+      "cooldown": 20,
+      "wiki": "Royal_Capacitor"
+    },
+    {
+      "id": "sawmerang",
+      "name": "Sawmerang",
+      "rarity": "equipment",
+      "desc": "Throw three large saw blades that slice through enemies for 3x400% damage. Also deals an additional 3x100% damage per second while bleeding enemies. Can strike enemies again on the way back.",
+      "cooldown": 45,
+      "wiki": "Sawmerang"
+    },
+    {
+      "id": "super-massive-leech",
+      "name": "Super Massive Leech",
+      "rarity": "equipment",
+      "desc": "Heal for 20% of the damage you deal. Lasts 8 seconds.",
+      "cooldown": 60,
+      "wiki": "Super_Massive_Leech"
+    },
+    {
+      "id": "the-back-up",
+      "name": "The Back-up",
+      "rarity": "equipment",
+      "desc": "Call 4 Strike Drones to fight for you. Lasts 25 seconds.",
+      "cooldown": 100,
+      "wiki": "The_Back-up"
+    },
+    {
+      "id": "the-crowdfunder",
+      "name": "The Crowdfunder",
+      "rarity": "equipment",
+      "desc": "Fires a continuous barrage that deals 100% damage per bullet. Costs $1 per bullet. Cost increases over time.",
+      "wiki": "The_Crowdfunder"
+    },
+    {
+      "id": "trophy-hunters-tricorn",
+      "name": "Trophy Hunter's Tricorn",
+      "rarity": "equipment",
+      "dlc": "SotV",
+      "desc": "Execute any enemy capable of spawning a unique reward, and it will drop that item. Equipment is consumed on use.",
+      "cooldown": 0,
+      "wiki": "Trophy_Hunter's_Tricorn"
+    },
+    {
+      "id": "volcanic-egg",
+      "name": "Volcanic Egg",
+      "rarity": "equipment",
+      "desc": "Turn into a draconic fireball for 5 seconds. Deal 500% damage on impact. Detonates at the end for 800% damage.",
+      "cooldown": 30,
+      "wiki": "Volcanic_Egg"
+    },
+    {
+      "id": "effigy-of-grief",
+      "name": "Effigy of Grief",
+      "rarity": "lunar_equipment",
+      "desc": "ALL characters within are slowed by 50% and have their armor reduced by 20. Can place up to 5.",
+      "cooldown": 15,
+      "wiki": "Effigy_of_Grief"
+    },
+    {
+      "id": "glowing-meteorite",
+      "name": "Glowing Meteorite",
+      "rarity": "lunar_equipment",
+      "desc": "Rain meteors from the sky, damaging ALL characters for 600% damage per blast. Lasts 20 seconds.",
+      "cooldown": 140,
+      "wiki": "Glowing_Meteorite"
+    },
+    {
+      "id": "helfire-tincture",
+      "name": "Helfire Tincture",
+      "rarity": "lunar_equipment",
+      "desc": "Ignite ALL characters within 15m for 12s. Deal 5% of your maximum health/second as burning as damage. The burn is 0.5x stronger on yourself, 0.25x stronger on allies, and 24x stronger on enemies.",
+      "cooldown": 45,
+      "wiki": "Helfire_Tincture"
+    },
+    {
+      "id": "spinel-tonic",
+      "name": "Spinel Tonic",
+      "rarity": "lunar_equipment",
+      "desc": "Drink the Tonic, gaining a boost for 20 seconds. Increases damage by +100%. Increases attack speed by +70%. Increases armor by +20. Increases maximum health by +50%. Increases passive health regeneration by +300%. Increases movespeed by +30%.rnrnWhen the Tonic wears off, you have a 20% chance to gain a Tonic Affliction, reducing all of your stats by -5% (-5% per stack).",
+      "cooldown": 60,
+      "wiki": "Spinel_Tonic"
+    },
+    {
+      "id": "her-biting-embrace",
+      "name": "Her Biting Embrace",
+      "rarity": "elite",
+      "desc": "Become an aspect of ice.",
+      "wiki": "Her_Biting_Embrace"
+    },
+    {
+      "id": "his-reassurance",
+      "name": "His Reassurance",
+      "rarity": "elite",
+      "dlc": "SotV",
+      "desc": "Become an aspect of earth.",
+      "wiki": "His_Reassurance"
+    },
+    {
+      "id": "ifrits-distinction",
+      "name": "Ifrit's Distinction",
+      "rarity": "elite",
+      "desc": "Become an aspect of fire.",
+      "wiki": "Ifrit's_Distinction"
+    },
+    {
+      "id": "nkuhanas-retort",
+      "name": "N'kuhana's Retort",
+      "rarity": "elite",
+      "desc": "Become an aspect of corruption.",
+      "wiki": "N'kuhana's_Retort"
+    },
+    {
+      "id": "shared-design",
+      "name": "Shared Design",
+      "rarity": "elite",
+      "desc": "Become an aspect of perfection.",
+      "wiki": "Shared_Design"
+    },
+    {
+      "id": "silence-between-two-strikes",
+      "name": "Silence Between Two Strikes",
+      "rarity": "elite",
+      "desc": "Become an aspect of lightning.",
+      "wiki": "Silence_Between_Two_Strikes"
+    },
+    {
+      "id": "spectral-circlet",
+      "name": "Spectral Circlet",
+      "rarity": "elite",
+      "desc": "Become an aspect of incorporeality.",
+      "wiki": "Spectral_Circlet"
+    }
+  ]
+}

@@ -4,8 +4,8 @@ Site tĩnh tra cứu lối chơi Risk of Rain 2, đẩy lên GitHub Pages (nhán
 
 ## Rule
 
-1. **Mọi dữ liệu nằm trong JSON.** Hiện tại toàn bộ dữ liệu ở `data/survivors.json`. Thêm hoặc sửa lối chơi thì chỉ sửa JSON, không sửa `index.html`. Code không được chứa dữ liệu tướng, style hay item.
-2. **Tối giản.** Không framework, không thư viện, không CDN, không bước build. Chỉ có `index.html` + JSON + ảnh.
+1. **Mọi dữ liệu nằm trong JSON.** Tướng và lối chơi ở `data/survivors.json`, item ở `data/items.json`. Thêm hoặc sửa lối chơi thì chỉ sửa JSON, không sửa `index.html`. Code không được chứa dữ liệu tướng, style hay item.
+2. **Tối giản.** Không framework, không thư viện, không CDN, không bước build. Site chỉ gồm `index.html` + JSON + ảnh. `tools/` chứa script Node chạy tay để lấy dữ liệu từ Wiki. Site không cần script này để chạy.
 3. **Ảnh để trong repo.** Icon tướng: `img/survivors/<id>.png`, `<id>` trùng với `id` trong JSON. `iconUrl` (ảnh Wiki) chỉ để dự phòng khi thiếu file local.
    Tải ảnh từ `https://riskofrain2.wiki.gg/wiki/Special:FilePath/<Ten_File>.png?width=128`, mỗi lần cách nhau ~10 giây vì wiki.gg giới hạn tốc độ (lỗi 429). CDN của Fandom có Cloudflare chặn mọi lệnh tải tự động, đừng dùng nó để tải.
 4. **Phạm vi game:** chỉ bản gốc + DLC Survivors of the Void. Không có tướng hay đồ của Seekers of the Storm (nhóm chơi không có DLC này). Skill ror2-build mặc định tính cả SotS, nên phải lọc ra.
@@ -32,6 +32,24 @@ Site tĩnh tra cứu lối chơi Risk of Rain 2, đẩy lên GitHub Pages (nhán
 ```
 
 Thêm lối chơi: thêm 1 object vào `styles` của tướng đó.
+
+## `data/items.json` (sinh tự động, không sửa tay)
+
+Do `node tools/fetch-items.mjs` sinh ra từ `Module:Items/Data` và `Module:Equipment/Data` trên riskofrain2.wiki.gg. Script chỉ giữ bản gốc + SotV, bỏ các món Unused/Untiered. Icon được lưu ở `img/items/<id>.png`. Chạy lại script khi Wiki cập nhật; icon đã có thì script bỏ qua.
+
+```jsonc
+{ "id": "soldiers-syringe",            // dùng làm khoá khi ghép build, và làm tên file icon
+  "name": "Soldier's Syringe",
+  "rarity": "common",                  // common|uncommon|legendary|boss|void|lunar|equipment|lunar_equipment|elite
+  "dlc": "SotV",                       // chỉ có khi là đồ DLC
+  "desc": "Increases attack speed by 15% (+15% per stack).",
+  "stats": [{ "stat": "Attack Speed", "value": "15%", "stack": "Linear", "add": "+15%" }],
+  "cooldown": 140,                     // chỉ có ở equipment
+  "corrupts": "Safer Spaces",          // món Void tương ứng; ở món Void là "voidOf"
+  "wiki": "Soldier's_Syringe" }        // link: https://riskofrain2.fandom.com/wiki/<wiki>
+```
+
+Khi ghép build cho một style: chỉ tham chiếu item bằng `id`, không chép lại tên hay mô tả. `stack: "Linear"` là cộng dồn tuyến tính, không có trần.
 
 ## Chạy thử ở máy
 
