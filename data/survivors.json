@@ -3647,7 +3647,234 @@
       "id": "loader",
       "name": "Loader",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/2/25/Loader.png/revision/latest?cb=20200129235338",
-      "styles": []
+      "styles": [
+        {
+          "id": "charged-gauntlet-band",
+          "name": "Charged Gauntlet kích Band",
+          "desc": "Charged Gauntlet đấm 600–2700% tuỳ tốc độ lao, Thunderslam 2000%: cú nào cũng vượt xa 400%, kích Kjaro's và Runald's Band, và đồ tính theo tổng sát thương (Ukulele, AtG) cũng ăn theo cú đấm. Band hồi 10 giây nên mạnh nhất ở cú mở màn và đánh boss. Mở khoá Thunderslam: thành tựu Loader: The Thunderdome.",
+          "skills": "Knuckleboom / Grapple Fist / Charged Gauntlet / Thunderslam",
+          "core": [
+            "kjaros-band",
+            "runalds-band",
+            "ukulele",
+            "atg-missile-mk-1"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "kjaros-band",
+                  "qty": "∞",
+                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                },
+                {
+                  "id": "runalds-band",
+                  "qty": "∞",
+                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                },
+                {
+                  "id": "ukulele",
+                  "qty": "2–4",
+                  "why": "Sét tính theo tổng sát thương cú đấm (wiki khuyên). Thêm cái chỉ thêm 2 mục tiêu."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "atg-missile-mk-1",
+                  "qty": "∞",
+                  "why": "Tên lửa tính theo tổng sát thương cú đấm."
+                },
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                },
+                {
+                  "id": "crowbar",
+                  "qty": "∞",
+                  "why": "+75% sát thương lên địch còn trên 90% máu mỗi cái: đúng cú đấm mở màn."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Đủ 10 cái là 100% chí mạng."
+                },
+                {
+                  "id": "laser-scope",
+                  "qty": "∞",
+                  "why": "Mỗi cái +100% sát thương chí mạng."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "titanic-knurl",
+                  "qty": "∞",
+                  "why": "Scrap Barrier cho giáp ảo theo 5% máu tối đa mỗi lần đấm trúng: thêm máu là thêm giáp ảo."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "alien-head",
+                  "qty": "1–2",
+                  "why": "Charged Gauntlet và Grapple Fist hồi 5 giây. Đấm nhanh hơn Band hồi (10 giây) thì có cú không kích Band."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "singularity-band",
+                  "why": "Món Void: làm biến mất Kjaro's và Runald's Band."
+                },
+                {
+                  "id": "plasma-shrimp",
+                  "why": "Món Void: làm biến mất toàn bộ AtG Missile Mk. 1."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "knuckleboom-pylon-kich-do",
+          "name": "Knuckleboom + Pylon kích đồ",
+          "desc": "Knuckleboom đấm 320% mỗi 0,6 giây, kích đồ đầy đủ, mỗi cú cho giáp ảo. M551 Pylon giật 6 địch mỗi giây trong 14 giây; tối đa 3 pylon cùng lúc (wiki). Dồn đồ kích khi đánh trúng để vừa đấm vừa dọn bầy.",
+          "skills": "Knuckleboom / Spiked Fist / Charged Gauntlet / M551 Pylon",
+          "core": [
+            "atg-missile-mk-1",
+            "ukulele",
+            "leeching-seed",
+            "lysate-cell"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "atg-missile-mk-1",
+                  "qty": "∞"
+                },
+                {
+                  "id": "ukulele",
+                  "qty": "2–4",
+                  "why": "Sét lan sang nhiều địch. Thêm cái chỉ thêm 2 mục tiêu, sát thương không tăng."
+                },
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Mỗi lần trúng hồi máu, Pylon giật 6 địch mỗi giây."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "lysate-cell",
+                  "qty": "2",
+                  "why": "Wiki: tối đa 3 pylon cùng lúc. 2 cái là đặt đủ 3, thêm nữa chỉ thêm lượt."
+                },
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "3–6",
+                  "why": "Đấm nhanh hơn, giáp ảo đầy nhanh hơn. Wiki: tốc đánh quá cao làm quái nhỏ bị đẩy văng khỏi tầm đấm. Pylon không nhanh hơn theo tốc đánh."
+                },
+                {
+                  "id": "molten-perforator",
+                  "qty": "∞",
+                  "why": "Đồ boss, gặp là lấy."
+                },
+                {
+                  "id": "57-leaf-clover",
+                  "qty": "1–3",
+                  "why": "Tăng may mắn cho mọi tỉ lệ kích. Cái sau thêm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "titanic-knurl",
+                  "qty": "∞",
+                  "why": "Scrap Barrier cho giáp ảo theo 5% máu tối đa mỗi lần đấm trúng: thêm máu là thêm giáp ảo."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "sticky-bomb",
+                  "qty": "10–20",
+                  "why": "Mỗi cái +5% tỉ lệ, 20 cái là 100%. Sát thương bom không tăng theo số lượng."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Pylon chí mạng thì cả 14 lần giật đều chí mạng (wiki)."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "plasma-shrimp",
+                  "why": "Món Void: làm biến mất toàn bộ AtG Missile Mk. 1."
+                },
+                {
+                  "id": "purity",
+                  "why": "Làm xui: mọi tỉ lệ kích đều giảm."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "why": "Giảm 50% tốc đánh, Knuckleboom đấm chậm, giáp ảo đầy chậm."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "Loader không mất máu khi rơi. Scrap Barrier: mỗi cú đấm trúng cho giáp ảo bằng 5% máu tối đa, nên đồ tăng máu cũng là đồ tăng giáp ảo. Charged Gauntlet và Thunder Gauntlet mạnh thêm theo tốc độ bay của bạn lúc đấm (+30% mỗi 1 m/s, theo wiki): móc Grapple Fist rồi đấm khi đang lao tới. Wiki: đồ tính theo tổng sát thương (Ukulele, Kjaro's Band) đi với Charged Gauntlet cực mạnh."
     },
     {
       "id": "acrid",
