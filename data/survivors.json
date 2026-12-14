@@ -1795,7 +1795,331 @@
       "id": "mercenary",
       "name": "Mercenary",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/0/00/Mercenary.png/revision/latest/scale-to-width-down/128?cb=20200129200651",
-      "styles": []
+      "styles": [
+        {
+          "id": "spam-skill-bat-tu",
+          "name": "Spam skill bất tử",
+          "desc": "Dồn giảm hồi chiêu để xoay vòng Eviscerate và Blinding Assault, hai skill làm Merc bất tử. Rising Thunder hồi 2,5 giây, 1 Purity là gần như dùng liên tục, vừa đánh vừa bay lên né đòn. Build không dựa vào tỉ lệ nên Purity không hại gì. Mở khoá Rising Thunder: thành tựu Mercenary: Demon of the Skies.",
+          "skills": "Laser Sword / Rising Thunder / Blinding Assault / Eviscerate",
+          "core": [
+            "purity",
+            "alien-head",
+            "hardlight-afterburner",
+            "brainstalks"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "purity",
+                  "qty": "1–2",
+                  "why": "Giảm thẳng 2 giây, cái sau thêm 1 giây, tính sau Alien Head. 1 cái là Rising Thunder chạm đáy 0,5 giây. Có 2 Alien Head thì 2 Purity đưa Eviscerate (6 giây) về 0,5 giây; không có Alien Head thì wiki nói cần 4 Purity để Eviscerate còn 1 giây."
+                },
+                {
+                  "id": "alien-head",
+                  "qty": "2–3",
+                  "why": "Giảm 25% mỗi cái, nhân dồn nên cái sau giảm ít hơn. Cần cho Eviscerate (6 giây) và Blinding Assault (8 giây)."
+                },
+                {
+                  "id": "hardlight-afterburner",
+                  "qty": "∞",
+                  "why": "Mỗi cái +2 lượt Blinding Assault, lần lướt nào cũng bất tử."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "brainstalks",
+                  "qty": "∞",
+                  "why": "Giết elite thì mọi skill không hồi chiêu. Mỗi cái thêm 4 giây."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "qty": "1",
+                  "why": "Giảm 50% hồi chiêu, đổi lại giảm 50% tốc đánh: Eviscerate chém ít nhát hơn, nhưng dùng lại nhanh gấp đôi. Tốc đánh thấp còn giúp Rising Thunder bay cao hơn."
+                },
+                {
+                  "id": "lysate-cell",
+                  "qty": "∞",
+                  "why": "Mỗi cái +1 lượt Eviscerate."
+                },
+                {
+                  "id": "focus-crystal",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên địch trong 13m mỗi cái. Merc đánh cận chiến nên gần như luôn có."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Mỗi nhát trúng hồi máu, Eviscerate chém liên tục nên hồi đều."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Cận chiến thì bị quái nhỏ đánh dồn, món này trừ thẳng sát thương mỗi đòn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "crowbar",
+                  "qty": "∞",
+                  "why": "+75% sát thương lên địch còn trên 90% máu mỗi cái. Mạnh ở nhát mở màn."
+                },
+                {
+                  "id": "delicate-watch",
+                  "qty": "∞",
+                  "why": "+20% sát thương mỗi cái, vỡ khi máu xuống dưới 25%. Merc bất tử nhiều nên giữ được lâu."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "57-leaf-clover",
+                  "why": "Purity làm xui, Clover bị triệt tiêu."
+                },
+                {
+                  "id": "bandolier",
+                  "why": "Purity làm xui, hộp đạn khó rơi."
+                },
+                {
+                  "id": "soldiers-syringe",
+                  "why": "Light Flux giảm tốc đánh, Syringe bù lại vô ích; tốc đánh còn làm Rising Thunder bay thấp hơn."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "slicing-winds-kich-do",
+          "name": "Slicing Winds kích đồ",
+          "desc": "Slicing Winds chém 8 nhát vào tối đa 3 địch, mỗi nhát kích đồ đầy đủ (hệ số 1,0), và không khoá Merc lại như Eviscerate. Theo wiki, Slicing Winds gây 1150% lên 1 mục tiêu (gồm cả Expose), hơn Eviscerate. Dồn đồ kích khi đánh trúng. Mở khoá Slicing Winds: thành tựu Mercenary: Ethereal.",
+          "skills": "Laser Sword / Whirlwind / Blinding Assault / Slicing Winds",
+          "core": [
+            "ukulele",
+            "atg-missile-mk-1",
+            "leeching-seed",
+            "focus-crystal"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "ukulele",
+                  "qty": "2–4",
+                  "why": "Sét lan sang nhiều địch. Thêm cái chỉ thêm 2 mục tiêu, sát thương không tăng."
+                },
+                {
+                  "id": "atg-missile-mk-1",
+                  "qty": "∞"
+                },
+                {
+                  "id": "focus-crystal",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên địch trong 13m mỗi cái. Merc đánh cận chiến nên gần như luôn có."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "molten-perforator",
+                  "qty": "∞",
+                  "why": "Đồ boss, gặp là lấy."
+                },
+                {
+                  "id": "57-leaf-clover",
+                  "qty": "1–3",
+                  "why": "Tăng may mắn cho mọi tỉ lệ kích. Cái sau thêm ít hơn cái trước."
+                },
+                {
+                  "id": "sticky-bomb",
+                  "qty": "10–20",
+                  "why": "Mỗi cái +5% tỉ lệ, 20 cái là 100%. Sát thương bom không tăng theo số lượng."
+                },
+                {
+                  "id": "lysate-cell",
+                  "qty": "∞",
+                  "why": "Mỗi cái +1 lượt Slicing Winds. Dùng chồng lên nhau được vì skill không khoá Merc."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Mỗi nhát trúng hồi máu, Slicing Winds chém 8 nhát mỗi địch."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Cận chiến thì bị quái nhỏ đánh dồn, món này trừ thẳng sát thương mỗi đòn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "brilliant-behemoth",
+                  "qty": "1",
+                  "why": "Mọi đòn nổ thêm 60% sát thương; theo wiki còn gây thêm 1 lớp Expose. Thêm cái chỉ tăng bán kính nổ."
+                },
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "2–4",
+                  "why": "Laser Sword nhanh hơn, nhưng wiki lưu ý tốc đánh làm Whirlwind lướt ngắn hơn. Lấy vừa phải."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "plasma-shrimp",
+                  "why": "Món Void: làm biến mất toàn bộ AtG Missile Mk. 1."
+                },
+                {
+                  "id": "purity",
+                  "why": "Làm xui: mọi tỉ lệ kích đều giảm."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "don-nang-kich-band",
+          "name": "Đòn nặng kích Band",
+          "desc": "Rising Thunder (550%) và Focused Assault (700%) đều trên 400%, kích Kjaro's và Runald's Band. Band hồi 10 giây, nên đây là build dồn sát thương phát mở màn để hạ boss và elite. Mở khoá Focused Assault: thành tựu Mercenary: Flash of Blades.",
+          "skills": "Laser Sword / Rising Thunder / Focused Assault / Slicing Winds",
+          "core": [
+            "kjaros-band",
+            "runalds-band",
+            "focus-crystal",
+            "armor-piercing-rounds"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "kjaros-band",
+                  "qty": "∞",
+                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                },
+                {
+                  "id": "runalds-band",
+                  "qty": "∞",
+                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "focus-crystal",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên địch trong 13m mỗi cái. Merc đánh cận chiến nên gần như luôn có."
+                },
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                },
+                {
+                  "id": "crowbar",
+                  "qty": "∞",
+                  "why": "+75% lên địch còn trên 90% máu mỗi cái: đúng nhát mở màn có Band."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Đủ 10 cái là 100% chí mạng."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Cận chiến thì bị quái nhỏ đánh dồn, món này trừ thẳng sát thương mỗi đòn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "delicate-watch",
+                  "qty": "∞",
+                  "why": "+20% sát thương mỗi cái, vỡ khi máu xuống dưới 25%."
+                },
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Mỗi nhát trúng hồi máu."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "singularity-band",
+                  "why": "Món Void: làm biến mất Kjaro's và Runald's Band."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "Mercenary bất tử trong lúc Eviscerate (và 0,6 giây sau đó) và lúc lướt Blinding Assault. Đánh trúng địch đang bị Expose gây thêm 350% và giảm hồi chiêu mọi skill. Wiki lưu ý: tốc đánh làm Whirlwind và Rising Thunder lướt ngắn hơn, nên Merc không cần dồn Soldier's Syringe như các tướng bắn."
     },
     {
       "id": "rex",
