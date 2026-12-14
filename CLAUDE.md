@@ -25,6 +25,7 @@ Site tĩnh tra cứu lối chơi Risk of Rain 2, đẩy lên GitHub Pages (nhán
       "iconUrl": "https://static.wikia.nocookie.net/...",
       "styles": [
         { "name": "M99 kích Band",            // tên chiến thuật
+          "difficulty": 3,                     // độ khó build 1–5 sao, bắt buộc
           "desc": "1–2 câu: chiến thuật là gì, vì sao các món hợp nhau",
           "skills": "Primary / Secondary / Utility / Special",   // tuỳ chọn
           "core": ["kjaros-band", "runalds-band", "laser-scope"] } // 3–6 món chủ chốt, id trong items.json
@@ -37,6 +38,15 @@ Site tĩnh tra cứu lối chơi Risk of Rain 2, đẩy lên GitHub Pages (nhán
 **Style là chiến thuật**, không phải bộ skill. Ví dụ: "spam tên lửa" gồm Gesture of the Drowned, Fuel Cell, Disposable Missile Launcher, Pocket I.C.B.M. Mỗi style xoay quanh vài món chủ chốt (`core`) hợp nhau. Style của tướng ghép bộ skill với chiến thuật đồ hợp với bộ skill đó (VD: skill đánh trên 400% thì kích Band). Mọi id trong `core` phải có trong `items.json`.
 
 **Không để món Void chung với món gốc nó làm biến mất** (VD Singularity Band làm biến mất Kjaro's Band và Runald's Band; Needletick làm biến mất Tri-Tip Dagger; Newly Hatched Zoea làm biến mất mọi đồ boss). Không để chung cặp món phá nhau (Purity làm xui nên phá đồ dựa vào tỉ lệ; Light Flux Pauldron giảm 50% tốc đánh). Band hồi 10 giây: là build dồn sát thương phát đầu, không phải spam.
+
+**`difficulty` (1–5 sao)** đo độ khó gom và chơi build: 1 = đồ trắng/xanh dễ gặp, skill mặc định, chơi đơn giản; 3 = cần vài món đỏ/Void hoặc skill mở khoá; 5 = cần nhiều đồ đỏ/boss/Lunar (hoặc phải biến thành Heretic), hoặc thao tác khó. Site hiện thành sao ở thẻ style và trang build.
+
+**Rule soát số lượng** (đã kiểm trên wiki, nhiều lỗi check-data không tự bắt được):
+- Hồi chiêu không xuống dưới 0,5 giây. Alien Head giảm theo % trước, Purity trừ thẳng sau: skill hồi ngắn thì 1 Purity (+1 Alien Head) đã chạm đáy, thêm là phí.
+- Món có trần hoặc chỉ tăng phạm vi không ghi `∞`: Sticky Bomb (20 cái = 100%), Tri-Tip Dagger và Needletick (10), Lens-Maker's Glasses (10; trừ Railgunner vì chí mạng đổi thành sát thương chí mạng), Ukulele và Unstable Tesla Coil (chỉ thêm mục tiêu), Frost Relic, Interstellar Desk Plant, Brilliant Behemoth (chỉ tăng bán kính), Rose Buckler (giáp giảm dần). check-data có danh sách này (`CAPPED`).
+- Shatterspleen, Harvester's Scythe, Predatory Instincts mỗi món +5% chí mạng: có thêm món thì 9 Lens-Maker's là đủ.
+- Build có Band: đừng giảm hồi chiêu skill đánh nặng xuống dưới 10 giây quá nhiều, cú thêm sẽ không kích Band.
+- Hệ số kích (proc coefficient) nhân với tỉ lệ: 10% × 3,0 = 30%, không phải chắc chắn.
 
 Sửa xong thì chạy `node tools/check-data.mjs` để kiểm tra.
 

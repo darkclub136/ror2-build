@@ -29,7 +29,7 @@
   .skills { font-size:13px; color:var(--muted); }
   .empty { color:var(--muted); }
   .note { margin:0 0 14px; padding:10px 14px; border:1px dashed var(--line); border-radius:8px; color:var(--muted); font-size:14px; }
-  .core { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
   .item { display:flex; align-items:center; gap:6px; padding:3px 8px 3px 3px; border:1px solid var(--r,#888); border-radius:6px; font-size:13px; background:#12151b; }
   .item img { width:28px; height:28px; }
   .item:hover { background:#1f2430; }
@@ -40,6 +40,9 @@
   .legend { color:var(--muted); font-size:13px; margin:-6px 0 16px; }
   .legend b { color:var(--accent); }
   .group { margin:0 0 18px; }
+  .diff { font-size:13px; color:var(--muted); margin:0 0 6px; }
+  .diff b { color:var(--accent); letter-spacing:1px; }
+  .diff b span { color:var(--line); }
   .group h2 { font-size:16px; margin:0 0 2px; }
   .group .hint { color:var(--muted); font-size:13px; margin:0 0 8px; }
   .row { display:flex; align-items:center; gap:12px; background:var(--card); border:1px solid var(--line); border-left:4px solid var(--r,#888); border-radius:8px; padding:8px 12px; margin-bottom:6px; }
@@ -82,15 +85,19 @@
   }
 
   // Món chủ chốt: lấy tên, độ hiếm, link Wiki từ data/items.json theo id.
-  const core = st => st.core ? `<div class="core">${st.core.map(id => ITEMS[id]).filter(Boolean).map(i => `
+  const core = st => st.core ? `<div class="chips">${st.core.map(id => ITEMS[id]).filter(Boolean).map(i => `
     <a class="item ${i.rarity}" href="https://riskofrain2.fandom.com/wiki/${encodeURIComponent(i.wiki)}" target="_blank" rel="noopener" title="${i.desc.replace(/"/g, "&quot;")}">
       <img src="img/items/${i.id}.png" alt="" loading="lazy">${i.name}</a>`).join("")}</div>` : "";
+
+  // Độ khó build 1–5 sao: tính cả độ hiếm của món cốt lõi, số món cần gom, skill phải mở khoá và thao tác.
+  const DIFF = ["", "Rất dễ", "Dễ", "Vừa", "Khó", "Rất khó"];
+  const stars = st => st.difficulty ? `<div class="diff" title="Độ khó build: món cốt lõi hiếm hay dễ gặp, cần gom bao nhiêu, skill có phải mở khoá không, có cần thao tác khéo không.">Độ khó: <b>${"★".repeat(st.difficulty)}<span>${"★".repeat(5 - st.difficulty)}</span></b> ${DIFF[st.difficulty]}</div>` : "";
 
   function hero(s) {
     document.title = `RoR2 Build – ${s.name}`;
     app.innerHTML = `<h1><a class="back" href="#/">← Tướng</a>${s.name}${tags(s)}</h1>${s.note ? `<p class="note">${s.note}</p>` : ""}
       <div class="styles">${s.styles.length ? s.styles.map(st => `
-        <div class="style"><h2>${st.name}</h2><p>${st.desc}</p>${st.skills ? `<div class="skills">${st.skills}</div>` : ""}${core(st)}
+        <div class="style"><h2>${st.name}</h2>${stars(st)}<p>${st.desc}</p>${st.skills ? `<div class="skills">${st.skills}</div>` : ""}${core(st)}
           ${st.build ? `<a class="more" href="#/${s.id}/${st.id}">Xem build chi tiết →</a>` : ""}</div>`).join("")
         : `<p class="empty">Đang cập nhật.</p>`}</div>`;
   }
@@ -118,7 +125,7 @@
   };
   function build(s, st) {
     document.title = `RoR2 Build – ${st.name}`;
-    app.innerHTML = `<h1><a class="back" href="#/${s.id}">← ${s.name}</a>${st.name}</h1>
+    app.innerHTML = `<h1><a class="back" href="#/${s.id}">← ${s.name}</a>${st.name}</h1>${stars(st)}
       <p class="legend"><b>∞</b> = càng nhiều càng tốt (cộng dồn tuyến tính, không có trần). Chạm vào dòng để xem mô tả gốc, bấm tên món (↗) để mở Wiki.</p>
       <p>${st.desc}</p>${st.skills ? `<p class="skills">${st.skills}</p>` : ""}
       ${st.build.filter(g => g.items.length).map(g => `<section class="group ${g.group}">

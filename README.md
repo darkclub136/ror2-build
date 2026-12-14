@@ -7,7 +7,7 @@ Tra cứu lối chơi và build đồ Risk of Rain 2, cho bản gốc + DLC Surv
 ## Cách đọc
 
 - Trang đầu: chọn **Build chung** (chiến thuật dùng được cho mọi tướng) hoặc một tướng.
-- Mỗi lối chơi là một **chiến thuật**, kèm hàng món chủ chốt. Bấm **"Xem build chi tiết →"** để xem nên lấy gì, lấy bao nhiêu.
+- Mỗi lối chơi là một **chiến thuật**, kèm hàng món chủ chốt và **độ khó 1–5 sao** (★ = đồ dễ gặp, chơi đơn giản; ★★★★★ = cần nhiều đồ hiếm hoặc thao tác khó). Bấm **"Xem build chi tiết →"** để xem nên lấy gì, lấy bao nhiêu.
 - Trang build xếp đồ theo **mức cần thiết**, không theo độ hiếm:
 
 | Nhóm | Ý nghĩa |

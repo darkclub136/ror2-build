@@ -9,6 +9,7 @@
         {
           "id": "spam-ten-lua-equipment",
           "name": "Spam tên lửa / equipment",
+          "difficulty": 4,
           "desc": "Gesture of the Drowned bắt equipment tự kích liên tục, Fuel Cell thêm lượt và giảm hồi, Pocket I.C.B.M. mỗi lần bắn thêm 2 tên lửa, Bottled Chaos kích thêm hiệu ứng equipment ngẫu nhiên. Đừng lấy Lysate Cell (làm biến mất Fuel Cell). Tránh equipment cần chọn thời điểm như Preon Accumulator.",
           "core": [
             "gesture-of-the-drowned",
@@ -130,6 +131,7 @@
         {
           "id": "spam-skill-giam-hoi-chieu",
           "name": "Spam skill (giảm hồi chiêu)",
+          "difficulty": 5,
           "desc": "Dồn giảm hồi chiêu để bấm skill mạnh liên tục. Purity giảm thẳng 2 giây nhưng làm xui, nên đừng đi chung đồ dựa vào tỉ lệ. Light Flux Pauldron giảm 50% hồi chiêu nhưng giảm 50% tốc đánh, hợp tướng sống bằng skill (Mercenary, Artificer), không hợp tướng bắn thường.",
           "core": [
             "alien-head",
@@ -224,6 +226,7 @@
         {
           "id": "no-day-chuyen-khi-giet",
           "name": "Nổ dây chuyền khi giết",
+          "difficulty": 3,
           "desc": "Mỗi con chết gây nổ, cột lửa, dao bay sang con khác, dọn bầy quái cực nhanh. Đừng lấy Voidsent Flame (làm biến mất Will-o'-the-wisp).",
           "core": [
             "will-o-the-wisp",
@@ -326,6 +329,7 @@
         {
           "id": "kich-hieu-ung-khi-danh-trung-proc",
           "name": "Kích hiệu ứng khi đánh trúng (proc)",
+          "difficulty": 2,
           "desc": "Đánh càng nhanh càng kích nhiều sét, bom, tên lửa. 57 Leaf Clover tăng may mắn cho mọi tỉ lệ. Tránh Purity (làm xui).",
           "core": [
             "soldiers-syringe",
@@ -437,6 +441,7 @@
         {
           "id": "proc-huyen-thoai",
           "name": "Proc huyền thoại",
+          "difficulty": 4,
           "desc": "Đồ đỏ tự dọn bầy, không cần tướng mạnh. Sentient Meat Hook có 20% mỗi đòn bắn móc vào tối đa 10 địch. Unstable Tesla Coil tự giật 3 địch mỗi 0,5 giây (tắt 10 giây rồi bật lại). 57 Leaf Clover tăng tỉ lệ của Meat Hook.",
           "core": [
             "sentient-meat-hook",
@@ -531,6 +536,7 @@
         {
           "id": "chi-mang-chay-mau",
           "name": "Chí mạng + chảy máu",
+          "difficulty": 4,
           "desc": "Lens-Maker's Glasses đủ 10 cái là 100% chí mạng. Shatterspleen làm mọi đòn chí mạng gây chảy máu, địch đang chảy máu nổ lan khi chết. Laser Scope tăng sát thương chí mạng, Harvester's Scythe hồi máu, Predatory Instincts tăng tốc đánh. Đừng lấy Lost Seer's Lenses (làm biến mất Lens-Maker's) hay Needletick (làm biến mất Tri-Tip Dagger).",
           "core": [
             "lens-makers-glasses",
@@ -632,6 +638,7 @@
         {
           "id": "don-nang-kich-band",
           "name": "Đòn nặng kích Band",
+          "difficulty": 2,
           "desc": "Band kích khi 1 đòn gây trên 400% sát thương. Band hồi 10 giây, nên mạnh ở phát mở màn và đánh boss. Hợp skill đánh nặng: Railgunner, Loader, Ballista, Orbital Probe. Chọn Kjaro + Runald hoặc Singularity Band, không lấy cả hai.",
           "core": [
             "kjaros-band",
@@ -664,8 +671,8 @@
                 },
                 {
                   "id": "alien-head",
-                  "qty": "2–3",
-                  "why": "Skill đánh nặng hồi nhanh hơn. Cái sau giảm ít hơn cái trước."
+                  "qty": "1–2",
+                  "why": "Skill đánh nặng hồi nhanh hơn. Band vẫn hồi 10 giây, nên giảm quá nhiều thì có cú không kích Band."
                 }
               ]
             },
@@ -712,6 +719,7 @@
         {
           "id": "don-debuff-death-mark",
           "name": "Dồn debuff (Death Mark)",
+          "difficulty": 3,
           "desc": "Địch dính từ 4 hiệu ứng xấu khác loại thì nhận thêm 50% sát thương từ mọi nguồn. Mỗi món một loại: chảy máu (Tri-Tip Dagger), làm chậm (Chronobauble), giảm giáp (Symbiotic Scorpion, Shattering Justice). Đốt từ Gasoline hay Molten Perforator cũng tính. Hiệu ứng do đồng đội gây cũng tính, nên rất hợp chơi đội. Đừng lấy Tentabauble (làm biến mất Chronobauble).",
           "core": [
             "death-mark",
@@ -813,6 +821,7 @@
         {
           "id": "khien-transcendence",
           "name": "Khiên Transcendence",
+          "difficulty": 3,
           "desc": "Transcendence đổi gần hết máu thành khiên tự hồi, mọi món tăng máu thành tăng khiên. Plasma Shrimp bắn tên lửa mỗi đòn khi còn khiên, nên gần như luôn kích.",
           "core": [
             "transcendence",
@@ -903,6 +912,7 @@
         {
           "id": "doi-quan-linh-drone",
           "name": "Đội quân lính / drone",
+          "difficulty": 5,
           "desc": "Để lính và drone đánh thay. Spare Drone Parts tăng tốc đánh, giảm hồi chiêu và cho drone bắn tên lửa. Đừng lấy Newly Hatched Zoea: nó làm biến mất mọi món vàng (boss).",
           "core": [
             "spare-drone-parts",
@@ -989,6 +999,7 @@
         {
           "id": "trau-bo-hoi-mau",
           "name": "Trâu bò hồi máu",
+          "difficulty": 2,
           "desc": "Nhiều máu, trừ thẳng sát thương mỗi đòn, hồi máu mạnh. Hồi tràn máu thành giáp ảo nhờ Aegis.",
           "core": [
             "bison-steak",
@@ -1096,6 +1107,7 @@
         {
           "id": "double-tap-proc",
           "name": "Double Tap kích đồ",
+          "difficulty": 1,
           "desc": "Chiến thuật mạnh và dễ nhất của Commando: dồn tốc đánh và đồ kích khi đánh trúng. Mỗi viên Double Tap đều có thể bắn sét, tên lửa, gắn bom. Tactical Slide cho bắn trong lúc trượt.",
           "skills": "Double Tap / Phase Round / Tactical Slide / Suppressive Fire",
           "core": [
@@ -1212,6 +1224,7 @@
         {
           "id": "spam-suppressive-fire",
           "name": "Spam Suppressive Fire",
+          "difficulty": 3,
           "desc": "Suppressive Fire bắn số viên bằng 6 × tốc đánh và gây choáng, viên nào cũng kích đồ. Thêm lượt và giảm hồi chiêu để gần như lúc nào cũng có thể khoá địch tại chỗ.",
           "skills": "Double Tap / Phase Round / Tactical Dive / Suppressive Fire",
           "core": [
@@ -1251,7 +1264,8 @@
                 },
                 {
                   "id": "ukulele",
-                  "qty": "∞"
+                  "qty": "2–4",
+                  "why": "Sét lan sang nhiều địch. Thêm cái chỉ thêm 2 mục tiêu, sát thương không tăng."
                 },
                 {
                   "id": "atg-missile-mk-1",
@@ -1326,6 +1340,7 @@
         {
           "id": "spam-phase-round",
           "name": "Spam Phase Round",
+          "difficulty": 3,
           "desc": "Phase Round xuyên địch và địa hình, mỗi lần xuyên mạnh thêm 40%. Hồi chiêu gốc 3 giây: Purity giảm thẳng 2 giây, thêm 1–2 Alien Head là chạm mức đáy 0,5 giây, bắn gần như liên tục. Sau đó dồn sát thương cho từng phát.",
           "skills": "Double Tap / Phase Round / Tactical Dive / Suppressive Fire",
           "core": [
@@ -1448,6 +1463,7 @@
         {
           "id": "flurry-chi-mang",
           "name": "Flurry chí mạng",
+          "difficulty": 3,
           "desc": "Flurry bắn 3 mũi tên, chí mạng thì bắn 6. Đủ 100% chí mạng là mọi loạt 6 mũi, mỗi mũi kích đồ, Predatory Instincts luôn đầy tốc đánh. Theo wiki, chí mạng từ 26% trở lên thì Flurry kích đồ nhiều hơn Strafe. Mở khoá Flurry: thành tựu Huntress: Finishing Touch.",
           "skills": "Flurry / Laser Glaive / Phase Blink / Ballista",
           "core": [
@@ -1553,6 +1569,7 @@
         {
           "id": "strafe-chay-ban",
           "name": "Strafe chạy bắn kích đồ",
+          "difficulty": 1,
           "desc": "Strafe bắn 2 mũi mỗi giây, hệ số kích 1,0, tự tìm mục tiêu, bắn được khi đang chạy. Dồn tốc đánh và đồ kích khi đánh trúng, rồi chạy vòng quanh bầy quái. Dễ chơi nhất cho người mới.",
           "skills": "Strafe / Laser Glaive / Blink / Ballista",
           "core": [
@@ -1670,6 +1687,7 @@
         {
           "id": "ballista-kich-band",
           "name": "Ballista kích Band",
+          "difficulty": 2,
           "desc": "Ballista bắn 3 phát 900%, phát đầu kích cả Kjaro's và Runald's Band. Ballista hồi 12 giây, Band hồi 10 giây, nên lần nào dùng Ballista Band cũng đã sẵn sàng. Dồn sát thương cho loạt bắn đó để hạ boss. Mở khoá Ballista: thành tựu Huntress: Piercing Wind.",
           "skills": "Strafe / Laser Glaive / Blink / Ballista",
           "core": [
@@ -1775,6 +1793,7 @@
         {
           "id": "backstab-chay-mau",
           "name": "Backstab chảy máu",
+          "difficulty": 4,
           "desc": "Đánh sau lưng luôn chí mạng, Shatterspleen biến mỗi viên chí mạng thành chảy máu, địch chết nổ lan sang con khác. Burst bắn 5 viên mỗi phát nên chồng chảy máu rất nhanh. Wiki lưu ý chảy máu hết trong lúc nạp đạn, nên cần tốc đánh để nạp nhanh.",
           "skills": "Burst / Serrated Dagger / Smoke Bomb / Lights Out",
           "core": [
@@ -1885,6 +1904,7 @@
         {
           "id": "lights-out-xoay-vong",
           "name": "Lights Out xoay vòng",
+          "difficulty": 3,
           "desc": "Lights Out giết được là hồi lại mọi skill và đạn. Dồn sát thương phát đầu (Crowbar, chí mạng sau lưng) để mỗi phát Lights Out đều giết, rồi bắn tiếp con khác liên tục. Mở khoá Blast: thành tựu Bandit: Classic Man.",
           "skills": "Blast / Serrated Dagger / Smoke Bomb / Lights Out",
           "core": [
@@ -2001,6 +2021,7 @@
         {
           "id": "desperado-kich-band",
           "name": "Desperado kích Band",
+          "difficulty": 3,
           "desc": "Desperado bắn 600%, trên ngưỡng 400% nên kích Kjaro's và Runald's Band. Mỗi lần giết bằng Desperado được 1 dấu, cộng 10% sát thương Desperado, mất khi sang màn mới. Band hồi 10 giây, nên đây là build dồn sát thương phát đầu để hạ boss và elite. Mở khoá Desperado: thành tựu Bandit: B&E.",
           "skills": "Blast / Serrated Dagger / Smoke Bomb / Desperado",
           "core": [
@@ -2110,6 +2131,7 @@
         {
           "id": "power-saw-kich-do",
           "name": "Power-Saw kích đồ",
+          "difficulty": 2,
           "desc": "Power-Saw cưa 10 nhát mỗi giây, mỗi nhát kích đồ đầy đủ (hệ số 1,0). Power Mode cầm 2 cưa thì 20 nhát mỗi giây. Leeching Seed hồi máu cực nhanh, cận chiến lì đòn với giáp của Power Mode. Mở khoá Power-Saw: thành tựu MUL-T: Gotcha!; Power Mode: MUL-T: Seventh Day.",
           "skills": "Power-Saw / Blast Canister / Transport Mode / Power Mode",
           "core": [
@@ -2220,6 +2242,7 @@
         {
           "id": "rebar-crowbar-band",
           "name": "Rebar Puncher + Crowbar",
+          "difficulty": 2,
           "desc": "Rebar Puncher bắn 1 thanh thép xuyên 600%: trên 400% nên kích Band, và wiki khuyên đi với Crowbar (thêm sát thương lên địch còn trên 90% máu). Vài Crowbar là 1 phát hạ cả Stone Golem. Tránh đồ gây sát thương theo thời gian vì chúng làm địch tụt dưới 90% máu trước phát bắn.",
           "skills": "Rebar Puncher / Blast Canister / Transport Mode / Retool",
           "core": [
@@ -2325,6 +2348,7 @@
         {
           "id": "scrap-launcher-purity",
           "name": "Scrap Launcher + Purity",
+          "difficulty": 4,
           "desc": "Scrap Launcher bắn tên lửa nổ 360%, giữ 4 phát, hồi 1,5 giây. Wiki: 1 Purity là hồi chiêu chạm đáy 0,5 giây, hoả lực tăng vọt. Brilliant Behemoth nổ ít nhất 2 lần mỗi phát trúng (lúc chạm và với mỗi địch dính vụ nổ). Mở khoá Scrap Launcher: thành tựu MUL-T: Pest Control.",
           "skills": "Scrap Launcher / Blast Canister / Transport Mode / Retool",
           "core": [
@@ -2432,6 +2456,7 @@
         {
           "id": "turret-fungus-kich-do",
           "name": "Turret đứng yên + Bustling Fungus",
+          "difficulty": 1,
           "desc": "TR12 Gauss Turret không di chuyển, nên luôn được Bustling Fungus hồi máu (wiki). Đặt 2 turret gần nhau là chúng hồi máu cho nhau và cho cả bạn đứng giữa. Dồn tốc đánh và đồ kích khi đánh trúng: mỗi món nhân 3 vì turret hưởng hết.",
           "skills": "Bouncing Grenades / Pressure Mines / Bubble Shield / TR12 Gauss Auto-Turret",
           "core": [
@@ -2559,6 +2584,7 @@
         {
           "id": "thermal-harpoons-purity",
           "name": "Thermal Harpoons + Purity",
+          "difficulty": 4,
           "desc": "Thermal Harpoons phóng tối đa 4 lao tự tìm mục tiêu, mỗi lao 500%: trên 400% nên kích Band. Wiki: 1 Purity là hồi chiêu chạm đáy 0,5 giây; Pocket I.C.B.M. nhân 3 số lao. Build không dựa vào tỉ lệ nên Purity không hại gì. Mở khoá Thermal Harpoons: thành tựu Engineer: Zero Sum.",
           "skills": "Bouncing Grenades / Pressure Mines / Thermal Harpoons / TR12 Gauss Auto-Turret",
           "core": [
@@ -2677,6 +2703,7 @@
         {
           "id": "turret-di-dong-drone-parts",
           "name": "Turret di động + Spare Drone Parts",
+          "difficulty": 4,
           "desc": "TR58 Carbonizer Turret đi theo bạn, bắn laser làm chậm. Wiki: Spare Drone Parts làm turret mạnh vượt bậc (tốc đánh, súng máy, tên lửa). Laser Cutter vừa đánh vừa hồi máu cho turret. Hợp chơi đội và màn chạy nhiều. Mở khoá Carbonizer: thành tựu Engineer: Better With Friends; Laser Cutter: Engineer: Mad Scientist; Spider Mines: Engineer: 100% Calculated.",
           "skills": "Laser Cutter / Spider Mines / Bubble Shield / TR58 Carbonizer Turret",
           "core": [
@@ -2793,6 +2820,7 @@
         {
           "id": "dot-ignition-tank",
           "name": "Đốt (Ignition Tank)",
+          "difficulty": 2,
           "desc": "Flame Bolt và Flamethrower đều gây đốt. Ignition Tank làm đốt mạnh gấp nhiều lần (wiki: tăng sát thương rất lớn), Gasoline lan lửa khi giết, Molotov rải biển lửa. Flamethrower đốt 22 nhát, khoảng một nửa gây đốt, tỉ lệ này phụ thuộc may mắn.",
           "skills": "Flame Bolt / Charged Nano-Bomb / Snapfreeze / Flamethrower",
           "core": [
@@ -2888,6 +2916,7 @@
         {
           "id": "nano-bomb-kich-band",
           "name": "Nano-Bomb kích Band",
+          "difficulty": 2,
           "desc": "Charged Nano-Bomb gây 400–2000%, sạc đầy là vượt xa 400% nên kích Kjaro's và Runald's Band; wiki nói Band tăng sát thương Nano-Bomb và Nano-Spear rất lớn. Bom còn bắn tia vào địch xung quanh khi bay. Band hồi 10 giây, nên dồn sát thương cho phát mở màn.",
           "skills": "Flame Bolt / Charged Nano-Bomb / Snapfreeze / Ion Surge",
           "core": [
@@ -2989,6 +3018,7 @@
         {
           "id": "plasma-bolt-behemoth",
           "name": "Plasma Bolt + Behemoth",
+          "difficulty": 3,
           "desc": "Plasma Bolt bắn đạn nổ 280%, giữ 4 phát, hồi nhanh hơn theo tốc đánh. Brilliant Behemoth nổ thêm ở mỗi lần trúng: theo wiki, đạn nổ như Plasma Bolt kích Behemoth cả lúc chạm lẫn với mỗi địch dính vụ nổ. Dễ trúng hơn Flame Bolt, dọn bầy tốt hơn. Mở khoá Plasma Bolt: thành tựu Artificer: Massacre.",
           "skills": "Plasma Bolt / Charged Nano-Bomb / Snapfreeze / Ion Surge",
           "core": [
@@ -3101,6 +3131,7 @@
         {
           "id": "spam-skill-bat-tu",
           "name": "Spam skill bất tử",
+          "difficulty": 5,
           "desc": "Dồn giảm hồi chiêu để xoay vòng Eviscerate và Blinding Assault, hai skill làm Merc bất tử. Rising Thunder hồi 2,5 giây, 1 Purity là gần như dùng liên tục, vừa đánh vừa bay lên né đòn. Build không dựa vào tỉ lệ nên Purity không hại gì. Mở khoá Rising Thunder: thành tựu Mercenary: Demon of the Skies.",
           "skills": "Laser Sword / Rising Thunder / Blinding Assault / Eviscerate",
           "core": [
@@ -3216,6 +3247,7 @@
         {
           "id": "slicing-winds-kich-do",
           "name": "Slicing Winds kích đồ",
+          "difficulty": 3,
           "desc": "Slicing Winds chém 8 nhát vào tối đa 3 địch, mỗi nhát kích đồ đầy đủ (hệ số 1,0), và không khoá Merc lại như Eviscerate. Theo wiki, Slicing Winds gây 1150% lên 1 mục tiêu (gồm cả Expose), hơn Eviscerate. Dồn đồ kích khi đánh trúng. Mở khoá Slicing Winds: thành tựu Mercenary: Ethereal.",
           "skills": "Laser Sword / Whirlwind / Blinding Assault / Slicing Winds",
           "core": [
@@ -3326,6 +3358,7 @@
         {
           "id": "don-nang-kich-band",
           "name": "Đòn nặng kích Band",
+          "difficulty": 3,
           "desc": "Rising Thunder (550%) và Focused Assault (700%) đều trên 400%, kích Kjaro's và Runald's Band. Band hồi 10 giây, nên đây là build dồn sát thương phát mở màn để hạ boss và elite. Mở khoá Focused Assault: thành tựu Mercenary: Flash of Blades.",
           "skills": "Laser Sword / Rising Thunder / Focused Assault / Slicing Winds",
           "core": [
@@ -3431,6 +3464,7 @@
         {
           "id": "seed-barrage-hoi-mau",
           "name": "Seed Barrage + hồi máu",
+          "difficulty": 3,
           "desc": "Seed Barrage bắn quả 450%, hồi chỉ 0,5 giây nhưng mỗi phát trả 15% máu hiện tại. Dồn đồ hồi máu để bắn liên tục mà không cạn máu: Medkit tự kích sau mỗi lần trả máu, Rejuvenation Rack nhân đôi mọi lượng hồi.",
           "skills": "DIRECTIVE: Inject / Seed Barrage / Bramble Volley / Tangling Growth",
           "core": [
@@ -3537,6 +3571,7 @@
         {
           "id": "death-mark-weaken",
           "name": "Death Mark",
+          "difficulty": 3,
           "desc": "Death Mark cần địch dính từ 4 hiệu ứng xấu khác loại, khi đó địch nhận thêm 50% sát thương. REX tự có 2 loại: Weaken từ Natural Toxins và rễ trói từ Tangling Growth (wiki). Chỉ cần thêm 2 loại từ đồ là kích được.",
           "skills": "DIRECTIVE: Inject / Seed Barrage / DIRECTIVE: Disperse / Tangling Growth",
           "core": [
@@ -3651,6 +3686,7 @@
         {
           "id": "charged-gauntlet-band",
           "name": "Charged Gauntlet kích Band",
+          "difficulty": 2,
           "desc": "Charged Gauntlet đấm 600–2700% tuỳ tốc độ lao, Thunderslam 2000%: cú nào cũng vượt xa 400%, kích Kjaro's và Runald's Band, và đồ tính theo tổng sát thương (Ukulele, AtG) cũng ăn theo cú đấm. Band hồi 10 giây nên mạnh nhất ở cú mở màn và đánh boss. Mở khoá Thunderslam: thành tựu Loader: The Thunderdome.",
           "skills": "Knuckleboom / Grapple Fist / Charged Gauntlet / Thunderslam",
           "core": [
@@ -3762,6 +3798,7 @@
         {
           "id": "knuckleboom-pylon-kich-do",
           "name": "Knuckleboom + Pylon kích đồ",
+          "difficulty": 2,
           "desc": "Knuckleboom đấm 320% mỗi 0,6 giây, kích đồ đầy đủ, mỗi cú cho giáp ảo. M551 Pylon giật 6 địch mỗi giây trong 14 giây; tối đa 3 pylon cùng lúc (wiki). Dồn đồ kích khi đánh trúng để vừa đấm vừa dọn bầy.",
           "skills": "Knuckleboom / Spiked Fist / Charged Gauntlet / M551 Pylon",
           "core": [
@@ -3884,6 +3921,7 @@
         {
           "id": "doc-death-mark",
           "name": "Độc + Death Mark",
+          "difficulty": 4,
           "desc": "Dùng Poison mặc định: rải độc lên cả bầy bằng Epidemic (lan tới 20 mục tiêu), rồi đi tìm bầy khác. Dồn các món wiki nói tăng sát thương độc. Độc là 1 loại hiệu ứng xấu, thêm 3 loại từ đồ là kích Death Mark (+50% sát thương nhận vào).",
           "skills": "Vicious Wounds / Neurotoxin / Caustic Leap / Epidemic",
           "core": [
@@ -3989,6 +4027,7 @@
         {
           "id": "blight-spam-skill",
           "name": "Blight spam skill",
+          "difficulty": 4,
           "desc": "Blight cộng dồn mỗi lần dùng skill độc, nhưng theo wiki thời gian không làm mới theo lớp, nên cần giảm hồi chiêu để chồng nhiều lớp. Ravenous Bite hồi 2 giây, cắn hồi máu và giết địch yếu nhanh hơn. Mở khoá Blight: thành tựu Acrid: Easy Prey; Ravenous Bite: Acrid: Bad Medicine.",
           "skills": "Vicious Wounds / Ravenous Bite / Caustic Leap / Epidemic",
           "core": [
@@ -4103,6 +4142,7 @@
         {
           "id": "orbital-probe-band",
           "name": "Orbital Probe kích Band",
+          "difficulty": 2,
           "desc": "Orbital Probe gọi 3 quả 1000% từ trên trời: vượt xa 400% nên kích Kjaro's và Runald's Band. Band hồi 10 giây, nên quả đầu kích Band, hai quả sau vẫn 1000%. Đây là build dồn sát thương để hạ boss và elite. Quả rơi chậm vài giây, nhắm trước chỗ địch sẽ đứng.",
           "skills": "Vulcan Shotgun / Power Tazer / Orbital Probe / Beacon: Healing + Beacon: Shocking",
           "core": [
@@ -4200,6 +4240,7 @@
         {
           "id": "vulcan-shotgun-kich-do",
           "name": "Vulcan Shotgun kích đồ",
+          "difficulty": 1,
           "desc": "Vulcan Shotgun bắn 8 viên, mỗi viên kích đồ (hệ số 0,75). Giữ nút để gom đạn bắn xa hơn, tốc đánh làm gom nhanh hơn. Dồn đồ kích khi đánh trúng, đứng gần mà bắn. Beacon: Shocking khoá chân bầy quái để bắn.",
           "skills": "Vulcan Shotgun / Power Tazer / Orbital Probe / Beacon: Healing + Beacon: Shocking",
           "core": [
@@ -4324,6 +4365,7 @@
         {
           "id": "m99-supercharge-band",
           "name": "M99 + Supercharge kích Band",
+          "difficulty": 3,
           "desc": "M99 bắn 1000%, Supercharge 4000% (sát thương điểm yếu x1,5): phát nào cũng vượt xa 400%, kích Kjaro's và Runald's Band. Nạp đạn đúng lúc (Active Reload) thì phát sau thêm 500% sát thương gốc. Band hồi 10 giây, nên đây là build hạ boss và elite bằng từng phát lớn. Theo wiki, Supercharge có hệ số kích 3,0, kích đồ rất dễ.",
           "skills": "XQR Smart Round System / M99 Sniper / Concussion Device / Supercharge",
           "core": [
@@ -4434,6 +4476,7 @@
         {
           "id": "hh44-kich-do",
           "name": "HH44 bắn nhanh kích đồ",
+          "difficulty": 2,
           "desc": "HH44 Marksman bắn 400% mỗi phát, 2 phát mỗi giây, không cần nạp đạn (wiki). Mỗi phát kích đồ đầy đủ, và đồ tính theo tổng sát thương (AtG, Ukulele) ăn theo phát 400%. Bắn vào điểm yếu để kích Predatory Instincts. Mở khoá HH44 Marksman: thành tựu Railgunner: Marksman; Polar Field Device: Railgunner: Annihilator.",
           "skills": "XQR Smart Round System / HH44 Marksman / Polar Field Device / Supercharge",
           "core": [
@@ -4567,6 +4610,7 @@
         {
           "id": "do-void-corruption",
           "name": "Dồn đồ Void",
+          "difficulty": 5,
           "desc": "Mỗi món Void nâng Corruption tối thiểu 2% và làm dạng Corrupted tụt chậm hơn (wiki). Từ 13 món Void (26%) thì Suppress dùng vô hạn: hồi 25% máu bất cứ lúc nào. 50 món là khoá luôn ở dạng Corrupted. Gặp món Void nào cũng lấy, ưu tiên món mạnh.",
           "skills": "Drown / Flood / Trespass / Suppress",
           "core": [
@@ -4671,6 +4715,7 @@
         {
           "id": "chi-mang-nap-corruption",
           "name": "Chí mạng nạp Corruption",
+          "difficulty": 3,
           "desc": "Mỗi đòn chí mạng cộng thêm Corruption (2% × hệ số kích, wiki), nên đủ chí mạng là Drown đổ đầy thanh rất nhanh và kéo dài dạng Corrupted. Corrupted Flood bắn ngay 1100%, trên 400% nên kích Kjaro's và Runald's Band.",
           "skills": "Drown / Flood / Trespass / Suppress",
           "core": [
@@ -4789,6 +4834,7 @@
         {
           "id": "purity-hungering-gaze",
           "name": "Purity + Hungering Gaze",
+          "difficulty": 5,
           "desc": "Hungering Gaze nạp lại sau 2 giây; wiki: 1 Purity là còn 0,5 giây (đáy), bắn gần như liên tục. Mỗi lần trúng cộng 1 lớp Ruin; kích Ruin gây 300% + 120% mỗi lớp, nên dồn nhiều lớp là một phát rất lớn, kích luôn cả Band. Cautious Slug bù phần mất máu.",
           "skills": "Hungering Gaze / Slicing Maelstrom / Shadowfade / Ruin",
           "core": [
@@ -4901,6 +4947,7 @@
         {
           "id": "transcendence-shrimp",
           "name": "Transcendence + Plasma Shrimp",
+          "difficulty": 5,
           "desc": "Wiki: Transcendence xoá hẳn phần mất máu liên tục của Heretic, đổi lại máu thành khiên. Còn khiên thì Plasma Shrimp bắn tên lửa mỗi đòn trúng, mà Hungering Gaze bắn rất nhiều mảnh nên tên lửa bay liên tục. Heretic có máu gốc cao nhất game, nên khiên cũng rất dày.",
           "skills": "Hungering Gaze / Slicing Maelstrom / Shadowfade / Ruin",
           "core": [
