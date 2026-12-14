@@ -2789,7 +2789,309 @@
       "id": "artificer",
       "name": "Artificer",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/9/98/Artificer.png/revision/latest/scale-to-width-down/128?cb=20200129200643",
-      "styles": []
+      "styles": [
+        {
+          "id": "dot-ignition-tank",
+          "name": "Đốt (Ignition Tank)",
+          "desc": "Flame Bolt và Flamethrower đều gây đốt. Ignition Tank làm đốt mạnh gấp nhiều lần (wiki: tăng sát thương rất lớn), Gasoline lan lửa khi giết, Molotov rải biển lửa. Flamethrower đốt 22 nhát, khoảng một nửa gây đốt, tỉ lệ này phụ thuộc may mắn.",
+          "skills": "Flame Bolt / Charged Nano-Bomb / Snapfreeze / Flamethrower",
+          "core": [
+            "ignition-tank",
+            "gasoline",
+            "molotov-6-pack"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "ignition-tank",
+                  "qty": "∞",
+                  "why": "Đốt gây thêm 300% sát thương mỗi cái."
+                },
+                {
+                  "id": "gasoline",
+                  "qty": "∞",
+                  "why": "Giết là đốt cả bầy xung quanh, rồi Ignition Tank nhân lên."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Wiki: tốc đánh giúp Artificer sạc Nano-Bomb nhanh hơn, Flamethrower đốt thêm nhát, và giảm hồi chiêu của Flame Bolt / Plasma Bolt."
+                },
+                {
+                  "id": "molten-perforator",
+                  "qty": "∞",
+                  "why": "Đồ boss: quả cầu dung nham gây đốt (wiki)."
+                },
+                {
+                  "id": "molotov-6-pack",
+                  "qty": "1",
+                  "why": "Equipment: 6 chai lửa, mỗi chai để lại vùng cháy. Ignition Tank nhân cả vùng cháy."
+                },
+                {
+                  "id": "57-leaf-clover",
+                  "qty": "1–3",
+                  "why": "Wiki: tỉ lệ gây đốt của Flamethrower phụ thuộc may mắn. Cái sau thêm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "will-o-the-wisp",
+                  "qty": "∞",
+                  "why": "Giết là nổ cột lửa."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "purity",
+                  "why": "Làm xui: Flamethrower gây đốt ít hơn (wiki)."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "why": "Giảm 50% tốc đánh: Flamethrower đốt ít nhát hơn, Flame Bolt hồi chậm."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nano-bomb-kich-band",
+          "name": "Nano-Bomb kích Band",
+          "desc": "Charged Nano-Bomb gây 400–2000%, sạc đầy là vượt xa 400% nên kích Kjaro's và Runald's Band; wiki nói Band tăng sát thương Nano-Bomb và Nano-Spear rất lớn. Bom còn bắn tia vào địch xung quanh khi bay. Band hồi 10 giây, nên dồn sát thương cho phát mở màn.",
+          "skills": "Flame Bolt / Charged Nano-Bomb / Snapfreeze / Ion Surge",
+          "core": [
+            "kjaros-band",
+            "runalds-band",
+            "crowbar",
+            "lens-makers-glasses"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "kjaros-band",
+                  "qty": "∞",
+                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                },
+                {
+                  "id": "runalds-band",
+                  "qty": "∞",
+                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "crowbar",
+                  "qty": "∞",
+                  "why": "Wiki khuyên cho Artificer: +75% sát thương lên địch còn trên 90% máu mỗi cái, đúng phát bom mở màn."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Wiki khuyên cho Artificer. Đủ 10 cái là 100% chí mạng."
+                },
+                {
+                  "id": "laser-scope",
+                  "qty": "∞",
+                  "why": "Mỗi cái +100% sát thương chí mạng."
+                },
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                },
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Wiki: tốc đánh giúp Artificer sạc Nano-Bomb nhanh hơn, Flamethrower đốt thêm nhát, và giảm hồi chiêu của Flame Bolt / Plasma Bolt."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "backup-magazine",
+                  "qty": "1–3",
+                  "why": "Mỗi cái +1 Nano-Bomb. Chỉ phát đầu kích Band (hồi 10 giây), các phát sau vẫn to."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "singularity-band",
+                  "why": "Món Void: làm biến mất Kjaro's và Runald's Band."
+                },
+                {
+                  "id": "lost-seers-lenses",
+                  "why": "Món Void: làm biến mất toàn bộ Lens-Maker's Glasses."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "plasma-bolt-behemoth",
+          "name": "Plasma Bolt + Behemoth",
+          "desc": "Plasma Bolt bắn đạn nổ 280%, giữ 4 phát, hồi nhanh hơn theo tốc đánh. Brilliant Behemoth nổ thêm ở mỗi lần trúng: theo wiki, đạn nổ như Plasma Bolt kích Behemoth cả lúc chạm lẫn với mỗi địch dính vụ nổ. Dễ trúng hơn Flame Bolt, dọn bầy tốt hơn. Mở khoá Plasma Bolt: thành tựu Artificer: Massacre.",
+          "skills": "Plasma Bolt / Charged Nano-Bomb / Snapfreeze / Ion Surge",
+          "core": [
+            "brilliant-behemoth",
+            "soldiers-syringe",
+            "atg-missile-mk-1"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "brilliant-behemoth",
+                  "qty": "1–3",
+                  "why": "Mọi đòn nổ thêm 60% sát thương. Thêm cái chỉ tăng bán kính nổ, nhưng vẫn đáng vì Plasma Bolt là đạn nổ."
+                },
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Wiki: tốc đánh giúp Artificer sạc Nano-Bomb nhanh hơn, Flamethrower đốt thêm nhát, và giảm hồi chiêu của Flame Bolt / Plasma Bolt."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "atg-missile-mk-1",
+                  "qty": "∞",
+                  "why": "Wiki khuyên cho Artificer: mỗi phát lớn có 10% bắn tên lửa."
+                },
+                {
+                  "id": "ukulele",
+                  "qty": "2–4",
+                  "why": "Sét lan sang nhiều địch. Thêm cái chỉ thêm 2 mục tiêu, sát thương không tăng."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Đủ 10 cái là 100% chí mạng."
+                },
+                {
+                  "id": "crowbar",
+                  "qty": "∞",
+                  "why": "+75% sát thương lên địch còn trên 90% máu mỗi cái."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "pocket-icbm",
+                  "qty": "1",
+                  "why": "AtG bắn 3 tên lửa thay vì 1."
+                },
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Mỗi lần trúng hồi máu, vụ nổ trúng nhiều địch."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "plasma-shrimp",
+                  "why": "Món Void: làm biến mất toàn bộ AtG Missile Mk. 1."
+                },
+                {
+                  "id": "purity",
+                  "why": "Làm xui: AtG và Ukulele kích ít hơn."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "why": "Giảm 50% tốc đánh: Plasma Bolt hồi chậm hơn."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "Artificer gây sát thương lớn theo từng phát. Wiki: tốc đánh giúp mọi thứ (sạc Nano-Bomb nhanh hơn, Flamethrower thêm nhát, Flame Bolt / Plasma Bolt hồi nhanh hơn), nên Soldier's Syringe rất tốt. Giữ nút nhảy để lơ lửng trên không, né quái cận chiến. Snapfreeze và Nano-Spear không đóng băng được boss."
     },
     {
       "id": "mercenary",
