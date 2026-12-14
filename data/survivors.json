@@ -3427,7 +3427,221 @@
       "id": "rex",
       "name": "REX",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/7/74/REX.png/revision/latest?cb=20200129200652",
-      "styles": []
+      "styles": [
+        {
+          "id": "seed-barrage-hoi-mau",
+          "name": "Seed Barrage + hồi máu",
+          "desc": "Seed Barrage bắn quả 450%, hồi chỉ 0,5 giây nhưng mỗi phát trả 15% máu hiện tại. Dồn đồ hồi máu để bắn liên tục mà không cạn máu: Medkit tự kích sau mỗi lần trả máu, Rejuvenation Rack nhân đôi mọi lượng hồi.",
+          "skills": "DIRECTIVE: Inject / Seed Barrage / Bramble Volley / Tangling Growth",
+          "core": [
+            "rejuvenation-rack",
+            "medkit",
+            "leeching-seed",
+            "repulsion-armor-plate"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "medkit",
+                  "qty": "∞",
+                  "why": "Wiki: máu trả cho skill cũng kích Medkit. Mỗi cái hồi thêm 5% máu tối đa sau 2 giây."
+                },
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Mỗi lần trúng hồi máu. Seed Barrage nổ trúng nhiều địch."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Wiki: giảm cả phần máu trả cho skill. Mỗi cái trừ thẳng 5 sát thương."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "rejuvenation-rack",
+                  "qty": "∞",
+                  "why": "Mỗi cái +100% mọi lượng hồi máu: Inject, Bramble Volley, Medkit, Leeching Seed."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Đủ 10 cái là 100% chí mạng."
+                },
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                },
+                {
+                  "id": "harvesters-scythe",
+                  "qty": "∞",
+                  "why": "Chí mạng hồi máu, cần có Lens-Maker's."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "titanic-knurl",
+                  "qty": "∞",
+                  "why": "Thêm máu tối đa và hồi máu liên tục."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "kjaros-band",
+                  "qty": "1",
+                  "why": "Seed Barrage 450% kích Band. Band hồi 10 giây nên chỉ là phát thưởng thêm, không cần dồn."
+                },
+                {
+                  "id": "runalds-band",
+                  "qty": "1",
+                  "why": "Như Kjaro's Band, thêm làm chậm."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "transcendence",
+                  "why": "Đổi máu thành khiên: skill vẫn trừ khiên, còn mọi đồ hồi máu thành vô dụng."
+                },
+                {
+                  "id": "safer-spaces",
+                  "why": "Món Void: làm biến mất toàn bộ Tougher Times."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "death-mark-weaken",
+          "name": "Death Mark",
+          "desc": "Death Mark cần địch dính từ 4 hiệu ứng xấu khác loại, khi đó địch nhận thêm 50% sát thương. REX tự có 2 loại: Weaken từ Natural Toxins và rễ trói từ Tangling Growth (wiki). Chỉ cần thêm 2 loại từ đồ là kích được.",
+          "skills": "DIRECTIVE: Inject / Seed Barrage / DIRECTIVE: Disperse / Tangling Growth",
+          "core": [
+            "death-mark",
+            "tri-tip-dagger",
+            "chronobauble",
+            "symbiotic-scorpion"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "death-mark",
+                  "qty": "1",
+                  "why": "+50% sát thương nhận vào. Thêm cái chỉ kéo dài thời gian dấu."
+                },
+                {
+                  "id": "tri-tip-dagger",
+                  "qty": "3–5",
+                  "why": "Chảy máu, 1 loại hiệu ứng xấu. Mỗi cái +10% tỉ lệ."
+                },
+                {
+                  "id": "chronobauble",
+                  "qty": "1",
+                  "why": "Làm chậm mỗi đòn, 1 loại hiệu ứng xấu. 1 cái là đủ giữ hiệu ứng."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "symbiotic-scorpion",
+                  "qty": "∞",
+                  "why": "Giảm giáp vĩnh viễn mỗi đòn, mỗi cái giảm thêm 2."
+                },
+                {
+                  "id": "shattering-justice",
+                  "qty": "1",
+                  "why": "Đánh 5 lần thì giảm 60 giáp, thêm 1 loại hiệu ứng xấu. Thêm cái chỉ kéo dài thời gian."
+                },
+                {
+                  "id": "molten-perforator",
+                  "qty": "∞",
+                  "why": "Đồ boss: gây đốt (wiki), thêm 1 loại hiệu ứng xấu."
+                },
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Mỗi lần trúng hồi máu."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "medkit",
+                  "qty": "∞",
+                  "why": "Máu trả cho skill cũng kích Medkit (wiki)."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Wiki: giảm cả phần máu trả cho skill."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Inject bắn nhanh hơn, gây hiệu ứng nhanh hơn."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "needletick",
+                  "why": "Món Void: làm biến mất toàn bộ Tri-Tip Dagger."
+                },
+                {
+                  "id": "tentabauble",
+                  "why": "Món Void: làm biến mất Chronobauble."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "Nhiều skill của REX trả bằng máu (% máu hiện tại, tính cả khiên và giáp ảo). Theo wiki: phần máu trả được Repulsion Armor Plate giảm bớt, Tougher Times có thể chặn hẳn, và nó kích Medkit. DIRECTIVE: Inject hồi 60% sát thương phát thứ 3. Natural Toxins, Tangling Growth và DIRECTIVE: Harvest mỗi cái gây một loại hiệu ứng xấu riêng, nên REX dễ kích Death Mark hơn tướng khác."
     },
     {
       "id": "loader",
