@@ -2428,7 +2428,362 @@
       "id": "engineer",
       "name": "Engineer",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/d/d8/Engineer.png/revision/latest/scale-to-width-down/128?cb=20200129200649",
-      "styles": []
+      "styles": [
+        {
+          "id": "turret-fungus-kich-do",
+          "name": "Turret đứng yên + Bustling Fungus",
+          "desc": "TR12 Gauss Turret không di chuyển, nên luôn được Bustling Fungus hồi máu (wiki). Đặt 2 turret gần nhau là chúng hồi máu cho nhau và cho cả bạn đứng giữa. Dồn tốc đánh và đồ kích khi đánh trúng: mỗi món nhân 3 vì turret hưởng hết.",
+          "skills": "Bouncing Grenades / Pressure Mines / Bubble Shield / TR12 Gauss Auto-Turret",
+          "core": [
+            "bustling-fungus",
+            "soldiers-syringe",
+            "atg-missile-mk-1",
+            "ukulele"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "bustling-fungus",
+                  "qty": "∞",
+                  "why": "Turret đứng yên nên luôn hồi máu. Mỗi cái hồi thêm và vùng hồi rộng hơn, đặt turret xa nhau hơn được."
+                },
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Turret bắn nhanh hơn, cả bạn lẫn turret kích đồ nhiều hơn."
+                },
+                {
+                  "id": "atg-missile-mk-1",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "ukulele",
+                  "qty": "2–4",
+                  "why": "Sét lan sang nhiều địch. Thêm cái chỉ thêm 2 mục tiêu, sát thương không tăng."
+                },
+                {
+                  "id": "molten-perforator",
+                  "qty": "∞",
+                  "why": "Đồ boss, gặp là lấy."
+                },
+                {
+                  "id": "57-leaf-clover",
+                  "qty": "1–3",
+                  "why": "Tăng may mắn cho mọi tỉ lệ kích của cả 3. Cái sau thêm ít hơn cái trước."
+                },
+                {
+                  "id": "lysate-cell",
+                  "qty": "1",
+                  "why": "Wiki: 1 cái là đặt được 3 turret. Thêm cái không thêm turret, chỉ thêm lượt đặt lại."
+                },
+                {
+                  "id": "pocket-icbm",
+                  "qty": "1",
+                  "why": "AtG bắn 3 tên lửa thay vì 1."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "hardlight-afterburner",
+                  "qty": "1",
+                  "why": "Wiki: 1 cái là Bubble Shield gần như lúc nào cũng có."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "dios-best-friend",
+                  "qty": "1",
+                  "why": "Wiki: turret được lại món này mỗi lần đặt lại, miễn là Engineer chưa dùng mất."
+                },
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Turret và bạn đều hồi máu mỗi lần đánh trúng."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "weeping-fungus",
+                  "why": "Món Void: làm biến mất toàn bộ Bustling Fungus."
+                },
+                {
+                  "id": "pluripotent-larva",
+                  "why": "Hồi sinh nhưng biến đồ thành đồ Void: Bustling Fungus thành Weeping Fungus (wiki)."
+                },
+                {
+                  "id": "transcendence",
+                  "why": "Fungus hồi theo % máu, mà Transcendence để máu còn 1 (wiki)."
+                },
+                {
+                  "id": "plasma-shrimp",
+                  "why": "Món Void: làm biến mất toàn bộ AtG Missile Mk. 1."
+                },
+                {
+                  "id": "spinel-tonic",
+                  "why": "Turret nhận cả hiệu ứng xấu Tonic Affliction mà không tự xoá được (wiki)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "thermal-harpoons-purity",
+          "name": "Thermal Harpoons + Purity",
+          "desc": "Thermal Harpoons phóng tối đa 4 lao tự tìm mục tiêu, mỗi lao 500%: trên 400% nên kích Band. Wiki: 1 Purity là hồi chiêu chạm đáy 0,5 giây; Pocket I.C.B.M. nhân 3 số lao. Build không dựa vào tỉ lệ nên Purity không hại gì. Mở khoá Thermal Harpoons: thành tựu Engineer: Zero Sum.",
+          "skills": "Bouncing Grenades / Pressure Mines / Thermal Harpoons / TR12 Gauss Auto-Turret",
+          "core": [
+            "purity",
+            "pocket-icbm",
+            "hardlight-afterburner",
+            "kjaros-band"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "purity",
+                  "qty": "1",
+                  "why": "Thermal Harpoons 2,5 giây còn 0,5 giây (đáy). Thêm cái là thừa."
+                },
+                {
+                  "id": "pocket-icbm",
+                  "qty": "1",
+                  "why": "Wiki: mỗi lao khoá mục tiêu thành 3 lao. Cái thứ 2 chỉ +50% sát thương."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "hardlight-afterburner",
+                  "qty": "∞",
+                  "why": "Mỗi cái +2 lao tích trữ, phóng một loạt to hơn."
+                },
+                {
+                  "id": "kjaros-band",
+                  "qty": "∞",
+                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                },
+                {
+                  "id": "runalds-band",
+                  "qty": "∞",
+                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                },
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Đủ 10 cái là 100% chí mạng."
+                },
+                {
+                  "id": "laser-scope",
+                  "qty": "∞",
+                  "why": "Mỗi cái +100% sát thương chí mạng."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "dios-best-friend",
+                  "qty": "1",
+                  "why": "Wiki: turret được lại món này mỗi lần đặt lại, miễn là Engineer chưa dùng mất."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "singularity-band",
+                  "why": "Món Void: làm biến mất Kjaro's và Runald's Band."
+                },
+                {
+                  "id": "57-leaf-clover",
+                  "why": "Purity làm xui, Clover bị triệt tiêu."
+                },
+                {
+                  "id": "bandolier",
+                  "why": "Purity làm xui, hộp đạn khó rơi."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "why": "Hồi chiêu đã chạm đáy, Light Flux chỉ còn tác hại giảm tốc đánh."
+                },
+                {
+                  "id": "spinel-tonic",
+                  "why": "Turret nhận cả hiệu ứng xấu Tonic Affliction mà không tự xoá được (wiki)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "turret-di-dong-drone-parts",
+          "name": "Turret di động + Spare Drone Parts",
+          "desc": "TR58 Carbonizer Turret đi theo bạn, bắn laser làm chậm. Wiki: Spare Drone Parts làm turret mạnh vượt bậc (tốc đánh, súng máy, tên lửa). Laser Cutter vừa đánh vừa hồi máu cho turret. Hợp chơi đội và màn chạy nhiều. Mở khoá Carbonizer: thành tựu Engineer: Better With Friends; Laser Cutter: Engineer: Mad Scientist; Spider Mines: Engineer: 100% Calculated.",
+          "skills": "Laser Cutter / Spider Mines / Bubble Shield / TR58 Carbonizer Turret",
+          "core": [
+            "spare-drone-parts",
+            "lysate-cell",
+            "soldiers-syringe"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "spare-drone-parts",
+                  "qty": "∞",
+                  "why": "Turret được +25% tốc đánh mỗi cái, súng máy và tên lửa. Turret không gọi thêm Col. Droneman (wiki)."
+                },
+                {
+                  "id": "lysate-cell",
+                  "qty": "1",
+                  "why": "Wiki: 1 cái là đặt được 3 turret. Thêm cái không thêm turret, chỉ thêm lượt đặt lại."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Laser của turret đánh nhanh hơn, kích đồ nhiều hơn."
+                },
+                {
+                  "id": "ukulele",
+                  "qty": "2–4",
+                  "why": "Sét lan sang nhiều địch. Thêm cái chỉ thêm 2 mục tiêu, sát thương không tăng."
+                },
+                {
+                  "id": "atg-missile-mk-1",
+                  "qty": "∞"
+                },
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Turret tự hồi máu mỗi lần laser trúng."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "hardlight-afterburner",
+                  "qty": "1",
+                  "why": "Wiki: 1 cái là Bubble Shield gần như lúc nào cũng có."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "dios-best-friend",
+                  "qty": "1",
+                  "why": "Wiki: turret được lại món này mỗi lần đặt lại, miễn là Engineer chưa dùng mất."
+                },
+                {
+                  "id": "rose-buckler",
+                  "qty": "2–4",
+                  "why": "Bạn chạy nhiều, turret đi theo. +30 giáp khi chạy mỗi cái, giảm dần."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "plasma-shrimp",
+                  "why": "Món Void: làm biến mất toàn bộ AtG Missile Mk. 1."
+                },
+                {
+                  "id": "purity",
+                  "why": "Làm xui: đồ kích khi đánh trúng của turret kích ít hơn."
+                },
+                {
+                  "id": "spinel-tonic",
+                  "why": "Turret nhận cả hiệu ứng xấu Tonic Affliction mà không tự xoá được (wiki)."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "Turret của Engineer hưởng toàn bộ đồ của bạn (cả equipment, nhưng không tự dùng được). Món nào tốt cho bạn thì tốt gấp 3 với 2 turret. Turret còn hưởng cả Dio's Best Friend mỗi lần đặt lại. Đừng lấy Spinel Tonic: turret nhận hiệu ứng xấu của nó mà không xoá được."
     },
     {
       "id": "artificer",
