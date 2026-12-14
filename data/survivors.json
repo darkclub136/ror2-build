@@ -1088,7 +1088,341 @@
       "id": "commando",
       "name": "Commando",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/5/50/Commando.png/revision/latest/scale-to-width-down/128?cb=20200129200647",
-      "styles": []
+      "styles": [
+        {
+          "id": "double-tap-proc",
+          "name": "Double Tap kích đồ",
+          "desc": "Chiến thuật mạnh và dễ nhất của Commando: dồn tốc đánh và đồ kích khi đánh trúng. Mỗi viên Double Tap đều có thể bắn sét, tên lửa, gắn bom. Tactical Slide cho bắn trong lúc trượt.",
+          "skills": "Double Tap / Phase Round / Tactical Slide / Suppressive Fire",
+          "core": [
+            "soldiers-syringe",
+            "ukulele",
+            "atg-missile-mk-1",
+            "sticky-bomb",
+            "leeching-seed"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Bắn nhanh hơn là kích đồ nhiều hơn. Suppressive Fire cũng bắn thêm viên."
+                },
+                {
+                  "id": "ukulele",
+                  "qty": "∞",
+                  "why": "Sét lan sang nhiều địch, dọn bầy cực tốt."
+                },
+                {
+                  "id": "atg-missile-mk-1",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "sticky-bomb",
+                  "qty": "∞"
+                },
+                {
+                  "id": "molten-perforator",
+                  "qty": "∞",
+                  "why": "Đồ boss, gặp là lấy."
+                },
+                {
+                  "id": "57-leaf-clover",
+                  "qty": "1–3",
+                  "why": "Tăng may mắn cho mọi tỉ lệ kích. Cái sau thêm ít hơn cái trước."
+                },
+                {
+                  "id": "sentient-meat-hook",
+                  "qty": "1–3",
+                  "why": "Tỉ lệ móc tăng dần nhưng mỗi cái thêm ít hơn cái trước."
+                },
+                {
+                  "id": "pocket-icbm",
+                  "qty": "1",
+                  "why": "AtG bắn 3 tên lửa thay vì 1."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "6 viên mỗi giây, viên nào trúng cũng hồi máu. Nguồn hồi máu chính của build."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Đủ 10 cái là 100% chí mạng, mọi viên gấp đôi sát thương."
+                },
+                {
+                  "id": "unstable-tesla-coil",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "purity",
+                  "why": "Làm xui: mọi tỉ lệ kích đều giảm."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "why": "Giảm 50% tốc đánh, mất đi điểm mạnh nhất của Commando."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "spam-suppressive-fire",
+          "name": "Spam Suppressive Fire",
+          "desc": "Suppressive Fire bắn số viên bằng 6 × tốc đánh và gây choáng, viên nào cũng kích đồ. Thêm lượt và giảm hồi chiêu để gần như lúc nào cũng có thể khoá địch tại chỗ.",
+          "skills": "Double Tap / Phase Round / Tactical Dive / Suppressive Fire",
+          "core": [
+            "lysate-cell",
+            "soldiers-syringe",
+            "alien-head",
+            "brainstalks"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "lysate-cell",
+                  "qty": "∞",
+                  "why": "Mỗi cái thêm 1 lượt Suppressive Fire."
+                },
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Tốc đánh càng cao, Suppressive Fire bắn càng nhiều viên."
+                },
+                {
+                  "id": "alien-head",
+                  "qty": "2–3",
+                  "why": "Giảm 25% hồi chiêu mỗi cái, nhân dồn nên cái sau giảm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "brainstalks",
+                  "qty": "∞",
+                  "why": "Giết elite thì skill không hồi chiêu, xả Suppressive Fire liên tục."
+                },
+                {
+                  "id": "ukulele",
+                  "qty": "∞"
+                },
+                {
+                  "id": "atg-missile-mk-1",
+                  "qty": "∞"
+                },
+                {
+                  "id": "predatory-instincts",
+                  "qty": "2–3",
+                  "why": "Cần có chí mạng. Chí mạng tăng tốc đánh, tức là thêm viên."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Mỗi viên trúng hồi máu."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Đủ 10 cái là 100% chí mạng."
+                },
+                {
+                  "id": "sticky-bomb",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "purity",
+                  "why": "Giảm hồi chiêu nhưng làm xui, đồ kích (Ukulele, AtG) kích ít hơn."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "why": "Giảm 50% tốc đánh, Suppressive Fire bắn ít viên đi một nửa."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "spam-phase-round",
+          "name": "Spam Phase Round",
+          "desc": "Phase Round xuyên địch và địa hình, mỗi lần xuyên mạnh thêm 40%. Từ con thứ 2 trở đi viên đạn đã trên 400%, đủ kích Band. Dồn lượt bắn để quét cả hàng quái và đánh boss từ xa.",
+          "skills": "Double Tap / Phase Round / Tactical Dive / Suppressive Fire",
+          "core": [
+            "backup-magazine",
+            "alien-head",
+            "purity",
+            "kjaros-band"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "backup-magazine",
+                  "qty": "∞",
+                  "why": "Mỗi cái thêm 1 lượt Phase Round."
+                },
+                {
+                  "id": "alien-head",
+                  "qty": "2–3",
+                  "why": "Giảm 25% hồi chiêu mỗi cái, nhân dồn nên cái sau giảm ít hơn cái trước."
+                },
+                {
+                  "id": "purity",
+                  "qty": "1",
+                  "why": "Giảm thẳng 2 giây hồi chiêu. Build này không dựa vào tỉ lệ nên không sợ xui."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "brainstalks",
+                  "qty": "∞",
+                  "why": "Giết elite thì bắn Phase Round không hồi chiêu."
+                },
+                {
+                  "id": "kjaros-band",
+                  "qty": "∞",
+                  "why": "Phase Round xuyên qua 1 con là đủ 420%, kích Band từ con thứ 2. Band hồi 10 giây."
+                },
+                {
+                  "id": "runalds-band",
+                  "qty": "∞",
+                  "why": "Như Kjaro's Band, thêm làm chậm."
+                },
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Đủ 10 cái là 100% chí mạng."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "qty": "1",
+                  "why": "Giảm 50% hồi chiêu nhưng Double Tap chậm một nửa. Chỉ lấy nếu chủ yếu bắn Phase Round."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "singularity-band",
+                  "why": "Món Void: làm biến mất Kjaro's và Runald's Band."
+                },
+                {
+                  "id": "57-leaf-clover",
+                  "why": "Purity làm xui, Clover bị triệt tiêu."
+                },
+                {
+                  "id": "bandolier",
+                  "why": "Purity làm xui, hộp đạn khó rơi hơn."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "Double Tap bắn 6 viên mỗi giây, viên nào cũng kích đồ đầy đủ (proc 1.0), nên Commando cực hợp đồ kích khi đánh trúng. Mẹo: bấm nhả liên tục thay vì giữ chuột thì Double Tap chính xác hơn nhiều ở tầm xa. Phase Round, Suppressive Fire và Frag Grenade cũng đặt lại độ giật của Double Tap."
     },
     {
       "id": "huntress",
