@@ -4320,7 +4320,243 @@
       "name": "Railgunner",
       "dlc": "SotV",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/f/fe/Railgunner.png/revision/latest?cb=20220302014737",
-      "styles": []
+      "styles": [
+        {
+          "id": "m99-supercharge-band",
+          "name": "M99 + Supercharge kích Band",
+          "desc": "M99 bắn 1000%, Supercharge 4000% (sát thương điểm yếu x1,5): phát nào cũng vượt xa 400%, kích Kjaro's và Runald's Band. Nạp đạn đúng lúc (Active Reload) thì phát sau thêm 500% sát thương gốc. Band hồi 10 giây, nên đây là build hạ boss và elite bằng từng phát lớn. Theo wiki, Supercharge có hệ số kích 3,0, kích đồ rất dễ.",
+          "skills": "XQR Smart Round System / M99 Sniper / Concussion Device / Supercharge",
+          "core": [
+            "kjaros-band",
+            "runalds-band",
+            "crowbar",
+            "laser-scope"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "kjaros-band",
+                  "qty": "∞",
+                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                },
+                {
+                  "id": "runalds-band",
+                  "qty": "∞",
+                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                },
+                {
+                  "id": "crowbar",
+                  "qty": "∞",
+                  "why": "Wiki khuyên. +75% sát thương lên địch còn trên 90% máu mỗi cái: phát M99 đầu tiên thường giết luôn."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "laser-scope",
+                  "qty": "∞",
+                  "why": "Mỗi cái +100% sát thương chí mạng, áp lên mọi phát trúng điểm yếu."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "∞",
+                  "why": "Với Railgunner, mỗi 1% chí mạng thành +1% sát thương chí mạng ở điểm yếu (wiki), nên không có trần 100% như tướng khác. Mỗi cái +10%."
+                },
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                },
+                {
+                  "id": "predatory-instincts",
+                  "qty": "1–3",
+                  "why": "Wiki: bắn trúng điểm yếu kích tốc đánh của món này, nạp đạn và bắn nhanh hơn. Mỗi cái nâng trần thêm 24%."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "backup-magazine",
+                  "qty": "1–2",
+                  "why": "Bắn liền nhiều phát M99 trước khi nạp. Wiki: phát thêm không được +500% của Active Reload, nạp đúng lúc tốt thì không cần."
+                },
+                {
+                  "id": "atg-missile-mk-1",
+                  "qty": "∞",
+                  "why": "Supercharge có hệ số kích 3,0: tỉ lệ 10% thành 30% mỗi phát (wiki), tên lửa tính theo tổng sát thương phát 4000%."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "singularity-band",
+                  "why": "Món Void: làm biến mất Kjaro's và Runald's Band."
+                },
+                {
+                  "id": "lost-seers-lenses",
+                  "why": "Món Void: làm biến mất toàn bộ Lens-Maker's Glasses."
+                },
+                {
+                  "id": "tri-tip-dagger",
+                  "why": "Chảy máu làm địch tụt dưới 90% máu, Crowbar mất tác dụng."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hh44-kich-do",
+          "name": "HH44 bắn nhanh kích đồ",
+          "desc": "HH44 Marksman bắn 400% mỗi phát, 2 phát mỗi giây, không cần nạp đạn (wiki). Mỗi phát kích đồ đầy đủ, và đồ tính theo tổng sát thương (AtG, Ukulele) ăn theo phát 400%. Bắn vào điểm yếu để kích Predatory Instincts. Mở khoá HH44 Marksman: thành tựu Railgunner: Marksman; Polar Field Device: Railgunner: Annihilator.",
+          "skills": "XQR Smart Round System / HH44 Marksman / Polar Field Device / Supercharge",
+          "core": [
+            "atg-missile-mk-1",
+            "ukulele",
+            "predatory-instincts",
+            "laser-scope"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "atg-missile-mk-1",
+                  "qty": "∞",
+                  "why": "Tên lửa tính theo tổng sát thương phát 400%."
+                },
+                {
+                  "id": "ukulele",
+                  "qty": "2–4",
+                  "why": "Sét lan sang nhiều địch. Thêm cái chỉ thêm 2 mục tiêu, sát thương không tăng."
+                },
+                {
+                  "id": "predatory-instincts",
+                  "qty": "1–3",
+                  "why": "Wiki: bắn trúng điểm yếu kích tốc đánh của món này, nạp đạn và bắn nhanh hơn. Mỗi cái nâng trần thêm 24%."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "laser-scope",
+                  "qty": "∞",
+                  "why": "Mỗi cái +100% sát thương chí mạng, áp lên mọi phát trúng điểm yếu."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "∞",
+                  "why": "Với Railgunner, mỗi 1% chí mạng thành +1% sát thương chí mạng ở điểm yếu (wiki), nên không có trần 100% như tướng khác. Mỗi cái +10%."
+                },
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "HH44 bắn nhanh hơn."
+                },
+                {
+                  "id": "molten-perforator",
+                  "qty": "∞",
+                  "why": "Đồ boss, gặp là lấy."
+                },
+                {
+                  "id": "57-leaf-clover",
+                  "qty": "1–3",
+                  "why": "Tăng may mắn cho mọi tỉ lệ kích. Cái sau thêm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Mỗi phát trúng hồi máu."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "pocket-icbm",
+                  "qty": "1",
+                  "why": "AtG bắn 3 tên lửa thay vì 1."
+                },
+                {
+                  "id": "crowbar",
+                  "qty": "∞",
+                  "why": "+75% sát thương lên địch còn trên 90% máu mỗi cái."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "backup-magazine",
+                  "why": "Wiki: HH44 không nạp đạn nên Backup Magazine vô dụng."
+                },
+                {
+                  "id": "plasma-shrimp",
+                  "why": "Món Void: làm biến mất toàn bộ AtG Missile Mk. 1."
+                },
+                {
+                  "id": "purity",
+                  "why": "Làm xui: mọi tỉ lệ kích đều giảm."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "why": "Giảm 50% tốc đánh, HH44 bắn chậm một nửa."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "Magnetic Accelerator: Railgunner không bao giờ chí mạng ngẫu nhiên; mọi tỉ lệ chí mạng đổi thành sát thương chí mạng, chỉ áp khi bắn trúng điểm yếu (Weak Point). Vì vậy Lens-Maker's Glasses không có trần, còn đồ cần chí mạng ngẫu nhiên thì yếu. Wiki: skill của Railgunner gây sát thương rất lớn mỗi phát, nên rất hợp Crowbar, Kjaro's Band và Runald's Band."
     },
     {
       "id": "void-fiend",
