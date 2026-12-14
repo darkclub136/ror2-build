@@ -1771,7 +1771,336 @@
       "id": "bandit",
       "name": "Bandit",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/1/1f/Bandit.png/revision/latest?cb=20210326045945",
-      "styles": []
+      "styles": [
+        {
+          "id": "backstab-chay-mau",
+          "name": "Backstab chảy máu",
+          "desc": "Đánh sau lưng luôn chí mạng, Shatterspleen biến mỗi viên chí mạng thành chảy máu, địch chết nổ lan sang con khác. Burst bắn 5 viên mỗi phát nên chồng chảy máu rất nhanh. Wiki lưu ý chảy máu hết trong lúc nạp đạn, nên cần tốc đánh để nạp nhanh.",
+          "skills": "Burst / Serrated Dagger / Smoke Bomb / Lights Out",
+          "core": [
+            "shatterspleen",
+            "tri-tip-dagger",
+            "soldiers-syringe",
+            "predatory-instincts"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "shatterspleen",
+                  "qty": "∞",
+                  "why": "Đồ boss: mọi đòn chí mạng gây chảy máu, địch chảy máu nổ khi chết. Mỗi cái +400% sát thương nổ."
+                },
+                {
+                  "id": "tri-tip-dagger",
+                  "qty": "5–10",
+                  "why": "Mỗi cái +10% tỉ lệ chảy máu, 10 cái là 100%. Chảy máu cả khi đánh mặt trước."
+                },
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Nạp đạn nhanh hơn, chảy máu không kịp hết giữa hai loạt bắn."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "predatory-instincts",
+                  "qty": "2–4",
+                  "why": "Chí mạng tăng tốc đánh, tức là nạp đạn nhanh hơn. Mỗi cái nâng trần thêm 24%."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "9–10",
+                  "why": "Backstab chỉ chí mạng khi ở sau lưng; kính giúp chí mạng cả mặt trước. Shatterspleen, Predatory Instincts, Harvester's Scythe mỗi món +5%: có thêm 1 trong 2 món sau thì 9 cái là đủ 100%."
+                },
+                {
+                  "id": "laser-scope",
+                  "qty": "∞",
+                  "why": "Mỗi cái +100% sát thương chí mạng. Đánh sau lưng luôn chí mạng."
+                },
+                {
+                  "id": "hardlight-afterburner",
+                  "qty": "∞",
+                  "why": "Mỗi cái +2 lượt Smoke Bomb. Wiki: tàng hình gần như liên tục, tha hồ vòng ra sau lưng địch."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "harvesters-scythe",
+                  "qty": "∞",
+                  "why": "Chí mạng hồi máu. Burst có hệ số kích 0,5 nên mỗi viên hồi một nửa mức ghi."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "needletick",
+                  "why": "Món Void: làm biến mất toàn bộ Tri-Tip Dagger."
+                },
+                {
+                  "id": "lost-seers-lenses",
+                  "why": "Món Void: làm biến mất toàn bộ Lens-Maker's Glasses."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "why": "Giảm 50% tốc đánh: nạp đạn chậm gấp đôi, chảy máu bị đứt."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lights-out-xoay-vong",
+          "name": "Lights Out xoay vòng",
+          "desc": "Lights Out giết được là hồi lại mọi skill và đạn. Dồn sát thương phát đầu (Crowbar, chí mạng sau lưng) để mỗi phát Lights Out đều giết, rồi bắn tiếp con khác liên tục. Mở khoá Blast: thành tựu Bandit: Classic Man.",
+          "skills": "Blast / Serrated Dagger / Smoke Bomb / Lights Out",
+          "core": [
+            "crowbar",
+            "lysate-cell",
+            "soldiers-syringe",
+            "laser-scope"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "crowbar",
+                  "qty": "∞",
+                  "why": "+75% sát thương lên địch còn trên 90% máu mỗi cái: phát Lights Out đầu tiên dễ giết hơn."
+                },
+                {
+                  "id": "lysate-cell",
+                  "qty": "∞",
+                  "why": "Mỗi cái +1 lượt Lights Out. Lỡ phát nào không giết thì còn lượt bắn tiếp."
+                },
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Wiki: Lights Out ra nhanh hơn theo tốc đánh, giết liên tục nhanh hơn."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "laser-scope",
+                  "qty": "∞",
+                  "why": "Mỗi cái +100% sát thương chí mạng. Đánh sau lưng luôn chí mạng."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Chí mạng cả khi không đứng sau lưng. Đủ 10 cái là 100%."
+                },
+                {
+                  "id": "brainstalks",
+                  "qty": "∞",
+                  "why": "Giết elite thì skill không hồi chiêu. Mỗi cái thêm 4 giây."
+                },
+                {
+                  "id": "alien-head",
+                  "qty": "1–2",
+                  "why": "Lights Out hồi 4 giây; phần lớn thời gian skill được hồi lại nhờ giết, nên 1–2 cái là đủ."
+                },
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "hardlight-afterburner",
+                  "qty": "∞",
+                  "why": "Mỗi cái +2 lượt Smoke Bomb. Wiki: tàng hình gần như liên tục, tha hồ vòng ra sau lưng địch."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "will-o-the-wisp",
+                  "qty": "∞",
+                  "why": "Giết là nổ cột lửa lên quái xung quanh, làm yếu con tiếp theo."
+                },
+                {
+                  "id": "ceremonial-dagger",
+                  "qty": "∞",
+                  "why": "Giết là bắn 3 dao tự tìm mục tiêu."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "lost-seers-lenses",
+                  "why": "Món Void: làm biến mất toàn bộ Lens-Maker's Glasses."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "why": "Giảm 50% tốc đánh: Lights Out ra chậm. Skill đã được hồi lại nhờ giết nên giảm hồi chiêu ít giá trị."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "desperado-kich-band",
+          "name": "Desperado kích Band",
+          "desc": "Desperado bắn 600%, trên ngưỡng 400% nên kích Kjaro's và Runald's Band. Mỗi lần giết bằng Desperado được 1 dấu, cộng 10% sát thương Desperado, mất khi sang màn mới. Band hồi 10 giây, nên đây là build dồn sát thương phát đầu để hạ boss và elite. Mở khoá Desperado: thành tựu Bandit: B&E.",
+          "skills": "Blast / Serrated Dagger / Smoke Bomb / Desperado",
+          "core": [
+            "kjaros-band",
+            "runalds-band",
+            "armor-piercing-rounds",
+            "laser-scope"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "kjaros-band",
+                  "qty": "∞",
+                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                },
+                {
+                  "id": "runalds-band",
+                  "qty": "∞",
+                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                },
+                {
+                  "id": "laser-scope",
+                  "qty": "∞",
+                  "why": "Mỗi cái +100% sát thương chí mạng. Đánh sau lưng luôn chí mạng."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Đủ 10 cái là 100% chí mạng."
+                },
+                {
+                  "id": "crowbar",
+                  "qty": "∞",
+                  "why": "+75% sát thương lên địch còn trên 90% máu mỗi cái: đúng phát mở màn có Band."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "hardlight-afterburner",
+                  "qty": "∞",
+                  "why": "Mỗi cái +2 lượt Smoke Bomb. Wiki: tàng hình gần như liên tục, tha hồ vòng ra sau lưng địch."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "lysate-cell",
+                  "qty": "1",
+                  "why": "Thêm 1 lượt Desperado. Lượt thứ 2 không kích Band (hồi 10 giây) nhưng vẫn 600%."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "singularity-band",
+                  "why": "Món Void: làm biến mất Kjaro's và Runald's Band."
+                },
+                {
+                  "id": "lost-seers-lenses",
+                  "why": "Món Void: làm biến mất toàn bộ Lens-Maker's Glasses."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "Backstab: mọi đòn đánh từ sau lưng địch (nửa vòng phía sau) đều chí mạng. Dùng Smoke Bomb để tàng hình rồi vòng ra sau. Burst và Blast bắn nhanh bằng tốc độ bấm; theo wiki, tốc đánh chỉ làm nạp đạn nhanh hơn và làm Lights Out, Desperado ra nhanh hơn. Lights Out giết được thì hồi lại mọi skill, kể cả đạn."
     },
     {
       "id": "mul-t",
