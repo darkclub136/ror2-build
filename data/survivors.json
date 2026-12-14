@@ -2106,7 +2106,323 @@
       "id": "mul-t",
       "name": "MUL-T",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/6/6f/MUL-T.png/revision/latest/scale-to-width-down/128?cb=20200129200652",
-      "styles": []
+      "styles": [
+        {
+          "id": "power-saw-kich-do",
+          "name": "Power-Saw kích đồ",
+          "desc": "Power-Saw cưa 10 nhát mỗi giây, mỗi nhát kích đồ đầy đủ (hệ số 1,0). Power Mode cầm 2 cưa thì 20 nhát mỗi giây. Leeching Seed hồi máu cực nhanh, cận chiến lì đòn với giáp của Power Mode. Mở khoá Power-Saw: thành tựu MUL-T: Gotcha!; Power Mode: MUL-T: Seventh Day.",
+          "skills": "Power-Saw / Blast Canister / Transport Mode / Power Mode",
+          "core": [
+            "leeching-seed",
+            "atg-missile-mk-1",
+            "ukulele",
+            "focus-crystal"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Mỗi nhát cưa hồi máu, 10–20 nhát mỗi giây. Nguồn hồi máu chính."
+                },
+                {
+                  "id": "atg-missile-mk-1",
+                  "qty": "∞",
+                  "why": "Mỗi nhát có 10% bắn tên lửa."
+                },
+                {
+                  "id": "ukulele",
+                  "qty": "2–4",
+                  "why": "Sét lan sang nhiều địch. Thêm cái chỉ thêm 2 mục tiêu, sát thương không tăng."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "focus-crystal",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên địch trong 13m mỗi cái. Cưa là cận chiến nên luôn có."
+                },
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Cưa nhanh hơn, thêm nhát mỗi giây."
+                },
+                {
+                  "id": "molten-perforator",
+                  "qty": "∞",
+                  "why": "Đồ boss, gặp là lấy."
+                },
+                {
+                  "id": "57-leaf-clover",
+                  "qty": "1–3",
+                  "why": "Tăng may mắn cho mọi tỉ lệ kích. Cái sau thêm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "sticky-bomb",
+                  "qty": "10–20",
+                  "why": "Mỗi cái +5% tỉ lệ, 20 cái là 100%. Sát thương bom không tăng theo số lượng."
+                },
+                {
+                  "id": "pocket-icbm",
+                  "qty": "1",
+                  "why": "AtG bắn 3 tên lửa thay vì 1."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "plasma-shrimp",
+                  "why": "Món Void: làm biến mất toàn bộ AtG Missile Mk. 1."
+                },
+                {
+                  "id": "purity",
+                  "why": "Làm xui: mọi tỉ lệ kích đều giảm."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "why": "Giảm 50% tốc đánh, cưa chậm một nửa."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rebar-crowbar-band",
+          "name": "Rebar Puncher + Crowbar",
+          "desc": "Rebar Puncher bắn 1 thanh thép xuyên 600%: trên 400% nên kích Band, và wiki khuyên đi với Crowbar (thêm sát thương lên địch còn trên 90% máu). Vài Crowbar là 1 phát hạ cả Stone Golem. Tránh đồ gây sát thương theo thời gian vì chúng làm địch tụt dưới 90% máu trước phát bắn.",
+          "skills": "Rebar Puncher / Blast Canister / Transport Mode / Retool",
+          "core": [
+            "crowbar",
+            "kjaros-band",
+            "runalds-band",
+            "soldiers-syringe"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "crowbar",
+                  "qty": "∞",
+                  "why": "+75% sát thương lên địch còn trên 90% máu mỗi cái. Phát Rebar đầu tiên giết luôn."
+                },
+                {
+                  "id": "kjaros-band",
+                  "qty": "∞",
+                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                },
+                {
+                  "id": "runalds-band",
+                  "qty": "∞",
+                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Bắn Rebar nhanh hơn. Wiki: có tốc đánh thì giữ cả nút bắn và Retool cùng lúc để bắn rất nhanh."
+                },
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Đủ 10 cái là 100% chí mạng."
+                },
+                {
+                  "id": "laser-scope",
+                  "qty": "∞",
+                  "why": "Mỗi cái +100% sát thương chí mạng."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "focus-crystal",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên địch trong 13m mỗi cái."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "singularity-band",
+                  "why": "Món Void: làm biến mất Kjaro's và Runald's Band."
+                },
+                {
+                  "id": "tri-tip-dagger",
+                  "why": "Chảy máu làm địch tụt dưới 90% máu, Crowbar mất tác dụng (wiki)."
+                },
+                {
+                  "id": "molten-perforator",
+                  "why": "Gây đốt, làm địch tụt dưới 90% máu trước phát bắn."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "scrap-launcher-purity",
+          "name": "Scrap Launcher + Purity",
+          "desc": "Scrap Launcher bắn tên lửa nổ 360%, giữ 4 phát, hồi 1,5 giây. Wiki: 1 Purity là hồi chiêu chạm đáy 0,5 giây, hoả lực tăng vọt. Brilliant Behemoth nổ ít nhất 2 lần mỗi phát trúng (lúc chạm và với mỗi địch dính vụ nổ). Mở khoá Scrap Launcher: thành tựu MUL-T: Pest Control.",
+          "skills": "Scrap Launcher / Blast Canister / Transport Mode / Retool",
+          "core": [
+            "purity",
+            "brilliant-behemoth",
+            "soldiers-syringe"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "purity",
+                  "qty": "1",
+                  "why": "Scrap Launcher 1,5 giây còn 0,5 giây (đáy). Thêm cái là thừa. Build không dựa vào tỉ lệ nên không sợ xui."
+                },
+                {
+                  "id": "brilliant-behemoth",
+                  "qty": "1–3",
+                  "why": "Mọi đòn nổ thêm 60% sát thương. Thêm cái chỉ tăng bán kính nổ, nhưng vẫn đáng vì Scrap Launcher là đồ bắn nổ."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Rút ngắn khoảng nghỉ 0,3 giây giữa các phát."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Đủ 10 cái là 100% chí mạng."
+                },
+                {
+                  "id": "laser-scope",
+                  "qty": "∞",
+                  "why": "Mỗi cái +100% sát thương chí mạng."
+                },
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Mỗi lần trúng hồi máu, vụ nổ trúng nhiều địch."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "57-leaf-clover",
+                  "why": "Purity làm xui, Clover bị triệt tiêu."
+                },
+                {
+                  "id": "bandolier",
+                  "why": "Purity làm xui, hộp đạn khó rơi. Hồi chiêu đã chạm đáy nên cũng không cần."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "why": "Hồi chiêu đã chạm đáy, Light Flux chỉ còn tác hại giảm tốc đánh."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "MUL-T cầm 2 equipment và 2 vũ khí chính cùng lúc, Retool để đổi. Transport Mode cho 200 giáp khi lao tới, Power Mode cầm cả 2 vũ khí chính và cho 100 giáp. Theo wiki, MUL-T có sát thương gốc thấp nhất (11), nên build dựa vào equipment không hợp lắm."
     },
     {
       "id": "engineer",
