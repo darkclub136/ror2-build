@@ -1112,8 +1112,8 @@
                 },
                 {
                   "id": "ukulele",
-                  "qty": "∞",
-                  "why": "Sét lan sang nhiều địch, dọn bầy cực tốt."
+                  "qty": "2–4",
+                  "why": "Sét lan sang nhiều địch, dọn bầy cực tốt. Thêm cái chỉ thêm 2 mục tiêu, sát thương không tăng."
                 },
                 {
                   "id": "atg-missile-mk-1",
@@ -1126,7 +1126,8 @@
               "items": [
                 {
                   "id": "sticky-bomb",
-                  "qty": "∞"
+                  "qty": "10–20",
+                  "why": "Mỗi cái +5% tỉ lệ, 20 cái là 100%. Sát thương bom không tăng theo số lượng."
                 },
                 {
                   "id": "molten-perforator",
@@ -1184,7 +1185,8 @@
                 },
                 {
                   "id": "unstable-tesla-coil",
-                  "qty": "∞"
+                  "qty": "1",
+                  "why": "Thêm cái chỉ thêm 2 mục tiêu, sát thương không tăng."
                 }
               ]
             },
@@ -1231,7 +1233,7 @@
                 {
                   "id": "alien-head",
                   "qty": "2–3",
-                  "why": "Giảm 25% hồi chiêu mỗi cái, nhân dồn nên cái sau giảm ít hơn cái trước."
+                  "why": "Suppressive Fire hồi 9 giây: 2 cái còn ~5 giây, 3 cái còn ~3,8 giây. Cái sau giảm ít hơn cái trước."
                 }
               ]
             },
@@ -1292,7 +1294,13 @@
                 },
                 {
                   "id": "sticky-bomb",
-                  "qty": "∞"
+                  "qty": "10–20",
+                  "why": "Mỗi cái +5% tỉ lệ, 20 cái là 100%."
+                },
+                {
+                  "id": "bandolier",
+                  "qty": "1–3",
+                  "why": "Giết có thể rơi hộp đạn, hồi lại lượt mọi skill. Tỉ lệ tăng chậm dần."
                 }
               ]
             },
@@ -1314,32 +1322,27 @@
         {
           "id": "spam-phase-round",
           "name": "Spam Phase Round",
-          "desc": "Phase Round xuyên địch và địa hình, mỗi lần xuyên mạnh thêm 40%. Từ con thứ 2 trở đi viên đạn đã trên 400%, đủ kích Band. Dồn lượt bắn để quét cả hàng quái và đánh boss từ xa.",
+          "desc": "Phase Round xuyên địch và địa hình, mỗi lần xuyên mạnh thêm 40%. Hồi chiêu gốc 3 giây: Purity giảm thẳng 2 giây, thêm 1–2 Alien Head là chạm mức đáy 0,5 giây, bắn gần như liên tục. Sau đó dồn sát thương cho từng phát.",
           "skills": "Double Tap / Phase Round / Tactical Dive / Suppressive Fire",
           "core": [
-            "backup-magazine",
-            "alien-head",
             "purity",
-            "kjaros-band"
+            "alien-head",
+            "lens-makers-glasses",
+            "armor-piercing-rounds"
           ],
           "build": [
             {
               "group": "core",
               "items": [
                 {
-                  "id": "backup-magazine",
-                  "qty": "∞",
-                  "why": "Mỗi cái thêm 1 lượt Phase Round."
+                  "id": "purity",
+                  "qty": "1",
+                  "why": "Phase Round 3 giây còn 1 giây. Build không dựa vào tỉ lệ nên không sợ xui. Thêm cái là thừa vì đã chạm đáy."
                 },
                 {
                   "id": "alien-head",
-                  "qty": "2–3",
-                  "why": "Giảm 25% hồi chiêu mỗi cái, nhân dồn nên cái sau giảm ít hơn cái trước."
-                },
-                {
-                  "id": "purity",
-                  "qty": "1",
-                  "why": "Giảm thẳng 2 giây hồi chiêu. Build này không dựa vào tỉ lệ nên không sợ xui."
+                  "qty": "1–2",
+                  "why": "Cùng Purity là chạm đáy 0,5 giây. Hồi chiêu không xuống dưới 0,5 giây nên thêm nữa là phí."
                 }
               ]
             },
@@ -1347,24 +1350,24 @@
               "group": "power",
               "items": [
                 {
-                  "id": "brainstalks",
-                  "qty": "∞",
-                  "why": "Giết elite thì bắn Phase Round không hồi chiêu."
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Mỗi phát là một đòn lớn, chí mạng gấp đôi. Đủ 10 cái là 100%."
                 },
                 {
-                  "id": "kjaros-band",
+                  "id": "laser-scope",
                   "qty": "∞",
-                  "why": "Phase Round xuyên qua 1 con là đủ 420%, kích Band từ con thứ 2. Band hồi 10 giây."
-                },
-                {
-                  "id": "runalds-band",
-                  "qty": "∞",
-                  "why": "Như Kjaro's Band, thêm làm chậm."
+                  "why": "Mỗi cái +100% sát thương chí mạng."
                 },
                 {
                   "id": "armor-piercing-rounds",
                   "qty": "∞",
                   "why": "+20% sát thương lên boss mỗi cái."
+                },
+                {
+                  "id": "backup-magazine",
+                  "qty": "1–3",
+                  "why": "Dồn lượt để xả loạt lúc gặp boss. Lượt hồi lần lượt từng cái nên thêm nhiều không bắn nhanh hơn."
                 }
               ]
             },
@@ -1379,7 +1382,7 @@
                 {
                   "id": "tougher-times",
                   "qty": "3–5",
-                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước."
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị Purity làm xui."
                 },
                 {
                   "id": "bison-steak",
@@ -1391,20 +1394,29 @@
               "group": "nice",
               "items": [
                 {
-                  "id": "lens-makers-glasses",
-                  "qty": "10",
-                  "why": "Đủ 10 cái là 100% chí mạng."
+                  "id": "kjaros-band",
+                  "qty": "1",
+                  "why": "Phase Round xuyên qua 1 con là đủ 420%, kích Band từ con thứ 2. Band hồi 10 giây nên chỉ là phát thưởng thêm, không cần dồn."
                 },
                 {
-                  "id": "light-flux-pauldron",
+                  "id": "runalds-band",
                   "qty": "1",
-                  "why": "Giảm 50% hồi chiêu nhưng Double Tap chậm một nửa. Chỉ lấy nếu chủ yếu bắn Phase Round."
+                  "why": "Như Kjaro's Band, thêm làm chậm."
+                },
+                {
+                  "id": "brainstalks",
+                  "qty": "1",
+                  "why": "Hồi chiêu đã gần đáy, Brainstalks chỉ giúp bắn nhanh hơn chút khi giết elite."
                 }
               ]
             },
             {
               "group": "avoid",
               "items": [
+                {
+                  "id": "light-flux-pauldron",
+                  "why": "Hồi chiêu đã chạm đáy 0,5 giây, Light Flux chỉ còn tác hại: giảm 50% tốc đánh."
+                },
                 {
                   "id": "singularity-band",
                   "why": "Món Void: làm biến mất Kjaro's và Runald's Band."
@@ -1415,7 +1427,7 @@
                 },
                 {
                   "id": "bandolier",
-                  "why": "Purity làm xui, hộp đạn khó rơi hơn."
+                  "why": "Purity làm xui, hộp đạn khó rơi. Hồi chiêu đã chạm đáy nên cũng không cần."
                 }
               ]
             }
