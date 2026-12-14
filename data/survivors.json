@@ -3880,7 +3880,220 @@
       "id": "acrid",
       "name": "Acrid",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/8/8e/Acrid.png/revision/latest?cb=20200129235326",
-      "styles": []
+      "styles": [
+        {
+          "id": "doc-death-mark",
+          "name": "Độc + Death Mark",
+          "desc": "Dùng Poison mặc định: rải độc lên cả bầy bằng Epidemic (lan tới 20 mục tiêu), rồi đi tìm bầy khác. Dồn các món wiki nói tăng sát thương độc. Độc là 1 loại hiệu ứng xấu, thêm 3 loại từ đồ là kích Death Mark (+50% sát thương nhận vào).",
+          "skills": "Vicious Wounds / Neurotoxin / Caustic Leap / Epidemic",
+          "core": [
+            "death-mark",
+            "symbiotic-scorpion",
+            "shattering-justice",
+            "focus-crystal"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "death-mark",
+                  "qty": "1",
+                  "why": "Địch dính từ 4 loại hiệu ứng xấu thì nhận thêm 50% sát thương, cả sát thương độc. Thêm cái chỉ kéo dài thời gian."
+                },
+                {
+                  "id": "symbiotic-scorpion",
+                  "qty": "∞",
+                  "why": "Giảm giáp vĩnh viễn mỗi đòn, mỗi cái giảm thêm 2. Độc bị giáp giảm (wiki), nên giảm giáp là tăng độc."
+                },
+                {
+                  "id": "shattering-justice",
+                  "qty": "1",
+                  "why": "Đánh 5 lần thì giảm 60 giáp, thêm 1 loại hiệu ứng xấu. Thêm cái chỉ kéo dài thời gian."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "focus-crystal",
+                  "qty": "∞",
+                  "why": "Wiki: tăng cả sát thương độc. +20% lên địch trong 13m mỗi cái, Acrid đánh gần nên gần như luôn có."
+                },
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                },
+                {
+                  "id": "delicate-watch",
+                  "qty": "∞",
+                  "why": "Wiki: tăng cả sát thương độc. +20% mỗi cái, vỡ khi máu xuống dưới 25%."
+                },
+                {
+                  "id": "tri-tip-dagger",
+                  "qty": "3–5",
+                  "why": "Chảy máu, thêm 1 loại hiệu ứng xấu cho Death Mark. Mỗi cái +10% tỉ lệ."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "chronobauble",
+                  "qty": "1",
+                  "why": "Làm chậm, thêm 1 loại hiệu ứng xấu."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "needletick",
+                  "why": "Món Void: làm biến mất toàn bộ Tri-Tip Dagger."
+                },
+                {
+                  "id": "tentabauble",
+                  "why": "Món Void: làm biến mất Chronobauble."
+                },
+                {
+                  "id": "shaped-glass",
+                  "why": "Wiki: chỉ tăng sát thương gốc, không tăng phần độc theo % máu, mà còn mất nửa máu."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "blight-spam-skill",
+          "name": "Blight spam skill",
+          "desc": "Blight cộng dồn mỗi lần dùng skill độc, nhưng theo wiki thời gian không làm mới theo lớp, nên cần giảm hồi chiêu để chồng nhiều lớp. Ravenous Bite hồi 2 giây, cắn hồi máu và giết địch yếu nhanh hơn. Mở khoá Blight: thành tựu Acrid: Easy Prey; Ravenous Bite: Acrid: Bad Medicine.",
+          "skills": "Vicious Wounds / Ravenous Bite / Caustic Leap / Epidemic",
+          "core": [
+            "purity",
+            "alien-head",
+            "lysate-cell",
+            "backup-magazine"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "purity",
+                  "qty": "1",
+                  "why": "Wiki khuyên cho Blight. Ravenous Bite 2 giây còn 0,5 giây (đáy), Caustic Leap 6 giây còn 4 giây. Build không dựa vào tỉ lệ nên không sợ xui."
+                },
+                {
+                  "id": "alien-head",
+                  "qty": "2–3",
+                  "why": "Wiki khuyên cho Blight. Giảm 25% mỗi cái, nhân dồn nên cái sau giảm ít hơn. Cần cho Epidemic (10 giây)."
+                },
+                {
+                  "id": "lysate-cell",
+                  "qty": "∞",
+                  "why": "Wiki khuyên cho Blight. Mỗi cái +1 lượt Epidemic."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "backup-magazine",
+                  "qty": "∞",
+                  "why": "Mỗi cái +1 lượt Ravenous Bite, chồng Blight nhanh hơn."
+                },
+                {
+                  "id": "hardlight-afterburner",
+                  "qty": "∞",
+                  "why": "Mỗi cái +2 lượt Caustic Leap, mỗi cú nhảy gây độc."
+                },
+                {
+                  "id": "brainstalks",
+                  "qty": "∞",
+                  "why": "Giết elite thì skill không hồi chiêu, chồng Blight liên tục."
+                },
+                {
+                  "id": "focus-crystal",
+                  "qty": "∞",
+                  "why": "Wiki: tăng cả sát thương độc. +20% lên địch trong 13m mỗi cái, Acrid đánh gần nên gần như luôn có."
+                },
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "delicate-watch",
+                  "qty": "∞",
+                  "why": "Wiki: tăng cả sát thương độc. +20% mỗi cái, vỡ khi máu xuống dưới 25%."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "57-leaf-clover",
+                  "why": "Purity làm xui, Clover bị triệt tiêu."
+                },
+                {
+                  "id": "bandolier",
+                  "why": "Purity làm xui, hộp đạn khó rơi."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "Poison (mặc định): độc gây 1% máu tối đa của địch mỗi giây trong 10 giây (tối thiểu 100% sát thương gốc), không giết được địch và không cộng dồn. Blight (mở khoá: thành tựu Acrid: Easy Prey): mỗi lớp 60% mỗi giây, cộng dồn, giết được. Wiki: Poison thường mạnh hơn, nhất là khi đi vòng (loop). Theo wiki, sát thương độc được tăng bởi Focus Crystal, Armor-Piercing Rounds, Delicate Watch, Death Mark, Shattering Justice, Symbiotic Scorpion."
     },
     {
       "id": "captain",
