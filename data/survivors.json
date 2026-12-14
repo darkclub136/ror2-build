@@ -1051,8 +1051,8 @@
                 },
                 {
                   "id": "rose-buckler",
-                  "qty": "∞",
-                  "why": "+30 giáp khi chạy nhanh, mỗi cái."
+                  "qty": "2–4",
+                  "why": "+30 giáp khi chạy nhanh mỗi cái. Giáp giảm sát thương kiểu giảm dần: 1 cái giảm 23%, 2 cái 37%, 4 cái 55%."
                 }
               ]
             },
@@ -1444,7 +1444,328 @@
       "id": "huntress",
       "name": "Huntress",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/6/6f/Huntress.png/revision/latest/scale-to-width-down/128?cb=20200129200650",
-      "styles": []
+      "styles": [
+        {
+          "id": "flurry-chi-mang",
+          "name": "Flurry chí mạng",
+          "desc": "Flurry bắn 3 mũi tên, chí mạng thì bắn 6. Đủ 100% chí mạng là mọi loạt 6 mũi, mỗi mũi kích đồ, Predatory Instincts luôn đầy tốc đánh. Theo wiki, chí mạng từ 26% trở lên thì Flurry kích đồ nhiều hơn Strafe. Mở khoá Flurry: thành tựu Huntress: Finishing Touch.",
+          "skills": "Flurry / Laser Glaive / Phase Blink / Ballista",
+          "core": [
+            "lens-makers-glasses",
+            "predatory-instincts",
+            "harvesters-scythe",
+            "laser-scope"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "9–10",
+                  "why": "Mỗi cái +10% chí mạng. Predatory Instincts và Harvester's Scythe mỗi món cho thêm 5%: có cả hai thì 9 cái là đủ 100%. Quá 100% là phí."
+                },
+                {
+                  "id": "predatory-instincts",
+                  "qty": "2–4",
+                  "why": "Mỗi mũi chí mạng tăng tốc đánh. Mỗi cái nâng trần thêm 24%; 100% chí mạng thì luôn đầy trần."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "laser-scope",
+                  "qty": "∞",
+                  "why": "Mỗi cái +100% sát thương chí mạng, mà mũi nào cũng chí mạng."
+                },
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Bắn loạt nhanh hơn."
+                },
+                {
+                  "id": "shatterspleen",
+                  "qty": "∞",
+                  "why": "Đồ boss: mọi mũi chí mạng gây chảy máu, địch chảy máu nổ lan khi chết."
+                },
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "harvesters-scythe",
+                  "qty": "∞",
+                  "why": "Mỗi mũi chí mạng hồi máu (Flurry hồi 70% mức này vì hệ số kích 0,7). 6 mũi mỗi loạt nên hồi đều."
+                },
+                {
+                  "id": "rose-buckler",
+                  "qty": "2–4",
+                  "why": "Huntress bắn được khi đang chạy nên gần như lúc nào cũng có giáp. Giáp giảm sát thương kiểu giảm dần: 1 cái giảm 23%, 2 cái 37%, 4 cái 55%."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "ukulele",
+                  "qty": "2–4",
+                  "why": "Thêm cái chỉ thêm 2 mục tiêu. Mỗi mũi Flurry chỉ 100% nên sét yếu hơn ở Strafe."
+                },
+                {
+                  "id": "atg-missile-mk-1",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "lost-seers-lenses",
+                  "why": "Món Void: làm biến mất toàn bộ Lens-Maker's Glasses."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "why": "Giảm 50% tốc đánh, Flurry bắn chậm một nửa."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "strafe-chay-ban",
+          "name": "Strafe chạy bắn kích đồ",
+          "desc": "Strafe bắn 2 mũi mỗi giây, hệ số kích 1,0, tự tìm mục tiêu, bắn được khi đang chạy. Dồn tốc đánh và đồ kích khi đánh trúng, rồi chạy vòng quanh bầy quái. Dễ chơi nhất cho người mới.",
+          "skills": "Strafe / Laser Glaive / Blink / Ballista",
+          "core": [
+            "soldiers-syringe",
+            "atg-missile-mk-1",
+            "ukulele",
+            "rose-buckler",
+            "energy-drink"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Bắn nhanh hơn là kích đồ nhiều hơn."
+                },
+                {
+                  "id": "atg-missile-mk-1",
+                  "qty": "∞",
+                  "why": "Mỗi mũi Strafe có 10% bắn tên lửa, kích đủ vì hệ số 1,0."
+                },
+                {
+                  "id": "ukulele",
+                  "qty": "2–4",
+                  "why": "Sét lan sang nhiều địch. Thêm cái chỉ thêm 2 mục tiêu, sát thương không tăng."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "molten-perforator",
+                  "qty": "∞",
+                  "why": "Đồ boss, gặp là lấy."
+                },
+                {
+                  "id": "57-leaf-clover",
+                  "qty": "1–3",
+                  "why": "Tăng may mắn cho mọi tỉ lệ kích. Cái sau thêm ít hơn cái trước."
+                },
+                {
+                  "id": "sticky-bomb",
+                  "qty": "10–20",
+                  "why": "Mỗi cái +5% tỉ lệ, 20 cái là 100%. Sát thương bom không tăng theo số lượng."
+                },
+                {
+                  "id": "pocket-icbm",
+                  "qty": "1",
+                  "why": "AtG bắn 3 tên lửa thay vì 1."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "rose-buckler",
+                  "qty": "2–4",
+                  "why": "Huntress bắn được khi đang chạy nên gần như lúc nào cũng có giáp. Giáp giảm sát thương kiểu giảm dần: 1 cái giảm 23%, 2 cái 37%, 4 cái 55%."
+                },
+                {
+                  "id": "energy-drink",
+                  "qty": "3–5",
+                  "why": "Mỗi cái +25% tốc chạy nhanh. Chạy nhanh quá thì khó điều khiển."
+                },
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Mỗi mũi trúng hồi máu."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước."
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "hopoo-feather",
+                  "qty": "1–2",
+                  "why": "Thêm cú nhảy để né đòn."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Đủ 10 cái là 100% chí mạng."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "plasma-shrimp",
+                  "why": "Món Void: làm biến mất toàn bộ AtG Missile Mk. 1."
+                },
+                {
+                  "id": "purity",
+                  "why": "Làm xui: mọi tỉ lệ kích đều giảm."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "why": "Giảm 50% tốc đánh."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ballista-kich-band",
+          "name": "Ballista kích Band",
+          "desc": "Ballista bắn 3 phát 900%, phát đầu kích cả Kjaro's và Runald's Band. Ballista hồi 12 giây, Band hồi 10 giây, nên lần nào dùng Ballista Band cũng đã sẵn sàng. Dồn sát thương cho loạt bắn đó để hạ boss. Mở khoá Ballista: thành tựu Huntress: Piercing Wind.",
+          "skills": "Strafe / Laser Glaive / Blink / Ballista",
+          "core": [
+            "kjaros-band",
+            "runalds-band",
+            "armor-piercing-rounds",
+            "lens-makers-glasses"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "kjaros-band",
+                  "qty": "∞",
+                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                },
+                {
+                  "id": "runalds-band",
+                  "qty": "∞",
+                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "Build đánh boss: +20% sát thương lên boss mỗi cái."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Mỗi phát 900% chí mạng thành 1800%. Đủ 10 cái là 100%."
+                },
+                {
+                  "id": "laser-scope",
+                  "qty": "∞",
+                  "why": "Mỗi cái +100% sát thương chí mạng."
+                },
+                {
+                  "id": "alien-head",
+                  "qty": "1",
+                  "why": "Ballista 12 giây còn 9 giây. Thêm nữa thì Ballista hồi nhanh hơn Band (10 giây), có lượt bắn không kích Band."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "rose-buckler",
+                  "qty": "2–4",
+                  "why": "Huntress bắn được khi đang chạy nên gần như lúc nào cũng có giáp. Giáp giảm sát thương kiểu giảm dần: 1 cái giảm 23%, 2 cái 37%, 4 cái 55%."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "lysate-cell",
+                  "qty": "1",
+                  "why": "Thêm 1 lượt Ballista. Lượt thứ 2 không kích Band nhưng vẫn 3 phát 900%."
+                },
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Strafe bắn nhanh hơn giữa các lần Ballista."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "singularity-band",
+                  "why": "Món Void: làm biến mất Kjaro's và Runald's Band."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "Strafe, Flurry và Laser Glaive dùng được khi đang chạy nhanh (Agile): vừa chạy vừa bắn, nên Rose Buckler gần như lúc nào cũng có giáp. Wiki khuyên Ballista hơn Arrow Rain: Ballista gây 2700% trong chốc lát, Arrow Rain tối đa 2090% và rải lâu hơn, chỉ hơn khi quái rất đông."
     },
     {
       "id": "bandit",
