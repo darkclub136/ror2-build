@@ -4785,7 +4785,223 @@
       "name": "Heretic",
       "hidden": true,
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/8/81/Heretic.png/revision/latest?cb=20210326043605",
-      "styles": []
+      "styles": [
+        {
+          "id": "purity-hungering-gaze",
+          "name": "Purity + Hungering Gaze",
+          "desc": "Hungering Gaze nạp lại sau 2 giây; wiki: 1 Purity là còn 0,5 giây (đáy), bắn gần như liên tục. Mỗi lần trúng cộng 1 lớp Ruin; kích Ruin gây 300% + 120% mỗi lớp, nên dồn nhiều lớp là một phát rất lớn, kích luôn cả Band. Cautious Slug bù phần mất máu.",
+          "skills": "Hungering Gaze / Slicing Maelstrom / Shadowfade / Ruin",
+          "core": [
+            "purity",
+            "cautious-slug",
+            "lysate-cell",
+            "kjaros-band"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "purity",
+                  "qty": "1",
+                  "why": "Wiki: Hungering Gaze 2 giây còn 0,5 giây. Build không dựa vào tỉ lệ nên không sợ xui."
+                },
+                {
+                  "id": "cautious-slug",
+                  "qty": "3",
+                  "why": "Wiki: 2 cái là bù được phần mất máu, 3 cái là hồi máu bình thường khi ra khỏi giao tranh."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "lysate-cell",
+                  "qty": "∞",
+                  "why": "Thêm lượt Ruin mà không làm Ruin hồi lâu hơn (wiki)."
+                },
+                {
+                  "id": "backup-magazine",
+                  "qty": "∞",
+                  "why": "Thêm lượt Slicing Maelstrom mà không làm hồi lâu hơn (wiki)."
+                },
+                {
+                  "id": "kjaros-band",
+                  "qty": "∞",
+                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                },
+                {
+                  "id": "runalds-band",
+                  "qty": "∞",
+                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                },
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "hardlight-afterburner",
+                  "qty": "∞",
+                  "why": "Thêm lượt Shadowfade: thêm lần tàng hình và hồi máu."
+                },
+                {
+                  "id": "titanic-knurl",
+                  "qty": "∞",
+                  "why": "Thêm máu và hồi máu liên tục, bù phần mất máu."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": []
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "shaped-glass",
+                  "why": "Wiki: giảm máu tối đa thì Shadowfade (hồi theo % máu) không bù kịp phần mất máu liên tục."
+                },
+                {
+                  "id": "spinel-tonic",
+                  "why": "Wiki: làm phần mất máu liên tục của Heretic nặng hơn."
+                },
+                {
+                  "id": "57-leaf-clover",
+                  "why": "Purity làm xui, Clover bị triệt tiêu."
+                },
+                {
+                  "id": "bandolier",
+                  "why": "Purity làm xui, hộp đạn khó rơi."
+                },
+                {
+                  "id": "singularity-band",
+                  "why": "Món Void: làm biến mất Kjaro's và Runald's Band."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transcendence-shrimp",
+          "name": "Transcendence + Plasma Shrimp",
+          "desc": "Wiki: Transcendence xoá hẳn phần mất máu liên tục của Heretic, đổi lại máu thành khiên. Còn khiên thì Plasma Shrimp bắn tên lửa mỗi đòn trúng, mà Hungering Gaze bắn rất nhiều mảnh nên tên lửa bay liên tục. Heretic có máu gốc cao nhất game, nên khiên cũng rất dày.",
+          "skills": "Hungering Gaze / Slicing Maelstrom / Shadowfade / Ruin",
+          "core": [
+            "transcendence",
+            "plasma-shrimp",
+            "personal-shield-generator"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "transcendence",
+                  "qty": "1–2",
+                  "why": "Xoá phần mất máu liên tục (wiki), máu thành khiên tự hồi. Cái thứ 2 thêm 25% máu tối đa, tức thêm khiên."
+                },
+                {
+                  "id": "plasma-shrimp",
+                  "qty": "∞",
+                  "why": "Còn khiên là mỗi đòn trúng bắn tên lửa. Mỗi cái +40% sát thương."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "personal-shield-generator",
+                  "qty": "∞",
+                  "why": "Mỗi cái +8% khiên."
+                },
+                {
+                  "id": "pocket-icbm",
+                  "qty": "1",
+                  "why": "Plasma Shrimp bắn 3 tên lửa thay vì 1 (wiki)."
+                },
+                {
+                  "id": "lysate-cell",
+                  "qty": "∞",
+                  "why": "Thêm lượt Ruin mà không làm Ruin hồi lâu hơn (wiki)."
+                },
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                },
+                {
+                  "id": "titanic-knurl",
+                  "qty": "∞",
+                  "why": "Thêm máu tối đa, tức thêm khiên."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": []
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "shaped-glass",
+                  "why": "Wiki: giảm máu tối đa thì Shadowfade (hồi theo % máu) không bù kịp phần mất máu liên tục."
+                },
+                {
+                  "id": "spinel-tonic",
+                  "why": "Wiki: làm phần mất máu liên tục của Heretic nặng hơn."
+                },
+                {
+                  "id": "cautious-slug",
+                  "why": "Có Transcendence thì máu chỉ còn 1, hồi máu vô dụng."
+                },
+                {
+                  "id": "rejuvenation-rack",
+                  "why": "Có Transcendence thì hồi máu gần như vô dụng."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "Heretic là tướng ẩn: nhặt đủ 4 món Heresy (Visions, Hooks, Strides, Essence of Heresy, đều là đồ Lunar) thì tướng đang chơi biến thành Heretic. Máu và sát thương gốc cao nhất game nhưng mất máu liên tục; giáp và Repulsion Armor Plate không giảm được phần này (wiki). Shadowfade vừa tàng hình vừa hồi máu, dùng đúng lúc là sống. Theo wiki: Backup Magazine, Hardlight Afterburner, Lysate Cell thêm lượt cho skill mà không làm hồi chiêu lâu hơn như khi nhặt thêm món Heresy."
     }
   ]
 }
