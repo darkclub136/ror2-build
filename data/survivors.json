@@ -144,7 +144,7 @@
                 {
                   "id": "alien-head",
                   "qty": "2–3",
-                  "why": "Giảm 25% hồi chiêu mỗi cái, nhân dồn nên cái sau giảm ít hơn cái trước."
+                  "why": "Giảm 25% hồi chiêu mỗi cái, nhân dồn nên cái sau giảm ít hơn. Hồi chiêu không xuống dưới 0,5 giây: skill hồi 3–4 giây thì Purity + 1 cái đã gần chạm đáy."
                 },
                 {
                   "id": "purity",
@@ -346,15 +346,11 @@
                 },
                 {
                   "id": "ukulele",
-                  "qty": "∞",
-                  "why": "Sét lan sang nhiều mục tiêu."
+                  "qty": "2–4",
+                  "why": "Sét lan sang nhiều địch. Thêm cái chỉ thêm 2 mục tiêu, sát thương không tăng."
                 },
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "∞"
-                },
-                {
-                  "id": "sticky-bomb",
                   "qty": "∞"
                 }
               ]
@@ -376,6 +372,11 @@
                   "id": "sentient-meat-hook",
                   "qty": "1–3",
                   "why": "Tỉ lệ móc tăng dần nhưng mỗi cái thêm ít hơn cái trước."
+                },
+                {
+                  "id": "sticky-bomb",
+                  "qty": "10–20",
+                  "why": "Mỗi cái +5% tỉ lệ, 20 cái là 100%. Sát thương bom không tăng theo số lượng."
                 }
               ]
             },
@@ -408,7 +409,8 @@
               "items": [
                 {
                   "id": "unstable-tesla-coil",
-                  "qty": "∞"
+                  "qty": "1",
+                  "why": "Thêm cái chỉ thêm 2 mục tiêu bị giật, sát thương không tăng."
                 },
                 {
                   "id": "lens-makers-glasses",
@@ -452,8 +454,8 @@
                 },
                 {
                   "id": "unstable-tesla-coil",
-                  "qty": "∞",
-                  "why": "Mỗi cái thêm 2 mục tiêu bị giật."
+                  "qty": "1–2",
+                  "why": "Tự giật 3 địch mỗi 0,5 giây. Thêm cái chỉ thêm 2 mục tiêu bị giật, sát thương không tăng."
                 }
               ]
             },
@@ -472,7 +474,8 @@
                 },
                 {
                   "id": "ukulele",
-                  "qty": "∞"
+                  "qty": "2–4",
+                  "why": "Sét lan sang nhiều địch. Thêm cái chỉ thêm 2 mục tiêu, sát thương không tăng."
                 }
               ]
             },
@@ -509,7 +512,8 @@
                 },
                 {
                   "id": "sticky-bomb",
-                  "qty": "∞"
+                  "qty": "10–20",
+                  "why": "Mỗi cái +5% tỉ lệ, 20 cái là 100%. Sát thương bom không tăng theo số lượng."
                 }
               ]
             },
@@ -543,7 +547,7 @@
                 {
                   "id": "lens-makers-glasses",
                   "qty": "9–10",
-                  "why": "Mỗi cái +10% chí mạng, đủ 100% thì dừng. Có Harvester's Scythe thì 9 là đủ."
+                  "why": "Mỗi cái +10% chí mạng. Shatterspleen cho thêm 5%, Harvester's Scythe và Predatory Instincts mỗi món 5% nữa: có thêm 1 trong 2 món đó thì 9 cái là đủ 100%, không thì 10. Quá 100% là phí."
                 },
                 {
                   "id": "shatterspleen",
@@ -568,7 +572,7 @@
                 {
                   "id": "tri-tip-dagger",
                   "qty": "5–10",
-                  "why": "Mỗi cái +10% tỉ lệ chảy máu, 10 cái là 100%."
+                  "why": "Mỗi cái +10% tỉ lệ chảy máu, 10 cái là 100%. Chồng thêm lớp chảy máu lên lớp của Shatterspleen."
                 },
                 {
                   "id": "soldiers-syringe",
@@ -822,8 +826,8 @@
               "items": [
                 {
                   "id": "transcendence",
-                  "qty": "1",
-                  "why": "Đổi gần hết máu thành khiên tự hồi."
+                  "qty": "1–2",
+                  "why": "Đổi gần hết máu thành khiên tự hồi. Cái thứ 2 thêm 25% máu tối đa, tức thêm khiên."
                 },
                 {
                   "id": "plasma-shrimp",
@@ -853,7 +857,7 @@
                 {
                   "id": "pocket-icbm",
                   "qty": "1",
-                  "why": "Tên lửa của Plasma Shrimp bắn gấp 3."
+                  "why": "Mỗi đòn Shrimp bắn 3 tên lửa thay vì 1 (wiki xác nhận). Cái thứ 2 chỉ +50% sát thương tên lửa."
                 }
               ]
             },
