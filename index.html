@@ -43,7 +43,9 @@
   .group h2 { font-size:16px; margin:0 0 2px; }
   .group .hint { color:var(--muted); font-size:13px; margin:0 0 8px; }
   .row { display:flex; align-items:center; gap:12px; background:var(--card); border:1px solid var(--line); border-left:4px solid var(--r,#888); border-radius:8px; padding:8px 12px; margin-bottom:6px; }
-  .row > a img { width:44px; height:44px; display:block; }
+  .row > img { width:44px; height:44px; display:block; flex:none; }
+  .row { cursor:pointer; }
+  .row .desc { font-size:13px; margin-top:6px; padding-top:6px; border-top:1px solid var(--line); }
   .row .info { flex:1; min-width:0; }
   .row .name { font-weight:600; }
   .row .why, .row .per { font-size:13px; color:var(--muted); }
@@ -108,20 +110,31 @@
     const inf = e.qty === "∞";
     const per = inf ? (i.stats || []).filter(x => x.stack === "Linear").map(x => `${x.add} ${x.stat}`).join(", ") : "";
     const link = `href="${wikiUrl(i)}" target="_blank" rel="noopener" title="${i.desc.replace(/"/g, "&quot;")}"`;
-    return `<div class="row ${i.rarity}"><a ${link}><img src="img/items/${i.id}.png" alt="" loading="lazy"></a>
-      <div class="info"><a class="name" ${link}>${i.name}</a>
-        ${e.why ? `<div class="why">${e.why}</div>` : ""}${per ? `<div class="per">Mỗi cái: ${per}</div>` : ""}</div>
+    return `<div class="row ${i.rarity}" tabindex="0"><img src="img/items/${i.id}.png" alt="" loading="lazy">
+      <div class="info"><a class="name" ${link}>${i.name} ↗</a>
+        ${e.why ? `<div class="why">${e.why}</div>` : ""}${per ? `<div class="per">Mỗi cái: ${per}</div>` : ""}
+        <div class="desc" hidden>${i.desc}</div></div>
       <div class="qty${inf ? " inf" : ""}">${avoid ? "✕" : e.qty || ""}</div></div>`;
   };
   function build(s, st) {
     document.title = `RoR2 Build – ${st.name}`;
     app.innerHTML = `<h1><a class="back" href="#/${s.id}">← ${s.name}</a>${st.name}</h1>
-      <p class="legend"><b>∞</b> = càng nhiều càng tốt (cộng dồn tuyến tính, không có trần). Rê chuột vào món để xem mô tả, bấm để mở Wiki.</p>
+      <p class="legend"><b>∞</b> = càng nhiều càng tốt (cộng dồn tuyến tính, không có trần). Chạm vào dòng để xem mô tả gốc, bấm tên món (↗) để mở Wiki.</p>
       <p>${st.desc}</p>${st.skills ? `<p class="skills">${st.skills}</p>` : ""}
       ${st.build.filter(g => g.items.length).map(g => `<section class="group ${g.group}">
         <h2>${GROUPS[g.group][0]}</h2><p class="hint">${GROUPS[g.group][1]}</p>
         ${g.items.map(e => row(e, g.group === "avoid")).join("")}</section>`).join("")}`;
   }
+
+  // Chạm/bấm vào dòng item (trừ link tên) thì hiện/ẩn mô tả gốc. Enter cũng được, cho bàn phím.
+  const toggleDesc = e => {
+    const r = e.target.closest(".row");
+    if (!r || e.target.closest("a") || (e.type === "keydown" && e.key !== "Enter")) return;
+    const d = r.querySelector(".desc");
+    d.hidden = !d.hidden;
+  };
+  app.addEventListener("click", toggleDesc);
+  app.addEventListener("keydown", toggleDesc);
 
   function route() {
     const [sid, stid] = location.hash.slice(2).split("/");
@@ -129,7 +142,7 @@
     st ? build(s, st) : s ? hero(s) : home();
     scrollTo(0, 0);
   }
-  const load = f => fetch(f).then(r => { if (!r.ok) throw new Error(f + " " + r.status); return r.json(); });
+  const load = f => fetch(f, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(f + " " + r.status); return r.json(); });
   Promise.all([load("data/survivors.json"), load("data/items.json")])
     .then(([d, it]) => {
       SURVIVORS = d.survivors;

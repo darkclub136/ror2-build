@@ -1,0 +1,686 @@
+{
+  "source": "https://riskofrain2.wiki.gg",
+  "skills": {
+    "Commando": [
+      {
+        "name": "Double Tap",
+        "type": "Primary",
+        "desc": "Rapidly shoot an enemy for 100% damage."
+      },
+      {
+        "name": "Phase Round",
+        "type": "Secondary",
+        "desc": "Fire a piercing bullet for 300% damage. Deals 40% more damage every time it passes through an enemy."
+      },
+      {
+        "name": "Phase Blast",
+        "type": "Secondary",
+        "unlock": "Commando: Rolling Thunder",
+        "desc": "Fire two close-range blasts that deal 8x200% damage total."
+      },
+      {
+        "name": "Tactical Dive",
+        "type": "Utility",
+        "desc": "Roll a short distance."
+      },
+      {
+        "name": "Tactical Slide",
+        "type": "Utility",
+        "unlock": "Commando: Godspeed",
+        "desc": "Slide on the ground for a short distance. You can fire while sliding."
+      },
+      {
+        "name": "Suppressive Fire",
+        "type": "Special",
+        "desc": "Stunning. Fire repeatedly for 100% damage per bullet. The number of shots increases with attack speed."
+      },
+      {
+        "name": "Frag Grenade",
+        "type": "Special",
+        "unlock": "Commando: Incorruptible",
+        "desc": "Throw a grenade that explodes for 700% damage. Can hold up to 2."
+      },
+      {
+        "name": "Sabotage",
+        "type": "Special",
+        "unlock": "Commando: Retribution",
+        "desc": "Throw 3 explosives that attach to surfaces. When attacked, they zap enemies for 400% damage."
+      }
+    ],
+    "Huntress": [
+      {
+        "name": "Strafe",
+        "type": "Primary",
+        "desc": "Agile. Quickly fire a seeking arrow for 150% damage."
+      },
+      {
+        "name": "Flurry",
+        "type": "Primary",
+        "unlock": "Huntress: Finishing Touch",
+        "desc": "Agile. Draw back a volley of 3 seeking arrows for 3x100% damage. Critical Strikes fire 6 arrows."
+      },
+      {
+        "name": "Laser Glaive",
+        "type": "Secondary",
+        "desc": "Throw a seeking glaive that bounces up to 6 times for 250% damage. Damage increases by 10% per bounce."
+      },
+      {
+        "name": "Laser Cyclone",
+        "type": "Secondary",
+        "unlock": "Huntress: Tomb Raider",
+        "desc": "Throw a spinning glaive for 600% damage per second. When catching the glaive, repeat the input to juggle the cyclone. Damage increases by +600% per juggle."
+      },
+      {
+        "name": "Blink",
+        "type": "Utility",
+        "desc": "Disappear and teleport forward."
+      },
+      {
+        "name": "Phase Blink",
+        "type": "Utility",
+        "unlock": "Huntress: One Shot, One Kill",
+        "desc": "Agile. Disappear and teleport a short distance. Can store up to 3 charges."
+      },
+      {
+        "name": "Arrow Rain",
+        "type": "Special",
+        "desc": "Teleport into the sky. Target an area to rain arrows, slowing all enemies and dealing 225% damage per second."
+      },
+      {
+        "name": "Ballista",
+        "type": "Special",
+        "unlock": "Huntress: Piercing Wind",
+        "desc": "Teleport backwards into the sky. Fire up to 3 energy bolts, dealing 3x900% damage."
+      }
+    ],
+    "Bandit": [
+      {
+        "name": "Backstab",
+        "type": "Passive",
+        "desc": "All attacks from behind are Critical Strikes."
+      },
+      {
+        "name": "Burst",
+        "type": "Primary",
+        "desc": "Fire a shotgun burst for 5x100% damage. Can hold up to 4 shells."
+      },
+      {
+        "name": "Blast",
+        "type": "Primary",
+        "unlock": "Bandit: Classic Man",
+        "desc": "Fire a rifle blast for 330% damage. Can hold up to 4 bullets."
+      },
+      {
+        "name": "Serrated Dagger",
+        "type": "Secondary",
+        "desc": "Lunge and slash for 360% damage. Critical Strikes also cause hemorrhaging."
+      },
+      {
+        "name": "Serrated Shiv",
+        "type": "Secondary",
+        "unlock": "Bandit: Sadist",
+        "desc": "Throw a hidden blade for 240% damage. Critical Strikes also cause hemorrhaging."
+      },
+      {
+        "name": "Smoke Bomb",
+        "type": "Utility",
+        "desc": "Stunning. Deal 200% damage, become invisible, then deal 200% damage again."
+      },
+      {
+        "name": "Lights Out",
+        "type": "Special",
+        "desc": "Slayer. Fire a revolver shot for 600% damage. Kills reset all your cooldowns."
+      },
+      {
+        "name": "Desperado",
+        "type": "Special",
+        "unlock": "Bandit: B&E",
+        "desc": "Slayer. Fire a revolver shot for 600% damage. Kills grant stacking tokens for 10% more Desperado damage."
+      }
+    ],
+    "MUL-T": [
+      {
+        "name": "Multifunctional",
+        "type": "Passive",
+        "desc": "MUL-T can hold two equipment at once. The active equipment is swapped by using Retool."
+      },
+      {
+        "name": "Auto-Nailgun",
+        "type": "Primary",
+        "desc": "Rapidly fire nails for 70% damage. Finishes with a blast of 12 nails."
+      },
+      {
+        "name": "Rebar Puncher",
+        "type": "Primary",
+        "desc": "Fire a piercing rebar that deals 600% damage."
+      },
+      {
+        "name": "Scrap Launcher",
+        "type": "Primary",
+        "unlock": "MUL-T: Pest Control",
+        "desc": "Fire a rocket that explodes for 360% damage. Hold up to 4."
+      },
+      {
+        "name": "Power-Saw",
+        "type": "Primary",
+        "unlock": "MUL-T: Gotcha!",
+        "desc": "Saw nearby enemies for 1000% damage per second."
+      },
+      {
+        "name": "Blast Canister",
+        "type": "Secondary",
+        "desc": "Stunning. Launch a canister for 220% damage. Drops stun bomblets for 5x44% damage."
+      },
+      {
+        "name": "Transport Mode",
+        "type": "Utility",
+        "desc": "Heavy. Zoom forward, gaining 200 armor and 220% movement speed. Deals 250% damage to enemies."
+      },
+      {
+        "name": "Retool",
+        "type": "Special",
+        "desc": "Passively hold TWO equipment at once. Activating 'Retool' switches the active Equipment and MUL-T's primary attack."
+      },
+      {
+        "name": "Power Mode",
+        "type": "Special",
+        "unlock": "MUL-T: Seventh Day",
+        "desc": "Enter a heavy stance, equipping both your primary attacks at once. Gain 100 armor, but lose -60% movement speed."
+      }
+    ],
+    "Engineer": [
+      {
+        "name": "Bouncing Grenades",
+        "type": "Primary",
+        "desc": "Charge up to 8 grenades that deal 100% damage each."
+      },
+      {
+        "name": "Laser Cutter",
+        "type": "Primary",
+        "unlock": "Engineer: Mad Scientist",
+        "desc": "Charge up a heavy laser that deals 270%-630% damage per second, and heals turrets and drones."
+      },
+      {
+        "name": "Pressure Mines",
+        "type": "Secondary",
+        "desc": "Place a two-stage mine that deals 300% damage, or 900% damage if fully armed. Can place up to 4."
+      },
+      {
+        "name": "Spider Mines",
+        "type": "Secondary",
+        "unlock": "Engineer: 100% Calculated",
+        "desc": "Place a robot mine that deals 600% damage when an enemy walks nearby. Can place up to 4."
+      },
+      {
+        "name": "Bubble Shield",
+        "type": "Utility",
+        "desc": "Place an impenetrable shield that blocks all incoming damage."
+      },
+      {
+        "name": "Thermal Harpoons",
+        "type": "Utility",
+        "unlock": "Engineer: Zero Sum",
+        "desc": "Enter target painting mode to launch heat-seeking harpoons that deal 500% damage each. Can store up to 4."
+      },
+      {
+        "name": "Paint Target",
+        "type": "Utility",
+        "unlock": "Engineer: Zero Sum",
+        "desc": "Hold down to paint targets for your Thermal Harpoons."
+      },
+      {
+        "name": "TR12 Gauss Auto-Turret",
+        "type": "Special",
+        "desc": "Place a turret that inherits all your items. Fires a cannon for 100% damage. Can place up to 2."
+      },
+      {
+        "name": "TR58 Carbonizer Turret",
+        "type": "Special",
+        "unlock": "Engineer: Better With Friends",
+        "desc": "Place a mobile turret that inherits all your items. Fires a laser for 200% damage per second that slows enemies. Can place up to 2."
+      }
+    ],
+    "Artificer": [
+      {
+        "name": "ENV Suit",
+        "type": "Passive",
+        "desc": "Holding the Jump key causes the Artificer to hover in the air."
+      },
+      {
+        "name": "Flame Bolt",
+        "type": "Primary",
+        "desc": "Ignite. Rapid. Fire a bolt for 280% damage. Hold up to 4."
+      },
+      {
+        "name": "Plasma Bolt",
+        "type": "Primary",
+        "unlock": "Artificer: Massacre",
+        "desc": "Rapid. Fire a bolt for 280% damage that explodes in a small area. Hold up to 4."
+      },
+      {
+        "name": "Charged Nano-Bomb",
+        "type": "Secondary",
+        "desc": "Stunning. Charge up a exploding nano-bomb that deals 400%-2000% damage."
+      },
+      {
+        "name": "Cast Nano-Spear",
+        "type": "Secondary",
+        "unlock": "Artificer: Chunked!",
+        "desc": "Freezing. Charge up a piercing nano-spear that deals 400%-1200% damage."
+      },
+      {
+        "name": "Snapfreeze",
+        "type": "Utility",
+        "desc": "Freezing. Create a barrier that hurts enemies for 100% damage."
+      },
+      {
+        "name": "Tectonic Blast",
+        "type": "Utility",
+        "unlock": "Artificer: One Giant Leap",
+        "desc": "Fire a spread of shards that deal 8x100% damage and oil enemies."
+      },
+      {
+        "name": "Flamethrower",
+        "type": "Special",
+        "desc": "Ignite. Burn all enemies in front of you for 2000% damage."
+      },
+      {
+        "name": "Ion Surge",
+        "type": "Special",
+        "unlock": "Artificer: Orbital Bombardment",
+        "desc": "Stunning. Burst into the sky, dealing 800% damage."
+      }
+    ],
+    "Mercenary": [
+      {
+        "name": "Cybernetic Enhancements",
+        "type": "Passive",
+        "desc": "The Mercenary can jump twice."
+      },
+      {
+        "name": "Laser Sword",
+        "type": "Primary",
+        "desc": "Agile. Slice in front for 130% damage. Every 3rd hit strikes in a greater area and Exposes enemies."
+      },
+      {
+        "name": "Whirlwind",
+        "type": "Secondary",
+        "desc": "Quickly slice horizontally twice, dealing 2x200% damage. If airborne, slice vertically instead."
+      },
+      {
+        "name": "Rising Thunder",
+        "type": "Secondary",
+        "unlock": "Mercenary: Demon of the Skies",
+        "desc": "Unleash a slicing uppercut, dealing 550% damage and sending you airborne."
+      },
+      {
+        "name": "Blinding Assault",
+        "type": "Utility",
+        "desc": "Stunning. Dash forward, dealing 300% damage. If you hit an enemy, you can dash again, up to 3 total."
+      },
+      {
+        "name": "Focused Assault",
+        "type": "Utility",
+        "unlock": "Mercenary: Flash of Blades",
+        "desc": "Stunning. Dash forward, dealing 700% damage and Exposing enemies after 1 second."
+      },
+      {
+        "name": "Eviscerate",
+        "type": "Special",
+        "desc": "Target the nearest enemy, attacking them for 110% damage repeatedly. You cannot be hit for the duration."
+      },
+      {
+        "name": "Slicing Winds",
+        "type": "Special",
+        "unlock": "Mercenary: Ethereal",
+        "desc": "Fire a wind of blades that attack up to 3 enemies for 8x100% damage. The last hit Exposes enemies."
+      }
+    ],
+    "REX": [
+      {
+        "name": "Natural Toxins",
+        "type": "Passive",
+        "desc": "Certain attacks Weaken enemies hit, reducing their movement speed, armor, and damage."
+      },
+      {
+        "name": "DIRECTIVE: Inject",
+        "type": "Primary",
+        "desc": "Fire 3 syringes for 3x80% damage. The last syringe Weakens and heals for 60% of damage dealt."
+      },
+      {
+        "name": "DIRECTIVE: Drill",
+        "type": "Secondary",
+        "unlock": "REX: Bushwhacked",
+        "desc": "Launch a series of seed bullets into the sky, raining down for 450% damage per second."
+      },
+      {
+        "name": "Seed Barrage",
+        "type": "Secondary",
+        "desc": "15% HP. Launch a mortar into the sky for 450% damage."
+      },
+      {
+        "name": "DIRECTIVE: Disperse",
+        "type": "Utility",
+        "desc": "Fire a Sonic Boom that Weakens all enemies hit."
+      },
+      {
+        "name": "Bramble Volley",
+        "type": "Utility",
+        "unlock": "REX: Dunked",
+        "desc": "20% HP. Fire a Sonic Boom that damages enemies for 550% damage. Heals for every target hit."
+      },
+      {
+        "name": "Proliferation",
+        "type": "Utility",
+        "unlock": "REX: Invasive Growth",
+        "desc": "20% HP. Throw a flower that shoots for 200% damage. Use the Utility skill on the flower to teleport to it, consuming it and healing for 20% HP. Can place up to two."
+      },
+      {
+        "name": "DIRECTIVE: Harvest",
+        "type": "Special",
+        "unlock": "REX: Full of Life",
+        "desc": "Fire a bolt that deals 330% damage and injects an enemy. On death, drop multiple healing fruits that heal for 25% HP."
+      },
+      {
+        "name": "Tangling Growth",
+        "type": "Special",
+        "desc": "25% HP. Fire a flower that roots for 200% damage. Heals for every target hit."
+      }
+    ],
+    "Loader": [
+      {
+        "name": "Scrap Barrier",
+        "type": "Passive",
+        "desc": "The Loader is immune to fall damage. Striking enemies with the Loader's gauntlets grants a temporary barrier."
+      },
+      {
+        "name": "Knuckleboom",
+        "type": "Primary",
+        "desc": "Swing at nearby enemies for 320% damage."
+      },
+      {
+        "name": "Grapple Fist",
+        "type": "Secondary",
+        "desc": "Fire your gauntlet forward, pulling you to the target."
+      },
+      {
+        "name": "Spiked Fist",
+        "type": "Secondary",
+        "unlock": "Loader: Swing By",
+        "desc": "Stunning. Fire your gauntlet forward, dealing 320% damage. Pulls you to heavy targets. Light targets are pulled to YOU instead."
+      },
+      {
+        "name": "Charged Gauntlet",
+        "type": "Utility",
+        "desc": "Heavy. Charge up a piercing punch for 600%-2700% damage."
+      },
+      {
+        "name": "Thunder Gauntlet",
+        "type": "Utility",
+        "unlock": "Loader: Earthshatter",
+        "desc": "Heavy. Charge up a single-target punch for 2100% damage that shocks enemies in a cone for 1000% damage."
+      },
+      {
+        "name": "M551 Pylon",
+        "type": "Special",
+        "desc": "Throw a floating pylon that zaps up to 6 nearby enemies for 100% damage. Can be grappled."
+      },
+      {
+        "name": "Thunderslam",
+        "type": "Special",
+        "unlock": "Loader: The Thunderdome",
+        "desc": "Stunning. Slam your fists down, dealing 2000% damage on impact."
+      }
+    ],
+    "Acrid": [
+      {
+        "name": "Poison",
+        "type": "Passive",
+        "desc": "Poisonous attacks apply a powerful damage-over-time."
+      },
+      {
+        "name": "Blight",
+        "type": "Passive",
+        "unlock": "Acrid: Easy Prey",
+        "desc": "Attacks that apply Poison apply stacking Blight instead, dealing 60% damage per second."
+      },
+      {
+        "name": "Vicious Wounds",
+        "type": "Primary",
+        "desc": "Maul an enemy for 200% damage. Every 3rd hit is Regenerative and deals 400% damage."
+      },
+      {
+        "name": "Neurotoxin",
+        "type": "Secondary",
+        "desc": "Poisonous. Spit toxic bile for 240% damage."
+      },
+      {
+        "name": "Ravenous Bite",
+        "type": "Secondary",
+        "unlock": "Acrid: Bad Medicine",
+        "desc": "Poisonous. Slayer. Regenerative. Bite an enemy for 320% damage."
+      },
+      {
+        "name": "Caustic Leap",
+        "type": "Utility",
+        "desc": "Poisonous. Stunning. Leap in the air, dealing 320% damage. Leave acid that deals 25% damage."
+      },
+      {
+        "name": "Frenzied Leap",
+        "type": "Utility",
+        "unlock": "Acrid: Pandemic",
+        "desc": "Stunning. Leap in the air, dealing 550% damage. Reduce the cooldown by 2s for every enemy hit."
+      },
+      {
+        "name": "Epidemic",
+        "type": "Special",
+        "desc": "Poisonous. Release a deadly disease that deals 100% damage. The disease spreads to up to 20 targets."
+      },
+      {
+        "name": "Cloying Breath",
+        "type": "Special",
+        "unlock": "Acrid: Miracle",
+        "desc": "Poisonous. Emit a lingering cloud of toxic breath for 240% damage per second."
+      }
+    ],
+    "Captain": [
+      {
+        "name": "Defensive Microbots",
+        "type": "Passive",
+        "desc": "Passively gain Microbots that shoot down nearby enemy projectiles. Drones are also given Microbots."
+      },
+      {
+        "name": "Vulcan Shotgun",
+        "type": "Primary",
+        "desc": "Fire a blast of pellets that deal 8x120% damage. Charging the attack narrows the spread."
+      },
+      {
+        "name": "Power Tazer",
+        "type": "Secondary",
+        "desc": "Shocking. Fire a fast tazer that deals 100% damage. Travels farther if bounced."
+      },
+      {
+        "name": "Orbital Probe",
+        "type": "Utility",
+        "desc": "Stunning. Request up to 3 Orbital Probes from the UES Safe Travels. Each probe deals 1000% damage."
+      },
+      {
+        "name": "OGM-72 'DIABLO' Strike",
+        "type": "Utility",
+        "unlock": "Captain: Smushed",
+        "desc": "Stunning. Request a kinetic strike from the UES Safe Travels. After 20 seconds, it deals 40,000% damage to ALL characters."
+      },
+      {
+        "name": "Orbital Supply Beacon",
+        "type": "Special",
+        "desc": "Request a permanent Supply Beacon. Can only be requested twice per stage."
+      },
+      {
+        "name": "Beacon: Healing",
+        "type": "Special",
+        "desc": "Heal all nearby allies for 10% of their maximum health every second."
+      },
+      {
+        "name": "Beacon: Hacking",
+        "type": "Special",
+        "unlock": "Captain: Worth Every Penny",
+        "desc": "Hack all nearby purchasables to a cost of $0 over time."
+      },
+      {
+        "name": "Beacon: Resupply",
+        "type": "Special",
+        "unlock": "Captain: Wanderlust",
+        "desc": "Recharge Equipment on use."
+      },
+      {
+        "name": "Beacon: Shocking",
+        "type": "Special",
+        "desc": "Periodically Shock all nearby enemies, immobilizing them."
+      }
+    ],
+    "Railgunner": [
+      {
+        "name": "Magnetic Accelerator",
+        "type": "Passive",
+        "desc": "All Critical Strike Chance is converted into Critical Strike Damage."
+      },
+      {
+        "name": "XQR Smart Round System",
+        "type": "Primary",
+        "desc": "Fire aggressive tracking rounds for 100% damage."
+      },
+      {
+        "name": "M99",
+        "type": "Primary",
+        "desc": "Launch a heavy projectile for 1000% damage."
+      },
+      {
+        "name": "Active Reload",
+        "type": "Primary",
+        "desc": "Perfectly time your reload to recover faster and to boost the damage of your next shot by +500% base damage."
+      },
+      {
+        "name": "HH44",
+        "type": "Primary",
+        "desc": "Launch a light projectile for 400% damage."
+      },
+      {
+        "name": "Supercharged Railgun",
+        "type": "Primary",
+        "desc": "Launch a super-charged projectile for 4000% damage. Critical Strike damage is multiplied by 1.5."
+      },
+      {
+        "name": "Cryocharged Railgun",
+        "type": "Primary",
+        "desc": "Freezing. Launch a super-cooled projectile for 350% damage."
+      },
+      {
+        "name": "M99 Sniper",
+        "type": "Secondary",
+        "desc": "Activate your long-range scope, highlighting Weak Points and transforming your weapon into a piercing 1000% damage railgun."
+      },
+      {
+        "name": "HH44 Marksman",
+        "type": "Secondary",
+        "unlock": "Railgunner: Marksman",
+        "desc": "Activate your short-range scope, highlighting Weak Points and transforming your weapon into a quick 400% damage railgun."
+      },
+      {
+        "name": "Concussion Device",
+        "type": "Utility",
+        "desc": "Throw out a device that pushes you and all nearby enemies away. Can hold up to 2."
+      },
+      {
+        "name": "Polar Field Device",
+        "type": "Utility",
+        "unlock": "Railgunner: Annihilator",
+        "desc": "Throw out a device that slows down all nearby enemies and projectiles."
+      },
+      {
+        "name": "Supercharge",
+        "type": "Special",
+        "desc": "Fire a piercing round for 4000% damage and 150% Weak Point damage. Afterwards, all your weapons are disabled for 5 seconds."
+      },
+      {
+        "name": "Cryocharge",
+        "type": "Special",
+        "unlock": "Railgunner: Trickshot",
+        "desc": "Freezing. Fire a piercing round for 2000% damage."
+      }
+    ],
+    "Void Fiend": [
+      {
+        "name": "Void Corruption",
+        "type": "Passive",
+        "desc": "At full Corruption, transform your abilities into more aggressive forms."
+      },
+      {
+        "name": "Drown",
+        "type": "Primary",
+        "desc": "Fire a slowing long-range beam for 300% damage."
+      },
+      {
+        "name": "Corrupted Drown",
+        "type": "Primary",
+        "desc": "Fire a short-range beam for 2000% damage."
+      },
+      {
+        "name": "Flood",
+        "type": "Secondary",
+        "desc": "Fire a plasma missile for 600% damage. Fully charge it for an explosive plasma ball instead, dealing 1100% damage."
+      },
+      {
+        "name": "Corrupted Flood",
+        "type": "Secondary",
+        "desc": "Fire a an arcing plasma bomb for 1100% damage."
+      },
+      {
+        "name": "Trespass",
+        "type": "Utility",
+        "desc": "Disappear into the Void, cleansing all debuffs while moving in an upward arc."
+      },
+      {
+        "name": "Corrupted Trespass",
+        "type": "Utility",
+        "desc": "Disappear into the Void, cleansing all debuffs while moving at a fast forward angle."
+      },
+      {
+        "name": "Suppress",
+        "type": "Special",
+        "desc": "Crush 25% Corruption to heal yourself for 25% maximum health."
+      },
+      {
+        "name": "Corrupted Suppress",
+        "type": "Special",
+        "desc": "Crush 25% maximum health to gain 25% Corruption."
+      }
+    ],
+    "Heretic": [
+      {
+        "name": "Nevermore",
+        "type": "Passive",
+        "desc": "Squawk a solemn reply."
+      },
+      {
+        "name": "Hungering Gaze",
+        "type": "Primary",
+        "desc": "Fire a flurry of tracking shards that detonate after a delay, dealing 120% base damage. Hold up to 12 charges (+12 per stack) that reload after 2 seconds (+2 per stack)."
+      },
+      {
+        "name": "Slicing Maelstrom",
+        "type": "Secondary",
+        "desc": "Charge up a projectile that deals 875% damage per second to nearby enemies, exploding after 3 seconds to deal 700% damage and root enemies for 3 (+3 per stack) seconds. Recharges after 5 (+5 per stack) seconds."
+      },
+      {
+        "name": "Shadowfade",
+        "type": "Utility",
+        "desc": "Fade away, becoming intangible and gaining +30% movement speed. Heal for 18.2% (+18.2% per stack) of your maximum health. Lasts 3 (+3 per stack) seconds."
+      },
+      {
+        "name": "Ruin",
+        "type": "Special",
+        "desc": "Dealing damage adds a stack of Ruin for 10 (+10 per stack) seconds. Activating the skill detonates all Ruin stacks at unlimited range, dealing 300% damage plus 120% damage per stack of Ruin. Recharges after 8 (+8 per stack) seconds."
+      }
+    ]
+  }
+}

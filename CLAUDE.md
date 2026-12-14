@@ -66,7 +66,9 @@ Style có `build` thì hiện nút "Xem build chi tiết →", mở trang `#/<id
 - Nhóm `avoid` không có `qty`. Món ở nhóm này không được xuất hiện ở nhóm khác.
 - Build mẫu đã duyệt bố cục: Build chung / Spam tên lửa / equipment.
 
-Thêm lối chơi: thêm 1 object vào `styles` của tướng đó. Tên skill phải khớp đúng tên trên wiki (`Module:Skills/Data`) của tướng đó. `skills` có thể bỏ trống.
+Thêm lối chơi: thêm 1 object vào `styles` của tướng đó. Tên skill phải khớp đúng tên trong `data/skills.json` của tướng đó (check-data kiểm tra). `skills` có thể bỏ trống.
+
+`data/skills.json` (sinh tự động, không sửa tay) do `node tools/fetch-skills.mjs` tạo từ `Module:Skills/Data` trên wiki.gg. File chứa skill của mọi tướng: tên, slot, thành tựu mở khoá, mô tả. Khi viết style cho một tướng, đọc file này để lấy số liệu skill thay vì ghi theo trí nhớ.
 
 Ô đầu tiên trong `survivors` là `"id": "any"`, `"generic": true`: các build không theo tướng nào. Ô này dùng `icon` (đường dẫn ảnh riêng) thay vì `img/survivors/<id>.png`.
 

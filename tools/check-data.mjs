@@ -1,12 +1,14 @@
 // Kiểm tra data/survivors.json sau khi sửa tay. Chạy: node tools/check-data.mjs
 // Bắt: id item sai, món Void đi chung món gốc nó làm biến mất, cặp món phá nhau,
-// và trong build: nhóm sai, thiếu qty, ∞ cho món không cộng dồn tuyến tính, món vừa Tránh vừa dùng.
+// và trong build: nhóm sai, thiếu qty, ∞ cho món không cộng dồn tuyến tính, món vừa Tránh vừa dùng;
+// tên skill không có trên wiki của tướng đó (theo data/skills.json, tạo bằng tools/fetch-skills.mjs).
 import { readFileSync } from "node:fs";
 
 const { survivors } = JSON.parse(readFileSync("data/survivors.json", "utf8"));
 const LIST = JSON.parse(readFileSync("data/items.json", "utf8")).items;
 const ITEMS = Object.fromEntries(LIST.map(i => [i.id, i]));
 const ID = Object.fromEntries(LIST.map(i => [i.name, i.id]));
+const SKILLS = JSON.parse(readFileSync("data/skills.json", "utf8")).skills;
 const ANTI = [
   ["purity", "57-leaf-clover", "Purity làm xui, triệt tiêu Clover"],
   ["purity", "bandolier", "Purity làm xui, giảm tỉ lệ rơi hộp đạn"],
@@ -23,6 +25,11 @@ for (const s of survivors) {
   for (const st of s.styles) {
     const where = `${s.name} / ${st.name}`;
     if (st.build && !st.id) errs.push(`${where}: có build nhưng thiếu id`);
+    if (st.skills) {
+      const known = new Set((SKILLS[s.name] || []).map(k => k.name));
+      if (!known.size) errs.push(`${where}: không có skill của ${s.name} trong skills.json (chạy tools/fetch-skills.mjs)`);
+      else for (const sk of st.skills.split(/ \/ | \+ /)) if (!known.has(sk)) errs.push(`${where}: skill "${sk}" không có trên wiki của ${s.name}`);
+    }
     if (st.id && styleIds.has(st.id)) errs.push(`${where}: trùng id style ${st.id}`);
     styleIds.add(st.id);
     // Món dùng trong build (trừ nhóm Tránh) gộp chung với core để kiểm tra xung đột.
