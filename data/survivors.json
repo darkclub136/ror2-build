@@ -4563,7 +4563,222 @@
       "name": "Void Fiend",
       "dlc": "SotV",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/5/5b/Void_Fiend.png/revision/latest?cb=20220302014710",
-      "styles": []
+      "styles": [
+        {
+          "id": "do-void-corruption",
+          "name": "Dồn đồ Void",
+          "desc": "Mỗi món Void nâng Corruption tối thiểu 2% và làm dạng Corrupted tụt chậm hơn (wiki). Từ 13 món Void (26%) thì Suppress dùng vô hạn: hồi 25% máu bất cứ lúc nào. 50 món là khoá luôn ở dạng Corrupted. Gặp món Void nào cũng lấy, ưu tiên món mạnh.",
+          "skills": "Drown / Flood / Trespass / Suppress",
+          "core": [
+            "polylute",
+            "plasma-shrimp",
+            "needletick",
+            "voidsent-flame"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "polylute",
+                  "qty": "∞",
+                  "why": "Bản Void của Ukulele: đánh lại thêm nhiều lần. Mỗi cái +3 lần đánh."
+                },
+                {
+                  "id": "plasma-shrimp",
+                  "qty": "∞",
+                  "why": "Có sẵn khiên 10% máu, mỗi đòn trúng bắn tên lửa. Mỗi cái +40% sát thương."
+                },
+                {
+                  "id": "needletick",
+                  "qty": "10",
+                  "why": "Mỗi cái +10% tỉ lệ gây Collapse, 10 cái là 100%. Quá 10 vẫn tính là món Void cho Corruption."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "voidsent-flame",
+                  "qty": "∞",
+                  "why": "Đánh địch còn đầy máu là nổ cột lửa. Mỗi cái mạnh hơn và rộng hơn."
+                },
+                {
+                  "id": "lost-seers-lenses",
+                  "qty": "∞",
+                  "why": "Mỗi cái +0,5% tỉ lệ giết ngay quái thường (không phải boss)."
+                },
+                {
+                  "id": "lysate-cell",
+                  "qty": "∞",
+                  "why": "Thêm lượt Suppress, vẫn là 1 món Void."
+                },
+                {
+                  "id": "pocket-icbm",
+                  "qty": "1",
+                  "why": "Plasma Shrimp bắn 3 tên lửa thay vì 1 (wiki)."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "safer-spaces",
+                  "qty": "1–3",
+                  "why": "Chặn 1 đòn rồi hồi lại; mỗi cái hồi nhanh hơn, giảm dần. Vẫn là 1 món Void."
+                },
+                {
+                  "id": "tentabauble",
+                  "qty": "1–3",
+                  "why": "Trói chân địch; tỉ lệ tăng chậm dần. Vẫn là 1 món Void."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": []
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "benthic-bloom",
+                  "why": "Mỗi màn biến đồ thường thành đồ tốt hơn, có thể ăn mất đồ của build. Vẫn là món Void nhưng không đáng."
+                },
+                {
+                  "id": "newly-hatched-zoea",
+                  "why": "Làm biến mất mọi đồ boss (vàng)."
+                },
+                {
+                  "id": "weeping-fungus",
+                  "why": "Hồi máu khi chạy: Mỗi 1% máu được hồi làm mất 1% Corruption (wiki), giữ dạng Corrupted khó hơn."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chi-mang-nap-corruption",
+          "name": "Chí mạng nạp Corruption",
+          "desc": "Mỗi đòn chí mạng cộng thêm Corruption (2% × hệ số kích, wiki), nên đủ chí mạng là Drown đổ đầy thanh rất nhanh và kéo dài dạng Corrupted. Corrupted Flood bắn ngay 1100%, trên 400% nên kích Kjaro's và Runald's Band.",
+          "skills": "Drown / Flood / Trespass / Suppress",
+          "core": [
+            "lens-makers-glasses",
+            "predatory-instincts",
+            "laser-scope",
+            "kjaros-band"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "9–10",
+                  "why": "Đủ 100% chí mạng thì mọi phát Drown đều cộng Corruption. Có Predatory Instincts (+5%) thì 9 cái là đủ."
+                },
+                {
+                  "id": "predatory-instincts",
+                  "qty": "2–4",
+                  "why": "Chí mạng tăng tốc đánh: Drown bắn nhanh hơn, cộng Corruption nhanh hơn. Mỗi cái nâng trần thêm 24%."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "laser-scope",
+                  "qty": "∞",
+                  "why": "Mỗi cái +100% sát thương chí mạng."
+                },
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Drown bắn nhanh hơn; Corrupted Drown gây thêm nhát mỗi giây (wiki)."
+                },
+                {
+                  "id": "kjaros-band",
+                  "qty": "∞",
+                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                },
+                {
+                  "id": "runalds-band",
+                  "qty": "∞",
+                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                },
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "focus-crystal",
+                  "qty": "∞",
+                  "why": "Corrupted Drown là tia tầm ngắn: +20% sát thương lên địch trong 13m mỗi cái."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "lost-seers-lenses",
+                  "why": "Món Void: làm biến mất toàn bộ Lens-Maker's Glasses."
+                },
+                {
+                  "id": "singularity-band",
+                  "why": "Món Void: làm biến mất Kjaro's và Runald's Band."
+                },
+                {
+                  "id": "harvesters-scythe",
+                  "why": "Chí mạng hồi máu: Mỗi 1% máu được hồi làm mất 1% Corruption (wiki), giữ dạng Corrupted khó hơn."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "why": "Giảm 50% tốc đánh: Drown bắn chậm, chí mạng ít hơn."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "Void Fiend chỉ có 1 bộ skill, đổi dạng theo thanh Corruption. Ở dạng thường Corruption tự tăng 3% mỗi giây; đầy 100% thì sang dạng Corrupted: +100 giáp, Drown thành tia ngắn 2000%, Flood bắn ngay 1100%, và mọi skill được hồi lại. Theo wiki: chí mạng cộng thêm Corruption, bị mất máu cũng cộng, còn được hồi máu thì trừ. Mỗi món Void (tính từng cái) nâng mức Corruption tối thiểu thêm 2%."
     },
     {
       "id": "heretic",
