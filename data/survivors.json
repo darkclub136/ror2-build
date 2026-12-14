@@ -4099,7 +4099,221 @@
       "id": "captain",
       "name": "Captain",
       "iconUrl": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/a/a9/Captain.png/revision/latest?cb=20200811155443",
-      "styles": []
+      "styles": [
+        {
+          "id": "orbital-probe-band",
+          "name": "Orbital Probe kích Band",
+          "desc": "Orbital Probe gọi 3 quả 1000% từ trên trời: vượt xa 400% nên kích Kjaro's và Runald's Band. Band hồi 10 giây, nên quả đầu kích Band, hai quả sau vẫn 1000%. Đây là build dồn sát thương để hạ boss và elite. Quả rơi chậm vài giây, nhắm trước chỗ địch sẽ đứng.",
+          "skills": "Vulcan Shotgun / Power Tazer / Orbital Probe / Beacon: Healing + Beacon: Shocking",
+          "core": [
+            "kjaros-band",
+            "runalds-band",
+            "armor-piercing-rounds",
+            "hardlight-afterburner"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "kjaros-band",
+                  "qty": "∞",
+                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                },
+                {
+                  "id": "runalds-band",
+                  "qty": "∞",
+                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "armor-piercing-rounds",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên boss mỗi cái."
+                },
+                {
+                  "id": "hardlight-afterburner",
+                  "qty": "1–2",
+                  "why": "Orbital Probe là skill Utility: theo mô tả món, mỗi cái +2 lượt dùng, và giảm 33% hồi chiêu. Lượt thêm không kích Band (hồi 10 giây) nhưng vẫn 1000% mỗi quả."
+                },
+                {
+                  "id": "crowbar",
+                  "qty": "∞",
+                  "why": "+75% sát thương lên địch còn trên 90% máu mỗi cái: đúng quả mở màn."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Đủ 10 cái là 100% chí mạng."
+                },
+                {
+                  "id": "laser-scope",
+                  "qty": "∞",
+                  "why": "Mỗi cái +100% sát thương chí mạng."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "alien-head",
+                  "qty": "1",
+                  "why": "Orbital Probe 11 giây còn khoảng 8 giây. Thêm nữa thì có loạt không kích Band."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "singularity-band",
+                  "why": "Món Void: làm biến mất Kjaro's và Runald's Band."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vulcan-shotgun-kich-do",
+          "name": "Vulcan Shotgun kích đồ",
+          "desc": "Vulcan Shotgun bắn 8 viên, mỗi viên kích đồ (hệ số 0,75). Giữ nút để gom đạn bắn xa hơn, tốc đánh làm gom nhanh hơn. Dồn đồ kích khi đánh trúng, đứng gần mà bắn. Beacon: Shocking khoá chân bầy quái để bắn.",
+          "skills": "Vulcan Shotgun / Power Tazer / Orbital Probe / Beacon: Healing + Beacon: Shocking",
+          "core": [
+            "soldiers-syringe",
+            "atg-missile-mk-1",
+            "ukulele",
+            "focus-crystal"
+          ],
+          "build": [
+            {
+              "group": "core",
+              "items": [
+                {
+                  "id": "soldiers-syringe",
+                  "qty": "∞",
+                  "why": "Gom đạn nhanh hơn (1,2 giây ở tốc đánh gốc), bắn nhiều loạt hơn."
+                },
+                {
+                  "id": "atg-missile-mk-1",
+                  "qty": "∞",
+                  "why": "8 viên mỗi phát, viên nào cũng có thể bắn tên lửa."
+                },
+                {
+                  "id": "ukulele",
+                  "qty": "2–4",
+                  "why": "Sét lan sang nhiều địch. Thêm cái chỉ thêm 2 mục tiêu, sát thương không tăng."
+                }
+              ]
+            },
+            {
+              "group": "power",
+              "items": [
+                {
+                  "id": "focus-crystal",
+                  "qty": "∞",
+                  "why": "+20% sát thương lên địch trong 13m mỗi cái. Shotgun bắn gần."
+                },
+                {
+                  "id": "molten-perforator",
+                  "qty": "∞",
+                  "why": "Đồ boss, gặp là lấy."
+                },
+                {
+                  "id": "57-leaf-clover",
+                  "qty": "1–3",
+                  "why": "Tăng may mắn cho mọi tỉ lệ kích. Cái sau thêm ít hơn cái trước."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "10",
+                  "why": "Đủ 10 cái là 100% chí mạng."
+                }
+              ]
+            },
+            {
+              "group": "survive",
+              "items": [
+                {
+                  "id": "leeching-seed",
+                  "qty": "∞",
+                  "why": "Mỗi viên trúng hồi máu, 8 viên mỗi phát."
+                },
+                {
+                  "id": "tougher-times",
+                  "qty": "3–5",
+                  "why": "Tỉ lệ chặn đòn tăng dần, mỗi cái thêm ít hơn cái trước. Không bị may mắn ảnh hưởng."
+                },
+                {
+                  "id": "repulsion-armor-plate",
+                  "qty": "∞",
+                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                },
+                {
+                  "id": "bison-steak",
+                  "qty": "∞"
+                }
+              ]
+            },
+            {
+              "group": "nice",
+              "items": [
+                {
+                  "id": "sticky-bomb",
+                  "qty": "10–20",
+                  "why": "Mỗi cái +5% tỉ lệ, 20 cái là 100%. Sát thương bom không tăng theo số lượng."
+                },
+                {
+                  "id": "pocket-icbm",
+                  "qty": "1",
+                  "why": "AtG bắn 3 tên lửa thay vì 1."
+                }
+              ]
+            },
+            {
+              "group": "avoid",
+              "items": [
+                {
+                  "id": "plasma-shrimp",
+                  "why": "Món Void: làm biến mất toàn bộ AtG Missile Mk. 1."
+                },
+                {
+                  "id": "purity",
+                  "why": "Làm xui: mọi tỉ lệ kích đều giảm."
+                },
+                {
+                  "id": "light-flux-pauldron",
+                  "why": "Giảm 50% tốc đánh, gom đạn chậm gấp đôi."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "Captain có sẵn Defensive Microbots: bắn hạ đạn của quái gần bạn (bỏ vào Scrapper hay máy in Mili-Tech là mất luôn). Mỗi màn gọi được 2 Beacon. Beacon: Hacking (mở khoá: thành tựu Captain: Worth Every Penny) mở rương, mua drone miễn phí, cả rương huyền thoại: đi nhặt được nhiều đồ hơn. Theo wiki, Shock của Power Tazer không tính cho Death Mark."
     },
     {
       "id": "railgunner",
