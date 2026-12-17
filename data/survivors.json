@@ -1048,8 +1048,8 @@
               "items": [
                 {
                   "id": "rejuvenation-rack",
-                  "qty": "2",
-                  "why": "+100% lượng hồi mỗi cái, cộng đều: 2 cái = hồi ×3. Cái thứ 3 chỉ thêm 1/3 (×3 → ×4), đồ đỏ hiếm nên dừng ở 2."
+                  "qty": "2–3",
+                  "why": "+100% lượng hồi mỗi cái, cộng đều: 2 cái = hồi ×3, 3 cái = hồi ×4."
                 },
                 {
                   "id": "aegis",
@@ -3542,8 +3542,8 @@
               "items": [
                 {
                   "id": "rejuvenation-rack",
-                  "qty": "2",
-                  "why": "Nhân mọi lượng hồi máu: Inject, Bramble Volley, Medkit, Leeching Seed. +100% lượng hồi mỗi cái, cộng đều: 2 cái = hồi ×3. Cái thứ 3 chỉ thêm 1/3 (×3 → ×4), đồ đỏ hiếm nên dừng ở 2."
+                  "qty": "2–3",
+                  "why": "Nhân mọi lượng hồi máu: Inject, Bramble Volley, Medkit, Leeching Seed. +100% lượng hồi mỗi cái, cộng đều: 2 cái = hồi ×3, 3 cái = hồi ×4."
                 },
                 {
                   "id": "lens-makers-glasses",
