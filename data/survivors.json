@@ -4700,11 +4700,6 @@
                   "why": "Đánh địch còn đầy máu là nổ cột lửa: 260% sát thương gốc, bán kính 12m, mỗi cái thêm +156% và +2,4m. 2 cái = 416%, 14,4m; cái thứ 3 chỉ thêm 156/416 ≈ 37%. Đồ Void hiếm, dành chỗ cho Polylute và Plasma Shrimp."
                 },
                 {
-                  "id": "lost-seers-lenses",
-                  "qty": "∞",
-                  "why": "Mỗi cái +0,5% tỉ lệ giết ngay quái thường (không phải boss)."
-                },
-                {
                   "id": "lysate-cell",
                   "qty": "∞",
                   "why": "Thêm lượt Suppress, vẫn là 1 món Void."
@@ -4743,7 +4738,13 @@
             },
             {
               "group": "nice",
-              "items": []
+              "items": [
+                {
+                  "id": "lost-seers-lenses",
+                  "qty": "1",
+                  "why": "0,5% mỗi cái giết ngay quái thường (không ăn boss), nhân hệ số kích của đòn: tức chỉ 0,5% mỗi đòn hệ số 1,0, kém xa 1 Plasma Shrimp (+40% mỗi đòn). Lấy 1 cái là đủ; có rồi thì mọi Lens-Maker's Glasses nhặt sau cũng hoá món này."
+                }
+              ]
             },
             {
               "group": "avoid",
