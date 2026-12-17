@@ -74,7 +74,18 @@ Style có `build` thì hiện nút "Xem build chi tiết →", mở trang `#/<id
 ]
 ```
 
-- `qty`: số cụ thể `"3"` (hoặc `"1–2"`), không dùng `∞` (check-data báo lỗi). Tính từ công thức trên Wiki: dừng khi cái tiếp theo lợi ít hơn một món mới cùng độ hiếm (VD món +20% cộng đều: cái thứ n+1 chỉ tăng thêm 20/(100+20n) so với đang có, VD cái thứ 6 là 20/200 = 10%), hoặc khi chạm trần. Ghi công thức ngắn vào `why`. Nhóm `core` gom nhiều hơn `power`, `nice` ít nhất. Trang build tự hiện "Mỗi cái: +…" cho chỉ số cộng đều.
+- `qty`: khoảng hẹp `"min–max"` (dấu –, VD `"15–20"`, `"3–5"`), không dùng `∞` (check-data báo lỗi). Tính cho 1 ván dài (loop, có in đồ): min = đủ để build chạy tốt, max = quá mức này thì dồn đồ cùng độ hiếm sang món khác. Chỉ ghi 1 số khi có trần (Lens-Maker's 10) hoặc cái thứ 2 không thêm gì cho build (Hardlight chỉ giảm hồi chiêu 1 lần, build Death Mark chỉ cần 1 loại debuff).
+- Khung cho món cộng đều, không trần (nhóm × độ hiếm; món Void tính theo món gốc):
+
+  | nhóm | trắng | xanh | đỏ | boss |
+  |---|---|---|---|---|
+  | core | 15–20 | 8–12 | 3–5 | 3–5 |
+  | power | 10–15 | 5–8 | 2–3 | 2–3 |
+  | survive | 8–12 | 4–6 | 2–3 | 2–3 |
+  | nice | 5–8 | 2–4 | 1–2 | 1–2 |
+
+  Lệch khung khi cơ chế cho thấy, ghi lý do trong `why`: chỉ số phẳng không tăng theo cấp (Bison Steak, Repulsion Armor Plate, Topaz Brooch) yếu dần; món chỉ tác dụng một phần (Armor-Piercing Rounds chỉ với boss, Crowbar chỉ đòn đầu) thấp hơn 1 bậc; món lượt dùng theo hồi chiêu skill (đã chạm đáy 0,5 giây thì lượt thêm vô ích).
+- `why` ghi công thức cho giá trị ở min và max, VD "+15% tốc đánh mỗi cái: 15 cái = +225%, 20 cái = +300%". Trang build tự hiện "Mỗi cái: +…" cho chỉ số cộng đều.
 - Nhóm `avoid` không có `qty`. Món ở nhóm này không được xuất hiện ở nhóm khác.
 - Build mẫu đã duyệt bố cục: Build chung / Spam tên lửa / equipment.
 

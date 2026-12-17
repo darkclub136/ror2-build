@@ -165,7 +165,7 @@
         : `<p class="empty">Đang cập nhật.</p>`}</div>`;
   }
 
-  // Trang build chi tiết: các nhóm theo thứ tự cần, mỗi món có số lượng nên gom, tính từ công thức trên Wiki.
+  // Trang build chi tiết: các nhóm theo thứ tự cần, mỗi món có khoảng số lượng nên gom (min–max) cho 1 ván dài.
   const GROUPS = {
     core: ["Cốt lõi", "Thiếu là build không chạy. Gặp là lấy."],
     power: ["Tăng sức mạnh", "Có cốt lõi rồi thì dồn vào đây."],
@@ -203,7 +203,7 @@
     const present = Object.keys(SHORT).filter(r => st.build.some(g => g.items.some(e => rar(e) === r)));
     const groups = st.build.map(g => ({ ...g, items: g.items.filter(e => rar(e) && !VIEW.hide.has(rar(e))) })).filter(g => g.items.length);
     app.innerHTML = `<h1><a class="back" href="#/${s.id}">← ${s.name}</a>${st.name}</h1>${stars(st)}
-      <p class="legend">Con số ở mỗi món là số nên gom, tính từ công thức trên Wiki; quá số đó thì nhặt món khác lợi hơn. ${VIEW.detail
+      <p class="legend">Số ở mỗi món là khoảng nên gom trong 1 ván dài (có in đồ): đủ số nhỏ thì build chạy tốt, quá số lớn thì dồn đồ sang món khác. ${VIEW.detail
         ? "Chạm vào dòng để xem đầy đủ lý do và mô tả gốc, bấm tên món (↗) để mở Wiki."
         : "Di chuột vào món để xem lý do và chức năng, bấm (hoặc chạm) để giữ khung."}</p>
       <p>${st.desc}</p>${st.skills ? `<p class="skills">${st.skills}</p>` : ""}

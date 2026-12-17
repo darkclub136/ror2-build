@@ -18,7 +18,7 @@ Tra cứu lối chơi và build đồ Risk of Rain 2, cho bản gốc + DLC Surv
 | **Có thì tốt** | Gặp thì nhặt, không cần đi tìm. |
 | **Tránh** | Phá build, đừng nhặt (VD món Void làm biến mất món cốt lõi). |
 
-- Ô số lượng: số món nên gom (`1`, `4`, `10`…), tính từ công thức trên Wiki; lý do có công thức ngắn. Món cộng đều hiện thêm "Mỗi cái: +…".
+- Ô số lượng: khoảng nên gom trong 1 ván dài (`15–20`, `3–5`…; chỉ ghi 1 số khi có trần như Lens-Maker's 10). Lý do có công thức ngắn. Món cộng đều hiện thêm "Mỗi cái: +…".
 - Chạm vào dòng item để xem đầy đủ lý do và mô tả gốc. Bấm tên món (↗) để mở Wiki.
 - Ô đầu tiên ở trang chủ là **Toàn bộ item**: lưới icon theo độ hiếm như Wiki. Di chuột vào món để xem tên và chức năng, bấm để giữ khung (có link Wiki).
 - Trang build có ô lọc theo độ hiếm (Trắng, Xanh lá, Đỏ…) và ô **Chi tiết**: mặc định là lưới icon (số lượng dưới icon), tick để xem dạng dòng có lý do; di chuột hoặc chạm để xem lý do và chức năng.
