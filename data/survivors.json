@@ -59,8 +59,8 @@
               "items": [
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -196,8 +196,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
@@ -298,8 +298,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
@@ -402,8 +402,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
@@ -503,8 +503,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
@@ -606,8 +606,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
@@ -692,8 +692,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
@@ -791,8 +791,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
@@ -883,7 +883,8 @@
               "items": [
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞"
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
@@ -980,8 +981,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
@@ -1028,8 +1029,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng 5 sát thương mỗi đòn, mỗi cái."
+                  "qty": "10",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 10 tấm = −50/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "titanic-knurl",
@@ -1187,8 +1188,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
@@ -1299,8 +1300,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
@@ -1407,8 +1408,8 @@
               "items": [
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
@@ -1878,8 +1879,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -1995,8 +1996,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -2103,8 +2104,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -2209,8 +2210,8 @@
               "items": [
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
@@ -2326,8 +2327,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -2427,8 +2428,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -2546,8 +2547,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
@@ -2671,8 +2672,8 @@
               "items": [
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
@@ -2784,8 +2785,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
@@ -2903,8 +2904,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -3006,8 +3007,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -3103,8 +3104,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -3228,8 +3229,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Cận chiến thì bị quái nhỏ đánh dồn, món này trừ thẳng sát thương mỗi đòn."
+                  "qty": "6",
+                  "why": "Cận chiến nên hay bị đánh dồn. Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -3344,8 +3345,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Cận chiến thì bị quái nhỏ đánh dồn, món này trừ thẳng sát thương mỗi đòn."
+                  "qty": "6",
+                  "why": "Cận chiến nên hay bị đánh dồn. Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -3447,8 +3448,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Cận chiến thì bị quái nhỏ đánh dồn, món này trừ thẳng sát thương mỗi đòn."
+                  "qty": "6",
+                  "why": "Cận chiến nên hay bị đánh dồn. Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -3519,8 +3520,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Wiki: giảm cả phần máu trả cho skill. Mỗi cái trừ thẳng 5 sát thương."
+                  "qty": "8",
+                  "why": "Wiki: giảm cả phần máu REX trả cho skill. Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 8 tấm = −40/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 }
               ]
             },
@@ -3667,8 +3668,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Wiki: giảm cả phần máu trả cho skill."
+                  "qty": "6",
+                  "why": "Wiki: giảm cả phần máu REX trả cho skill. Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
@@ -3798,8 +3799,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 }
               ]
             },
@@ -3905,8 +3906,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 }
               ]
             },
@@ -4020,8 +4021,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -4132,8 +4133,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -4243,8 +4244,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -4347,8 +4348,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -4468,8 +4469,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -4590,8 +4591,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -4720,8 +4721,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -4821,8 +4822,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "bison-steak",
@@ -5054,8 +5055,8 @@
                 },
                 {
                   "id": "repulsion-armor-plate",
-                  "qty": "∞",
-                  "why": "Trừ thẳng sát thương mỗi đòn, rất mạnh khi bị quái nhỏ đánh dồn."
+                  "qty": "6",
+                  "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
                 },
                 {
                   "id": "tougher-times",
