@@ -596,8 +596,8 @@
               "items": [
                 {
                   "id": "harvesters-scythe",
-                  "qty": "∞",
-                  "why": "Chí mạng hồi máu, mỗi cái hồi thêm."
+                  "qty": "2",
+                  "why": "Mỗi đòn chí mạng hồi 8 máu (+4 mỗi cái) × hệ số kích: 2 cái = 12; cái thứ 3 chỉ thêm 4 (+33%)."
                 },
                 {
                   "id": "bison-steak",
@@ -1532,8 +1532,8 @@
               "items": [
                 {
                   "id": "harvesters-scythe",
-                  "qty": "∞",
-                  "why": "Mỗi mũi chí mạng hồi máu (Flurry hồi 70% mức này vì hệ số kích 0,7). 6 mũi mỗi loạt nên hồi đều."
+                  "qty": "2",
+                  "why": "Mỗi đòn chí mạng hồi 8 máu (+4 mỗi cái) × hệ số kích: 2 cái = 12; cái thứ 3 chỉ thêm 4 (+33%). Flurry hệ số kích 0,7, chí mạng bắn 6 mũi: 12 × 0,7 × 6 ≈ 50 máu mỗi loạt."
                 },
                 {
                   "id": "rose-buckler",
@@ -1869,8 +1869,8 @@
               "items": [
                 {
                   "id": "harvesters-scythe",
-                  "qty": "∞",
-                  "why": "Chí mạng hồi máu. Burst có hệ số kích 0,5 nên mỗi viên hồi một nửa mức ghi."
+                  "qty": "2",
+                  "why": "Mỗi đòn chí mạng hồi 8 máu (+4 mỗi cái) × hệ số kích: 2 cái = 12; cái thứ 3 chỉ thêm 4 (+33%). Burst bắn 5 viên, hệ số kích 0,5: 12 × 0,5 × 5 = 30 máu mỗi phát."
                 },
                 {
                   "id": "tougher-times",
@@ -3545,8 +3545,8 @@
                 },
                 {
                   "id": "harvesters-scythe",
-                  "qty": "∞",
-                  "why": "Chí mạng hồi máu, cần có Lens-Maker's."
+                  "qty": "3",
+                  "why": "Mỗi đòn chí mạng hồi 8 máu (+4 mỗi cái) × hệ số kích: 3 cái = 16; cái thứ 4 chỉ thêm 4 (+25%). Cần có Lens-Maker's. Rejuvenation Rack nhân thêm lượng hồi."
                 }
               ]
             },
