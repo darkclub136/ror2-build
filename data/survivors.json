@@ -206,8 +206,8 @@
               "items": [
                 {
                   "id": "backup-magazine",
-                  "qty": "1",
-                  "why": "1 cái = 2 lượt Secondary. Secondary vốn hồi ngắn, 2 Alien Head (×0,56) rồi Purity −2 giây kéo về sát đáy 0,5 giây, nên lượt thêm gần như không dùng tới."
+                  "qty": "1–2",
+                  "why": "1 cái = 2 lượt, 2 cái = 3 lượt Secondary. Secondary vốn hồi ngắn, 2 Alien Head (×0,56) rồi Purity −2 giây kéo về sát đáy 0,5 giây, nên lượt thêm chỉ để dùng dồn 1 lúc, không gom nhiều."
                 }
               ]
             },
@@ -1446,8 +1446,8 @@
                 },
                 {
                   "id": "backup-magazine",
-                  "qty": "1",
-                  "why": "1 cái = 2 phát Phase Round liền. Purity + Alien Head đã đưa hồi chiêu về đáy 0,5 giây và lượt hồi lần lượt từng cái, nên thêm lượt không bắn nhanh hơn."
+                  "qty": "1–2",
+                  "why": "1 cái = 2 phát, 2 cái = 3 phát Phase Round liền. Purity + Alien Head đã đưa hồi chiêu về đáy 0,5 giây và lượt hồi lần lượt từng cái, nên thêm lượt không bắn nhanh hơn."
                 }
               ]
             },
@@ -3033,8 +3033,8 @@
               "items": [
                 {
                   "id": "backup-magazine",
-                  "qty": "1",
-                  "why": "1 cái = 2 quả Nano-Bomb (hồi 5 giây). Chỉ quả đầu kích Band (hồi 10 giây), quả sau vẫn to; quả thứ 3 thì Band chưa hồi, không đáng."
+                  "qty": "1–2",
+                  "why": "1 cái = 2 quả, 2 cái = 3 quả Nano-Bomb (hồi 5 giây). Chỉ quả đầu kích Band (hồi 10 giây), quả sau vẫn to nhưng không kích Band, nên không gom nhiều."
                 }
               ]
             },
@@ -4161,8 +4161,8 @@
                 },
                 {
                   "id": "backup-magazine",
-                  "qty": "1",
-                  "why": "1 cái = 2 lượt Ravenous Bite. Bite hồi 2 giây, Purity −2 giây là chạm đáy 0,5 giây, nên lượt thêm gần như không dùng tới."
+                  "qty": "1–2",
+                  "why": "1 cái = 2 lượt, 2 cái = 3 lượt Ravenous Bite. Bite hồi 2 giây, Purity −2 giây là chạm đáy 0,5 giây, nên lượt thêm chỉ để dùng dồn 1 lúc, không gom nhiều."
                 }
               ]
             },
@@ -4492,8 +4492,8 @@
               "items": [
                 {
                   "id": "backup-magazine",
-                  "qty": "1",
-                  "why": "1 cái = 2 phát M99 liền trước khi nạp. Wiki: phát thêm không được +500% của Active Reload, nạp đúng lúc tốt thì không cần thêm."
+                  "qty": "1–2",
+                  "why": "1 cái = 2 phát, 2 cái = 3 phát M99 liền trước khi nạp. Wiki: phát thêm không được +500% của Active Reload, nạp đúng lúc tốt thì không cần gom nhiều."
                 },
                 {
                   "id": "atg-missile-mk-1",
@@ -4926,8 +4926,8 @@
                 },
                 {
                   "id": "backup-magazine",
-                  "qty": "3",
-                  "why": "Thêm lượt Slicing Maelstrom mà không làm hồi lâu hơn (wiki). Purity đưa hồi chiêu 5 giây còn 3 giây, bằng thời gian 1 quả: 3 cái = 4 quả thả liền, mỗi quả 875%/giây rồi nổ 700%."
+                  "qty": "3–5",
+                  "why": "Thêm lượt Slicing Maelstrom mà không làm hồi lâu hơn (wiki). Purity đưa hồi chiêu 5 giây còn 3 giây, bằng thời gian 1 quả. 3 cái = 4 quả, 5 cái = 6 quả thả liền, mỗi quả 875%/giây rồi nổ 700%. Lượt thêm không làm hồi nhanh hơn, nên quá 5 cái chỉ để dồn lúc mở trận."
                 },
                 {
                   "id": "kjaros-band",
