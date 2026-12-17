@@ -657,8 +657,8 @@
               "items": [
                 {
                   "id": "kjaros-band",
-                  "qty": "∞",
-                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                  "qty": "3",
+                  "why": "Lốc lửa gây 900% sát thương của đòn kích, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 3/17,5 ≈ 17%."
                 },
                 {
                   "id": "runalds-band",
@@ -1429,7 +1429,7 @@
                 {
                   "id": "kjaros-band",
                   "qty": "1",
-                  "why": "Phase Round xuyên qua 1 con là đủ 420%, kích Band từ con thứ 2. Band hồi 10 giây nên chỉ là phát thưởng thêm, không cần dồn."
+                  "why": "Phase Round xuyên qua 1 con là đủ 420%, kích Band từ con thứ 2. Band hồi 10 giây nên chỉ là phát thưởng thêm, không cần dồn. 1 cái: phát kích thêm 300% sát thương của đòn đó (lốc lửa)."
                 },
                 {
                   "id": "runalds-band",
@@ -1717,8 +1717,8 @@
               "items": [
                 {
                   "id": "kjaros-band",
-                  "qty": "∞",
-                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                  "qty": "3",
+                  "why": "Lốc lửa gây 900% sát thương của đòn kích, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 3/17,5 ≈ 17%."
                 },
                 {
                   "id": "runalds-band",
@@ -2054,8 +2054,8 @@
               "items": [
                 {
                   "id": "kjaros-band",
-                  "qty": "∞",
-                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                  "qty": "3",
+                  "why": "Lốc lửa gây 900% sát thương của đòn kích, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 3/17,5 ≈ 17%."
                 },
                 {
                   "id": "runalds-band",
@@ -2282,8 +2282,8 @@
                 },
                 {
                   "id": "kjaros-band",
-                  "qty": "∞",
-                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                  "qty": "3",
+                  "why": "Lốc lửa gây 900% sát thương của đòn kích, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 3/17,5 ≈ 17%."
                 },
                 {
                   "id": "runalds-band",
@@ -2642,8 +2642,8 @@
                 },
                 {
                   "id": "kjaros-band",
-                  "qty": "∞",
-                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                  "qty": "2",
+                  "why": "Lốc lửa gây 600% sát thương của đòn kích, hồi 10 giây. 2 Kjaro + 2 Runald: phát kích = 1 + 6 + 5 = 12 lần đòn đó; Band không phải nguồn sát thương chính của build và chỉ nổ 1 lần mỗi 10 giây, nên cái thứ 3 (+25% phát kích) nhường cho món khác."
                 },
                 {
                   "id": "runalds-band",
@@ -2957,8 +2957,8 @@
               "items": [
                 {
                   "id": "kjaros-band",
-                  "qty": "∞",
-                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                  "qty": "3",
+                  "why": "Lốc lửa gây 900% sát thương của đòn kích, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 3/17,5 ≈ 17%."
                 },
                 {
                   "id": "runalds-band",
@@ -3403,8 +3403,8 @@
               "items": [
                 {
                   "id": "kjaros-band",
-                  "qty": "∞",
-                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                  "qty": "3",
+                  "why": "Lốc lửa gây 900% sát thương của đòn kích, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 3/17,5 ≈ 17%."
                 },
                 {
                   "id": "runalds-band",
@@ -3576,7 +3576,7 @@
                 {
                   "id": "kjaros-band",
                   "qty": "1",
-                  "why": "Seed Barrage 450% kích Band. Band hồi 10 giây nên chỉ là phát thưởng thêm, không cần dồn."
+                  "why": "Seed Barrage 450% kích Band. Band hồi 10 giây nên chỉ là phát thưởng thêm, không cần dồn. 1 cái: phát kích thêm 300% sát thương của đòn đó (lốc lửa)."
                 },
                 {
                   "id": "runalds-band",
@@ -3734,8 +3734,8 @@
               "items": [
                 {
                   "id": "kjaros-band",
-                  "qty": "∞",
-                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                  "qty": "3",
+                  "why": "Lốc lửa gây 900% sát thương của đòn kích, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 3/17,5 ≈ 17%."
                 },
                 {
                   "id": "runalds-band",
@@ -4194,8 +4194,8 @@
               "items": [
                 {
                   "id": "kjaros-band",
-                  "qty": "∞",
-                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                  "qty": "3",
+                  "why": "Lốc lửa gây 900% sát thương của đòn kích, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 3/17,5 ≈ 17%."
                 },
                 {
                   "id": "runalds-band",
@@ -4419,8 +4419,8 @@
               "items": [
                 {
                   "id": "kjaros-band",
-                  "qty": "∞",
-                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                  "qty": "3",
+                  "why": "Lốc lửa gây 900% sát thương của đòn kích, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 3/17,5 ≈ 17%."
                 },
                 {
                   "id": "runalds-band",
@@ -4797,8 +4797,8 @@
                 },
                 {
                   "id": "kjaros-band",
-                  "qty": "∞",
-                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                  "qty": "2",
+                  "why": "Lốc lửa gây 600% sát thương của đòn kích, hồi 10 giây. 2 Kjaro + 2 Runald: phát kích = 1 + 6 + 5 = 12 lần đòn đó; Band không phải nguồn sát thương chính của build và chỉ nổ 1 lần mỗi 10 giây, nên cái thứ 3 (+25% phát kích) nhường cho món khác."
                 },
                 {
                   "id": "runalds-band",
@@ -4917,8 +4917,8 @@
                 },
                 {
                   "id": "kjaros-band",
-                  "qty": "∞",
-                  "why": "Lốc lửa. Mỗi cái +300% sát thương, vẫn hồi 10 giây."
+                  "qty": "2",
+                  "why": "Lốc lửa gây 600% sát thương của đòn kích, hồi 10 giây. 2 Kjaro + 2 Runald: phát kích = 1 + 6 + 5 = 12 lần đòn đó; Band không phải nguồn sát thương chính của build và chỉ nổ 1 lần mỗi 10 giây, nên cái thứ 3 (+25% phát kích) nhường cho món khác."
                 },
                 {
                   "id": "runalds-band",
