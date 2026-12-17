@@ -249,8 +249,8 @@
                 },
                 {
                   "id": "gasoline",
-                  "qty": "5",
-                  "why": "Giết là đốt cả bầy xung quanh. Đốt 150% (+75% mỗi cái), bán kính 12m (+4m): 5 cái = 450%, 28m, phủ gần hết bầy. Cái thứ 6 chỉ thêm +17% sát thương."
+                  "qty": "15–20",
+                  "why": "Giết là đốt cả bầy xung quanh. Đốt 150% (+75% mỗi cái), bán kính 12m (+4m): 15 cái = 1200%, 68m; 20 cái = 1575%, 88m. Từ 5 cái (28m) đã phủ gần hết bầy, các cái sau chủ yếu thêm sát thương đốt; cái thứ 21 chỉ thêm 75/1575 ≈ 4,8%."
                 },
                 {
                   "id": "ceremonial-dagger",
@@ -2875,8 +2875,8 @@
                 },
                 {
                   "id": "gasoline",
-                  "qty": "5",
-                  "why": "Giết là đốt cả bầy, rồi Ignition Tank nhân lên. Đốt 150% (+75% mỗi cái), bán kính 12m (+4m): 5 cái = 450%, 28m. Cái thứ 6 chỉ thêm +17% sát thương."
+                  "qty": "15–20",
+                  "why": "Giết là đốt cả bầy, rồi Ignition Tank nhân lên. Đốt 150% (+75% mỗi cái), bán kính 12m (+4m): 15 cái = 1200%, 68m; 20 cái = 1575%, 88m. Từ 5 cái (28m) đã phủ gần hết bầy, các cái sau chủ yếu thêm sát thương đốt; cái thứ 21 chỉ thêm 75/1575 ≈ 4,8%."
                 }
               ]
             },
