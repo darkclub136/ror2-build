@@ -43,8 +43,11 @@ Site tĩnh tra cứu lối chơi Risk of Rain 2, đẩy lên GitHub Pages (nhán
 
 **Rule soát số lượng** (đã kiểm trên wiki, nhiều lỗi check-data không tự bắt được):
 - Hồi chiêu không xuống dưới 0,5 giây. Alien Head giảm theo % trước, Purity trừ thẳng sau: skill hồi ngắn thì 1 Purity (+1 Alien Head) đã chạm đáy, thêm là phí.
-- Món có trần hoặc chỉ tăng phạm vi không ghi `∞`: Sticky Bomb (20 cái = 100%), Tri-Tip Dagger và Needletick (10), Lens-Maker's Glasses (10; trừ Railgunner vì chí mạng đổi thành sát thương chí mạng), Ukulele và Unstable Tesla Coil (chỉ thêm mục tiêu), Frost Relic, Interstellar Desk Plant, Brilliant Behemoth (chỉ tăng bán kính), Rose Buckler (giáp giảm dần). check-data có danh sách này (`CAPPED`).
-- Shatterspleen, Harvester's Scythe, Predatory Instincts mỗi món +5% chí mạng: có thêm món thì 9 Lens-Maker's là đủ.
+- Món có trần: Sticky Bomb (20 cái = 100%), Tri-Tip Dagger và Needletick (10), Lens-Maker's Glasses (10). Ukulele, Unstable Tesla Coil chỉ thêm mục tiêu; Frost Relic, Interstellar Desk Plant chỉ tăng bán kính.
+- Mọi tướng có sẵn 1% chí mạng. Shatterspleen, Harvester's Scythe, Predatory Instincts mỗi món +5% (không cộng dồn): 10 Lens = 101%; có 2 món 5% thì 9 Lens là đủ, có 1 món thì vẫn cần 10.
+- Railgunner không chí mạng ngẫu nhiên: mỗi 1% chí mạng cộng vào hệ số điểm yếu ×2,01, nên mỗi Lens chỉ +~5%. Lấy 1 cái là đủ.
+- Giáp: máu hiệu dụng ×(1 + giáp/100), nên giáp (Rose Buckler, Repulsion Armor Plate tính theo đòn) và Tougher Times (1 + 0,15n) cộng đều, không giảm dần.
+- Số Wiki sửa mô tả game: Plasma Shrimp +40% mỗi cái (không phải 50%); Brilliant Behemoth bán kính 4m +2,5m mỗi cái, nhân với hệ số kích của đòn.
 - Build có Band: đừng giảm hồi chiêu skill đánh nặng xuống dưới 10 giây quá nhiều, cú thêm sẽ không kích Band.
 - Hệ số kích (proc coefficient) nhân với tỉ lệ: 10% × 3,0 = 30%, không phải chắc chắn.
 
@@ -66,13 +69,12 @@ Style có `build` thì hiện nút "Xem build chi tiết →", mở trang `#/<id
 "build": [
   { "group": "core", "items": [
     { "id": "pocket-icbm", "qty": "1", "why": "Lý do ngắn, tiếng Việt (tuỳ chọn)" },
-    { "id": "fuel-cell", "qty": "∞" } ] },
+    { "id": "fuel-cell", "qty": "4", "why": "Hồi chiêu ×0,85 mỗi cái: 4 cái = ×0,52" } ] },
   { "group": "avoid", "items": [ { "id": "lysate-cell", "why": "Làm biến mất Fuel Cell" } ] }
 ]
 ```
 
-- `qty`: `"1"`, `"1–2"`, `"10"`… hoặc `"∞"` = càng nhiều càng tốt. Chỉ dùng `∞` cho món có chỉ số `stack: "Linear"` (check-data sẽ báo lỗi nếu sai). Trang build tự hiện "Mỗi cái: +…" từ `stats`.
-- Món cộng dồn giảm dần (Hyperbolic, Exponential) hoặc có trần thì ghi số cụ thể, kèm lý do trong `why`.
+- `qty`: số cụ thể `"3"` (hoặc `"1–2"`), không dùng `∞` (check-data báo lỗi). Tính từ công thức trên Wiki: dừng khi cái tiếp theo lợi ít hơn một món mới cùng độ hiếm (VD món +20% cộng đều: cái thứ n+1 chỉ tăng thêm 20/(100+20n) so với đang có, VD cái thứ 6 là 20/200 = 10%), hoặc khi chạm trần. Ghi công thức ngắn vào `why`. Nhóm `core` gom nhiều hơn `power`, `nice` ít nhất. Trang build tự hiện "Mỗi cái: +…" cho chỉ số cộng đều.
 - Nhóm `avoid` không có `qty`. Món ở nhóm này không được xuất hiện ở nhóm khác.
 - Build mẫu đã duyệt bố cục: Build chung / Spam tên lửa / equipment.
 

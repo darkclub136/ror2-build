@@ -1,8 +1,8 @@
 // Kiểm tra data/survivors.json sau khi sửa tay. Chạy: node tools/check-data.mjs
 // Bắt: id item sai, món Void đi chung món gốc nó làm biến mất, cặp món phá nhau,
-// và trong build: nhóm sai, thiếu qty, ∞ cho món không cộng dồn tuyến tính, món vừa Tránh vừa dùng;
+// và trong build: nhóm sai, qty thiếu hoặc không phải số ("3", "1–2"; không dùng ∞), món vừa Tránh vừa dùng;
 // tên skill không có trên wiki của tướng đó (theo data/skills.json, tạo bằng tools/fetch-skills.mjs);
-// thiếu độ khó 1–5; ∞ cho món có trần ẩn; một món ghi hai lần trong cùng build.
+// thiếu độ khó 1–5; một món ghi hai lần trong cùng build.
 import { readFileSync } from "node:fs";
 
 const { survivors } = JSON.parse(readFileSync("data/survivors.json", "utf8"));
@@ -20,20 +20,6 @@ const ANTI = [
       "needletick", "polylute", "lost-seers-lenses", "tentabauble", "happiest-mask"]
     .map(id => ["purity", id, `Purity làm xui, ${id} dựa vào tỉ lệ kích`]),
 ];
-// Cộng dồn tuyến tính trên giấy nhưng có trần hoặc chỉ tăng phạm vi: không được ghi ∞.
-const CAPPED = {
-  "sticky-bomb": "20 cái là 100% tỉ lệ",
-  "tri-tip-dagger": "10 cái là 100% tỉ lệ",
-  "needletick": "10 cái là 100% tỉ lệ",
-  "lens-makers-glasses": "10 cái là 100% chí mạng (trừ Railgunner)",
-  "ukulele": "thêm cái chỉ thêm mục tiêu",
-  "unstable-tesla-coil": "thêm cái chỉ thêm mục tiêu",
-  "frost-relic": "thêm cái chỉ tăng bán kính",
-  "interstellar-desk-plant": "thêm cái chỉ tăng bán kính",
-  "brilliant-behemoth": "thêm cái chỉ tăng bán kính",
-  "rose-buckler": "giáp giảm sát thương kiểu giảm dần",
-};
-
 const GROUPS = ["core", "power", "survive", "nice", "avoid"];
 const errs = [], ids = new Set();
 for (const s of survivors) {
@@ -61,9 +47,7 @@ for (const s of survivors) {
         if (g.group === "avoid") { avoid.add(e.id); continue; }
         if (used.slice((st.core || []).length).includes(e.id)) errs.push(`${where}: ${it.name} ghi hai lần trong build`);
         used.push(e.id);
-        if (e.qty === "∞" && CAPPED[e.id] && !(e.id === "lens-makers-glasses" && s.id === "railgunner")) errs.push(`${where}: ${it.name} ghi ∞ nhưng ${CAPPED[e.id]}`);
-        if (!e.qty) errs.push(`${where}: ${it.name} thiếu qty`);
-        if (e.qty === "∞" && !(it.stats || []).some(x => x.stack === "Linear")) errs.push(`${where}: ${it.name} ghi ∞ nhưng không cộng dồn tuyến tính`);
+        if (!/^\d+(–\d+)?$/.test(e.qty || "")) errs.push(`${where}: ${it.name} qty "${e.qty ?? ""}" phải là số cụ thể ("3" hoặc "1–2")`);
       }
     }
     for (const id of used) if (avoid.has(id)) errs.push(`${where}: ${ITEMS[id].name} vừa ở nhóm Tránh vừa được dùng`);

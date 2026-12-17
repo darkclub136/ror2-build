@@ -56,7 +56,6 @@
   .ic.bi { width:64px; height:auto; padding:4px 4px 0; display:flex; flex-direction:column; align-items:center; }
   .ic.bi img { width:48px; height:48px; }
   .ic .q { display:block; width:100%; margin-top:3px; border-top:1px solid var(--line); text-align:center; font-size:15px; font-weight:700; line-height:24px; color:var(--text); }
-  .ic .q.inf { color:var(--accent); font-size:24px; }
   .ic .q.x { color:#e5534b; }
   #tip .name { display:block; font-weight:600; font-size:14px; margin-bottom:4px; }
   .diff { font-size:13px; color:var(--muted); margin:0 0 6px; }
@@ -76,7 +75,6 @@
   .row .why, .row .per { font-size:12.5px; color:var(--muted); }
   .row .per { color:var(--accent); }
   .qty { min-width:44px; text-align:center; font-size:16px; font-weight:700; padding:2px 6px; border-radius:6px; background:#12151b; border:1px solid var(--line); white-space:nowrap; }
-  .qty.inf { color:var(--accent); border-color:var(--accent); font-size:19px; }
   .group.avoid .row { opacity:.75; }
   .group.avoid .qty { color:#e5534b; border-color:#e5534b; }
 </style>
@@ -167,7 +165,7 @@
         : `<p class="empty">Đang cập nhật.</p>`}</div>`;
   }
 
-  // Trang build chi tiết: các nhóm theo thứ tự cần, mỗi món có số lượng; ∞ = cộng dồn tuyến tính, càng nhiều càng tốt.
+  // Trang build chi tiết: các nhóm theo thứ tự cần, mỗi món có số lượng nên gom, tính từ công thức trên Wiki.
   const GROUPS = {
     core: ["Cốt lõi", "Thiếu là build không chạy. Gặp là lấy."],
     power: ["Tăng sức mạnh", "Có cốt lõi rồi thì dồn vào đây."],
@@ -179,20 +177,19 @@
   const row = (e, avoid) => {
     const i = ITEMS[e.id];
     if (!i) return "";
-    const inf = e.qty === "∞";
-    const per = inf ? (i.stats || []).filter(x => x.stack === "Linear").map(x => `${x.add} ${x.stat}`).join(", ") : "";
+    const per = avoid ? "" : (i.stats || []).filter(x => x.stack === "Linear").map(x => `${x.add} ${x.stat}`).join(", ");
     const link = `href="${wikiUrl(i)}" target="_blank" rel="noopener" title="${i.desc.replace(/"/g, "&quot;")}"`;
     return `<div class="row ${i.rarity}" tabindex="0" aria-expanded="false"><img src="img/items/${i.id}.png" alt="" loading="lazy">
       <div class="info"><a class="name" ${link}>${i.name} ↗</a>
         ${e.why ? `<div class="why">${e.why}</div>` : ""}${per ? `<div class="per">Mỗi cái: ${per}</div>` : ""}
         <div class="desc">${i.desc}${i.cooldown ? ` Hồi chiêu ${i.cooldown} giây.` : ""}</div></div>
-      ${avoid || e.qty ? `<div class="qty${inf ? " inf" : ""}">${avoid ? "✕" : e.qty}</div>` : ""}</div>`;
+      ${avoid || e.qty ? `<div class="qty">${avoid ? "✕" : e.qty}</div>` : ""}</div>`;
   };
   // Icon kiểu trang Toàn bộ item, góc dưới có số lượng; lý do đi vào tooltip.
   const icn = (e, avoid) => {
     const i = ITEMS[e.id], why = (e.why || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;");
     return `<button class="ic bi ${i.rarity}" data-id="${i.id}"${why ? ` data-why="${why}"` : ""} aria-label="${i.name}"><img src="img/items/${i.id}.png" alt="" loading="lazy">
-      <span class="q${e.qty === "∞" ? " inf" : ""}${avoid ? " x" : ""}">${avoid ? "✕" : e.qty}</span></button>`;
+      <span class="q${avoid ? " x" : ""}">${avoid ? "✕" : e.qty}</span></button>`;
   };
   // Bộ lọc trang build: độ hiếm đang ẩn, xem dạng dòng chi tiết hay lưới icon. Giữ nguyên khi chuyển sang build khác.
   const VIEW = { hide: new Set(), detail: false };
@@ -206,7 +203,7 @@
     const present = Object.keys(SHORT).filter(r => st.build.some(g => g.items.some(e => rar(e) === r)));
     const groups = st.build.map(g => ({ ...g, items: g.items.filter(e => rar(e) && !VIEW.hide.has(rar(e))) })).filter(g => g.items.length);
     app.innerHTML = `<h1><a class="back" href="#/${s.id}">← ${s.name}</a>${st.name}</h1>${stars(st)}
-      <p class="legend"><b>∞</b> = càng nhiều càng tốt (cộng dồn tuyến tính, không có trần). ${VIEW.detail
+      <p class="legend">Con số ở mỗi món là số nên gom, tính từ công thức trên Wiki; quá số đó thì nhặt món khác lợi hơn. ${VIEW.detail
         ? "Chạm vào dòng để xem đầy đủ lý do và mô tả gốc, bấm tên món (↗) để mở Wiki."
         : "Di chuột vào món để xem lý do và chức năng, bấm (hoặc chạm) để giữ khung."}</p>
       <p>${st.desc}</p>${st.skills ? `<p class="skills">${st.skills}</p>` : ""}
