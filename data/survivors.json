@@ -1945,8 +1945,8 @@
               "items": [
                 {
                   "id": "crowbar",
-                  "qty": "4",
-                  "why": "Phát Lights Out đầu tiên dễ giết hơn. +75% lên địch còn trên 90% máu mỗi cái: 4 cái = +300%, đòn đầu ×4. Cái thứ 5 chỉ thêm 75/400 ≈ 18,8% cho đòn đầu, kém 1 món +20% mới tính cho mọi đòn (Focus Crystal, Delicate Watch)."
+                  "qty": "10–15",
+                  "why": "Phát Lights Out đầu tiên dễ giết hơn. +75% lên địch còn trên 90% máu mỗi cái, cộng thẳng: 10 cái = +750% (đòn đầu ×8,5), 15 cái = +1125% (×12,25). Chỉ ăn đòn đầu nên lấy ít hơn món tính mọi đòn."
                 },
                 {
                   "id": "lysate-cell",
@@ -2093,8 +2093,8 @@
                 },
                 {
                   "id": "crowbar",
-                  "qty": "3",
-                  "why": "Đúng phát mở màn có Band. +75% lên địch còn trên 90% máu mỗi cái: 3 cái = +225%, đòn đầu ×3,3. Cái thứ 4 chỉ thêm 75/325 ≈ 23,1% và chỉ cho đòn đầu, nên nhặt món khác."
+                  "qty": "8–12",
+                  "why": "Đúng phát mở màn có Band. +75% lên địch còn trên 90% máu mỗi cái, cộng thẳng: 8 cái = +600% (đòn đầu ×7), 12 cái = +900% (×10). Chỉ ăn đòn đầu nên lấy ít hơn món tính mọi đòn."
                 }
               ]
             },
@@ -2286,8 +2286,8 @@
               "items": [
                 {
                   "id": "crowbar",
-                  "qty": "4",
-                  "why": "Phát Rebar đầu tiên giết luôn. +75% lên địch còn trên 90% máu mỗi cái: 4 cái = +300%, đòn đầu ×4. Cái thứ 5 chỉ thêm 75/400 ≈ 18,8% cho đòn đầu, kém 1 món +20% mới tính cho mọi đòn (Focus Crystal, Delicate Watch)."
+                  "qty": "10–15",
+                  "why": "Phát Rebar đầu tiên giết luôn. +75% lên địch còn trên 90% máu mỗi cái, cộng thẳng: 10 cái = +750% (đòn đầu ×8,5), 15 cái = +1125% (×12,25). Chỉ ăn đòn đầu nên lấy ít hơn món tính mọi đòn."
                 },
                 {
                   "id": "kjaros-band",
@@ -2983,8 +2983,8 @@
               "items": [
                 {
                   "id": "crowbar",
-                  "qty": "3",
-                  "why": "Wiki khuyên cho Artificer: đúng phát bom mở màn. +75% lên địch còn trên 90% máu mỗi cái: 3 cái = +225%, đòn đầu ×3,3. Cái thứ 4 chỉ thêm 75/325 ≈ 23,1% và chỉ cho đòn đầu, nên nhặt món khác."
+                  "qty": "8–12",
+                  "why": "Wiki khuyên cho Artificer: đúng phát bom mở màn. +75% lên địch còn trên 90% máu mỗi cái, cộng thẳng: 8 cái = +600% (đòn đầu ×7), 12 cái = +900% (×10). Chỉ ăn đòn đầu nên lấy ít hơn món tính mọi đòn."
                 },
                 {
                   "id": "lens-makers-glasses",
@@ -3100,8 +3100,8 @@
                 },
                 {
                   "id": "crowbar",
-                  "qty": "3",
-                  "why": "+75% lên địch còn trên 90% máu mỗi cái: 3 cái = +225%, đòn đầu ×3,3. Cái thứ 4 chỉ thêm 75/325 ≈ 23,1% và chỉ cho đòn đầu, nên nhặt món khác."
+                  "qty": "8–12",
+                  "why": "+75% lên địch còn trên 90% máu mỗi cái, cộng thẳng: 8 cái = +600% (đòn đầu ×7), 12 cái = +900% (×10). Chỉ ăn đòn đầu nên lấy ít hơn món tính mọi đòn."
                 }
               ]
             },
@@ -3255,8 +3255,8 @@
               "items": [
                 {
                   "id": "crowbar",
-                  "qty": "2",
-                  "why": "Mạnh ở nhát mở màn. +75% lên địch còn trên 90% máu mỗi cái: 2 cái = +150%, đòn đầu ×2,5. Cái thứ 3 chỉ thêm 75/250 ≈ 30% và chỉ cho đòn đầu, nên nhặt món khác."
+                  "qty": "4–6",
+                  "why": "Mạnh ở nhát mở màn. +75% lên địch còn trên 90% máu mỗi cái, cộng thẳng: 4 cái = +300% (đòn đầu ×4), 6 cái = +450% (×5,5). Chỉ ăn đòn đầu nên lấy ít hơn món tính mọi đòn."
                 },
                 {
                   "id": "delicate-watch",
@@ -3440,8 +3440,8 @@
                 },
                 {
                   "id": "crowbar",
-                  "qty": "3",
-                  "why": "Đúng nhát mở màn có Band. +75% lên địch còn trên 90% máu mỗi cái: 3 cái = +225%, đòn đầu ×3,3. Cái thứ 4 chỉ thêm 75/325 ≈ 23,1% và chỉ cho đòn đầu, nên nhặt món khác."
+                  "qty": "8–12",
+                  "why": "Đúng nhát mở màn có Band. +75% lên địch còn trên 90% máu mỗi cái, cộng thẳng: 8 cái = +600% (đòn đầu ×7), 12 cái = +900% (×10). Chỉ ăn đòn đầu nên lấy ít hơn món tính mọi đòn."
                 },
                 {
                   "id": "lens-makers-glasses",
@@ -3776,8 +3776,8 @@
                 },
                 {
                   "id": "crowbar",
-                  "qty": "3",
-                  "why": "Đúng cú đấm mở màn. +75% lên địch còn trên 90% máu mỗi cái: 3 cái = +225%, đòn đầu ×3,3. Cái thứ 4 chỉ thêm 75/325 ≈ 23,1% và chỉ cho đòn đầu, nên nhặt món khác."
+                  "qty": "8–12",
+                  "why": "Đúng cú đấm mở màn. +75% lên địch còn trên 90% máu mỗi cái, cộng thẳng: 8 cái = +600% (đòn đầu ×7), 12 cái = +900% (×10). Chỉ ăn đòn đầu nên lấy ít hơn món tính mọi đòn."
                 },
                 {
                   "id": "lens-makers-glasses",
@@ -4232,8 +4232,8 @@
                 },
                 {
                   "id": "crowbar",
-                  "qty": "3",
-                  "why": "Đúng quả mở màn. +75% lên địch còn trên 90% máu mỗi cái: 3 cái = +225%, đòn đầu ×3,3. Cái thứ 4 chỉ thêm 75/325 ≈ 23,1% và chỉ cho đòn đầu, nên nhặt món khác."
+                  "qty": "8–12",
+                  "why": "Đúng quả mở màn. +75% lên địch còn trên 90% máu mỗi cái, cộng thẳng: 8 cái = +600% (đòn đầu ×7), 12 cái = +900% (×10). Chỉ ăn đòn đầu nên lấy ít hơn món tính mọi đòn."
                 },
                 {
                   "id": "lens-makers-glasses",
@@ -4442,8 +4442,8 @@
                 },
                 {
                   "id": "crowbar",
-                  "qty": "4",
-                  "why": "Wiki khuyên: phát M99 đầu tiên thường giết luôn. +75% lên địch còn trên 90% máu mỗi cái: 4 cái = +300%, đòn đầu ×4. Cái thứ 5 chỉ thêm 75/400 ≈ 18,8% cho đòn đầu, kém 1 món +20% mới tính cho mọi đòn (Focus Crystal, Delicate Watch)."
+                  "qty": "10–15",
+                  "why": "Wiki khuyên: phát M99 đầu tiên thường giết luôn. +75% lên địch còn trên 90% máu mỗi cái, cộng thẳng: 10 cái = +750% (đòn đầu ×8,5), 15 cái = +1125% (×12,25). Chỉ ăn đòn đầu nên lấy ít hơn món tính mọi đòn."
                 }
               ]
             },
@@ -4614,8 +4614,8 @@
                 },
                 {
                   "id": "crowbar",
-                  "qty": "2",
-                  "why": "+75% lên địch còn trên 90% máu mỗi cái: 2 cái = +150%, đòn đầu ×2,5. Cái thứ 3 chỉ thêm 75/250 ≈ 30% và chỉ cho đòn đầu, nên nhặt món khác."
+                  "qty": "4–6",
+                  "why": "+75% lên địch còn trên 90% máu mỗi cái, cộng thẳng: 4 cái = +300% (đòn đầu ×4), 6 cái = +450% (×5,5). Chỉ ăn đòn đầu nên lấy ít hơn món tính mọi đòn."
                 },
                 {
                   "id": "lens-makers-glasses",
