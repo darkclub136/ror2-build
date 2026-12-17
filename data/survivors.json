@@ -854,11 +854,6 @@
                   "id": "plasma-shrimp",
                   "qty": "3",
                   "why": "Còn khiên là mỗi đòn trúng bắn tên lửa. Mỗi cái +40% tổng sát thương mỗi đòn (mô tả game ghi +50% là sai), không cần may: 3 cái = +120%. Cái thứ 4 chỉ thêm 40/220 ≈ 18,2%, chưa bằng nửa cái đầu. Pocket I.C.B.M. bắn ×3 tên lửa; mọi AtG Missile Mk. 1 nhặt sau cũng hoá Shrimp."
-                },
-                {
-                  "id": "personal-shield-generator",
-                  "qty": "∞",
-                  "why": "Mỗi cái +8% khiên."
                 }
               ]
             },
@@ -879,6 +874,11 @@
                   "id": "pocket-icbm",
                   "qty": "1",
                   "why": "Mỗi đòn Shrimp bắn 3 tên lửa thay vì 1 (wiki xác nhận). Cái thứ 2 chỉ +50% sát thương tên lửa."
+                },
+                {
+                  "id": "personal-shield-generator",
+                  "qty": "5",
+                  "why": "+8% máu tối đa thành khiên mỗi cái, cộng đều: 5 cái = +40%. Wiki: phần +50% máu của Transcendence không nhân vào món này, nên khiên từ 150% lên 190% máu (cái thứ 5 chỉ thêm 8/182 ≈ 4,4%). Mỗi cái hơn 1 Bison Steak (+25 máu → +37,5 khiên) khi máu trên ~470."
                 }
               ]
             },
@@ -5034,8 +5034,8 @@
               "items": [
                 {
                   "id": "personal-shield-generator",
-                  "qty": "∞",
-                  "why": "Mỗi cái +8% khiên."
+                  "qty": "5",
+                  "why": "+8% máu tối đa thành khiên mỗi cái, cộng đều: 5 cái = +40%. Wiki: phần +50% máu của Transcendence không nhân vào món này, nên khiên từ 150% lên 190% máu (cái thứ 5 chỉ thêm 8/182 ≈ 4,4%). Mỗi cái hơn 1 Bison Steak (+25 máu → +37,5 khiên) khi máu trên ~470; Heretic có 440 máu gốc nên gần như luôn hơn."
                 },
                 {
                   "id": "pocket-icbm",
