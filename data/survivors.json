@@ -79,8 +79,8 @@
               "items": [
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "2",
-                  "why": "Cũng là tên lửa: có Pocket I.C.B.M. thì mỗi lần kích bắn 3 phát. Mỗi cái 10% × 300% = +30% sát thương mỗi đòn hệ số kích 1,0: 2 cái = +60%. Cái thứ 3 chỉ thêm 30/160 ≈ 18,8%, món phụ nên nhường chỗ cho món chính."
+                  "qty": "2–4",
+                  "why": "Cũng là tên lửa: có Pocket I.C.B.M. thì mỗi lần kích bắn 3 phát. Mỗi cái 10% × 300% = trung bình +30% sát thương mỗi đòn hệ số kích 1,0, cộng thẳng: 2 cái = +60%, 4 cái = +120%."
                 },
                 {
                   "id": "molotov-6-pack",
@@ -359,8 +359,8 @@
                 },
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "4",
-                  "why": "Mỗi cái 10% × 300% = +30% sát thương mỗi đòn hệ số kích 1,0: 4 cái = +120%. Cái thứ 5 chỉ thêm 30/220 ≈ 13,6%, chưa bằng nửa cái đầu."
+                  "qty": "8–12",
+                  "why": "Mỗi cái 10% × 300% = trung bình +30% sát thương mỗi đòn hệ số kích 1,0, cộng thẳng: 8 cái = +240%, 12 cái = +360%."
                 }
               ]
             },
@@ -520,8 +520,8 @@
               "items": [
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "2",
-                  "why": "Mỗi cái 10% × 300% = +30% sát thương mỗi đòn hệ số kích 1,0: 2 cái = +60%. Cái thứ 3 chỉ thêm 30/160 ≈ 18,8%, món phụ nên nhường chỗ cho món chính."
+                  "qty": "2–4",
+                  "why": "Mỗi cái 10% × 300% = trung bình +30% sát thương mỗi đòn hệ số kích 1,0, cộng thẳng: 2 cái = +60%, 4 cái = +120%."
                 },
                 {
                   "id": "sticky-bomb",
@@ -1150,8 +1150,8 @@
                 },
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "4",
-                  "why": "Mỗi cái 10% × 300% = +30% sát thương mỗi đòn hệ số kích 1,0: 4 cái = +120%. Cái thứ 5 chỉ thêm 30/220 ≈ 13,6%, chưa bằng nửa cái đầu."
+                  "qty": "8–12",
+                  "why": "Mỗi cái 10% × 300% = trung bình +30% sát thương mỗi đòn hệ số kích 1,0, cộng thẳng: 8 cái = +240%, 12 cái = +360%."
                 }
               ]
             },
@@ -1288,8 +1288,8 @@
                 },
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "3",
-                  "why": "Mỗi cái 10% × 300% = +30% sát thương mỗi đòn hệ số kích 1,0: 3 cái = +90%. Cái thứ 4 chỉ thêm 30/190 ≈ 15,8%, đồ xanh nên chuyển sang món khác."
+                  "qty": "5–8",
+                  "why": "Mỗi cái 10% × 300% = trung bình +30% sát thương mỗi đòn hệ số kích 1,0, cộng thẳng: 5 cái = +150%, 8 cái = +240%."
                 },
                 {
                   "id": "predatory-instincts",
@@ -1570,8 +1570,8 @@
                 },
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "2",
-                  "why": "Mỗi cái 10% × 300% = +30% sát thương mỗi đòn hệ số kích 1,0: 2 cái = +60%. Cái thứ 3 chỉ thêm 30/160 ≈ 18,8%, món phụ nên nhường chỗ cho món chính."
+                  "qty": "2–4",
+                  "why": "Mỗi cái 10% × 300% = trung bình +30% sát thương mỗi đòn hệ số kích 1,0, cộng thẳng: 2 cái = +60%, 4 cái = +120%."
                 }
               ]
             },
@@ -1614,8 +1614,8 @@
                 },
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "4",
-                  "why": "Mỗi mũi Strafe có 10% bắn tên lửa, kích đủ vì hệ số 1,0. Mỗi cái 10% × 300% = +30% sát thương mỗi đòn hệ số kích 1,0: 4 cái = +120%. Cái thứ 5 chỉ thêm 30/220 ≈ 13,6%, chưa bằng nửa cái đầu."
+                  "qty": "8–12",
+                  "why": "Mỗi mũi Strafe có 10% bắn tên lửa, kích đủ vì hệ số 1,0. Mỗi cái 10% × 300% = trung bình +30% sát thương mỗi đòn hệ số kích 1,0, cộng thẳng: 8 cái = +240%, 12 cái = +360%."
                 },
                 {
                   "id": "ukulele",
@@ -2179,8 +2179,8 @@
                 },
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "4",
-                  "why": "Mỗi nhát có 10% bắn tên lửa. Mỗi cái 10% × 300% = +30% sát thương mỗi đòn hệ số kích 1,0: 4 cái = +120%. Cái thứ 5 chỉ thêm 30/220 ≈ 13,6%, chưa bằng nửa cái đầu."
+                  "qty": "8–12",
+                  "why": "Mỗi nhát có 10% bắn tên lửa. Mỗi cái 10% × 300% = trung bình +30% sát thương mỗi đòn hệ số kích 1,0, cộng thẳng: 8 cái = +240%, 12 cái = +360%."
                 },
                 {
                   "id": "ukulele",
@@ -2512,8 +2512,8 @@
                 },
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "4",
-                  "why": "Mỗi cái 10% × 300% = +30% sát thương mỗi đòn hệ số kích 1,0: 4 cái = +120%. Cái thứ 5 chỉ thêm 30/220 ≈ 13,6%, chưa bằng nửa cái đầu."
+                  "qty": "8–12",
+                  "why": "Mỗi cái 10% × 300% = trung bình +30% sát thương mỗi đòn hệ số kích 1,0, cộng thẳng: 8 cái = +240%, 12 cái = +360%."
                 }
               ]
             },
@@ -2776,8 +2776,8 @@
                 },
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "3",
-                  "why": "Mỗi cái 10% × 300% = +30% sát thương mỗi đòn hệ số kích 1,0: 3 cái = +90%. Cái thứ 4 chỉ thêm 30/190 ≈ 15,8%, đồ xanh nên chuyển sang món khác."
+                  "qty": "5–8",
+                  "why": "Mỗi cái 10% × 300% = trung bình +30% sát thương mỗi đòn hệ số kích 1,0, cộng thẳng: 5 cái = +150%, 8 cái = +240%."
                 },
                 {
                   "id": "leeching-seed",
@@ -3085,8 +3085,8 @@
               "items": [
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "3",
-                  "why": "Wiki khuyên cho Artificer: mỗi phát lớn có 10% bắn tên lửa. Mỗi cái 10% × 300% = +30% sát thương mỗi đòn hệ số kích 1,0: 3 cái = +90%. Cái thứ 4 chỉ thêm 30/190 ≈ 15,8%, đồ xanh nên chuyển sang món khác."
+                  "qty": "5–8",
+                  "why": "Wiki khuyên cho Artificer: mỗi phát lớn có 10% bắn tên lửa. Mỗi cái 10% × 300% = trung bình +30% sát thương mỗi đòn hệ số kích 1,0, cộng thẳng: 5 cái = +150%, 8 cái = +240%."
                 },
                 {
                   "id": "ukulele",
@@ -3307,8 +3307,8 @@
                 },
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "4",
-                  "why": "Mỗi cái 10% × 300% = +30% sát thương mỗi đòn hệ số kích 1,0: 4 cái = +120%. Cái thứ 5 chỉ thêm 30/220 ≈ 13,6%, chưa bằng nửa cái đầu."
+                  "qty": "8–12",
+                  "why": "Mỗi cái 10% × 300% = trung bình +30% sát thương mỗi đòn hệ số kích 1,0, cộng thẳng: 8 cái = +240%, 12 cái = +360%."
                 },
                 {
                   "id": "focus-crystal",
@@ -3766,8 +3766,8 @@
               "items": [
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "3",
-                  "why": "Tên lửa tính theo tổng sát thương cú đấm. Mỗi cái 10% × 300% = +30% sát thương mỗi đòn hệ số kích 1,0: 3 cái = +90%. Cái thứ 4 chỉ thêm 30/190 ≈ 15,8%, đồ xanh nên chuyển sang món khác."
+                  "qty": "5–8",
+                  "why": "Tên lửa tính theo tổng sát thương cú đấm. Mỗi cái 10% × 300% = trung bình +30% sát thương mỗi đòn hệ số kích 1,0, cộng thẳng: 5 cái = +150%, 8 cái = +240%."
                 },
                 {
                   "id": "armor-piercing-rounds",
@@ -3859,8 +3859,8 @@
               "items": [
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "4",
-                  "why": "Mỗi cái 10% × 300% = +30% sát thương mỗi đòn hệ số kích 1,0: 4 cái = +120%. Cái thứ 5 chỉ thêm 30/220 ≈ 13,6%, chưa bằng nửa cái đầu."
+                  "qty": "8–12",
+                  "why": "Mỗi cái 10% × 300% = trung bình +30% sát thương mỗi đòn hệ số kích 1,0, cộng thẳng: 8 cái = +240%, 12 cái = +360%."
                 },
                 {
                   "id": "ukulele",
@@ -4311,8 +4311,8 @@
                 },
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "4",
-                  "why": "8 viên mỗi phát, viên nào cũng có thể bắn tên lửa. Vulcan Shotgun hệ số kích 0,75 (wiki): mỗi cái 10% × 0,75 × 300% = +22,5% sát thương mỗi viên. 4 cái = +90%; cái thứ 5 chỉ thêm 22,5/190 ≈ 12%, chưa bằng nửa cái đầu."
+                  "qty": "8–12",
+                  "why": "8 viên mỗi phát, viên nào cũng có thể bắn tên lửa. Vulcan Shotgun hệ số kích 0,75 (wiki): mỗi cái 10% × 0,75 × 300% = +22,5% sát thương mỗi viên, cộng thẳng: 8 cái = +180%, 12 cái = +270%."
                 },
                 {
                   "id": "ukulele",
@@ -4497,8 +4497,8 @@
                 },
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "2",
-                  "why": "Supercharge có hệ số kích 3,0: tỉ lệ 10% thành 30% mỗi phát (wiki), tên lửa tính theo tổng sát thương phát 4000%. Mỗi cái 10% × 3 × 300% = +90% sát thương mỗi phát Supercharge: 2 cái = +180%. Cái thứ 3 chỉ thêm 90/280 ≈ 32,1%, món phụ nên nhường chỗ cho món chính."
+                  "qty": "2–4",
+                  "why": "Supercharge có hệ số kích 3,0: tỉ lệ 10% thành 30% mỗi phát (wiki), tên lửa tính theo tổng sát thương phát 4000%. Mỗi cái 10% × 3 × 300% = +90% sát thương mỗi phát Supercharge, cộng thẳng: 2 cái = +180%, 4 cái = +360%."
                 },
                 {
                   "id": "lens-makers-glasses",
@@ -4544,8 +4544,8 @@
               "items": [
                 {
                   "id": "atg-missile-mk-1",
-                  "qty": "4",
-                  "why": "Tên lửa tính theo tổng sát thương phát 400%. Mỗi cái 10% × 300% = +30% sát thương mỗi đòn hệ số kích 1,0: 4 cái = +120%. Cái thứ 5 chỉ thêm 30/220 ≈ 13,6%, chưa bằng nửa cái đầu."
+                  "qty": "8–12",
+                  "why": "Tên lửa tính theo tổng sát thương phát 400%. Mỗi cái 10% × 300% = trung bình +30% sát thương mỗi đòn hệ số kích 1,0, cộng thẳng: 8 cái = +240%, 12 cái = +360%."
                 },
                 {
                   "id": "ukulele",
