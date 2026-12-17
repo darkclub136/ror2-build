@@ -394,8 +394,8 @@
               "items": [
                 {
                   "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Mỗi đòn trúng hồi máu, đánh càng nhanh hồi càng nhiều."
+                  "qty": "3",
+                  "why": "Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. 3 cái = 3 máu mỗi đòn hệ số 1,0. Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 3 cái thì đồ xanh khác lợi hơn."
                 },
                 {
                   "id": "bison-steak",
@@ -495,8 +495,8 @@
               "items": [
                 {
                   "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Mỗi đòn trúng hồi máu."
+                  "qty": "3",
+                  "why": "Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. 3 cái = 3 máu mỗi đòn hệ số 1,0. Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 3 cái thì đồ xanh khác lợi hơn."
                 },
                 {
                   "id": "bison-steak",
@@ -1087,8 +1087,8 @@
               "items": [
                 {
                   "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Mỗi đòn trúng hồi máu."
+                  "qty": "2",
+                  "why": "Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. 2 cái = 2 máu mỗi đòn hệ số 1,0. Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 2 cái thì đồ xanh khác lợi hơn."
                 },
                 {
                   "id": "topaz-brooch",
@@ -1189,8 +1189,8 @@
               "items": [
                 {
                   "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "6 viên mỗi giây, viên nào trúng cũng hồi máu. Nguồn hồi máu chính của build."
+                  "qty": "3",
+                  "why": "Double Tap bắn liên tục, viên nào trúng cũng hồi máu. Nguồn hồi máu chính của build. Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. 3 cái = 3 máu mỗi đòn hệ số 1,0. Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 3 cái thì đồ xanh khác lợi hơn."
                 },
                 {
                   "id": "repulsion-armor-plate",
@@ -1302,8 +1302,8 @@
               "items": [
                 {
                   "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Mỗi viên trúng hồi máu."
+                  "qty": "3",
+                  "why": "Suppressive Fire bắn rất nhiều viên, viên nào trúng cũng hồi máu. Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. 3 cái = 3 máu mỗi đòn hệ số 1,0. Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 3 cái thì đồ xanh khác lợi hơn."
                 },
                 {
                   "id": "repulsion-armor-plate",
@@ -1663,8 +1663,8 @@
                 },
                 {
                   "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Mỗi mũi trúng hồi máu."
+                  "qty": "3",
+                  "why": "Strafe bắn nhanh, mũi nào trúng cũng hồi máu. Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. 3 cái = 3 máu mỗi đòn hệ số 1,0. Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 3 cái thì đồ xanh khác lợi hơn."
                 },
                 {
                   "id": "tougher-times",
@@ -2173,8 +2173,8 @@
               "items": [
                 {
                   "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Mỗi nhát cưa hồi máu, 10–20 nhát mỗi giây. Nguồn hồi máu chính."
+                  "qty": "5",
+                  "why": "Nguồn hồi máu chính. Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. Power-Saw hệ số 1,0, 10 nhát/giây: 5 cái = 50 máu/giây mỗi địch (Power Mode 2 cưa: 100). Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 5 cái thì đồ xanh khác lợi hơn."
                 },
                 {
                   "id": "atg-missile-mk-1",
@@ -2451,8 +2451,8 @@
               "items": [
                 {
                   "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Mỗi lần trúng hồi máu, vụ nổ trúng nhiều địch."
+                  "qty": "2",
+                  "why": "Vụ nổ trúng nhiều địch, mỗi địch hồi 1 lần. Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. 2 cái = 2 máu mỗi đòn hệ số 1,0. Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 2 cái thì đồ xanh khác lợi hơn."
                 }
               ]
             },
@@ -2581,8 +2581,8 @@
                 },
                 {
                   "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Turret và bạn đều hồi máu mỗi lần đánh trúng."
+                  "qty": "2",
+                  "why": "Turret và bạn đều hồi máu. Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. TR12 Gauss Turret bắn ~3 phát/giây, hệ số 1,0: 2 cái = 6 máu/giây mỗi turret. Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 2 cái thì đồ xanh khác lợi hơn."
                 }
               ]
             },
@@ -2780,8 +2780,8 @@
                 },
                 {
                   "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Turret tự hồi máu mỗi lần laser trúng."
+                  "qty": "3",
+                  "why": "Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. TR58 Carbonizer tự hồi máu bằng laser 5 nhát/giây, hệ số 0,6: 3 cái = 9 máu/giây mỗi turret ở tốc đánh gốc. Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 3 cái thì đồ xanh khác lợi hơn."
                 }
               ]
             },
@@ -3134,8 +3134,8 @@
                 },
                 {
                   "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Mỗi lần trúng hồi máu, vụ nổ trúng nhiều địch."
+                  "qty": "2",
+                  "why": "Vụ nổ trúng nhiều địch, mỗi địch hồi 1 lần. Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. 2 cái = 2 máu mỗi đòn hệ số 1,0. Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 2 cái thì đồ xanh khác lợi hơn."
                 }
               ]
             },
@@ -3229,8 +3229,8 @@
               "items": [
                 {
                   "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Mỗi nhát trúng hồi máu, Eviscerate chém liên tục nên hồi đều."
+                  "qty": "3",
+                  "why": "Eviscerate chém liên tục nên hồi đều. Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. 3 cái = 3 máu mỗi đòn hệ số 1,0. Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 3 cái thì đồ xanh khác lợi hơn."
                 },
                 {
                   "id": "tougher-times",
@@ -3346,8 +3346,8 @@
               "items": [
                 {
                   "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Mỗi nhát trúng hồi máu, Slicing Winds chém 8 nhát mỗi địch."
+                  "qty": "3",
+                  "why": "Slicing Winds chém 8 nhát mỗi địch. Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. 3 cái = 3 máu mỗi đòn hệ số 1,0. Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 3 cái thì đồ xanh khác lợi hơn."
                 },
                 {
                   "id": "tougher-times",
@@ -3479,8 +3479,8 @@
                 },
                 {
                   "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Mỗi nhát trúng hồi máu."
+                  "qty": "2",
+                  "why": "Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. 2 cái = 2 máu mỗi đòn hệ số 1,0. Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 2 cái thì đồ xanh khác lợi hơn."
                 }
               ]
             },
@@ -3526,8 +3526,8 @@
                 },
                 {
                   "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Mỗi lần trúng hồi máu. Seed Barrage nổ trúng nhiều địch."
+                  "qty": "5",
+                  "why": "Seed Barrage nổ trúng nhiều địch. Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. Seed Barrage hệ số 1,0: 5 cái = 5 máu mỗi địch trúng nổ, 2 phát/giây; DIRECTIVE: Inject hệ số 0,5 nên 2,5 máu mỗi viên. Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 5 cái thì đồ xanh khác lợi hơn."
                 },
                 {
                   "id": "repulsion-armor-plate",
@@ -3664,8 +3664,8 @@
                 },
                 {
                   "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Mỗi lần trúng hồi máu."
+                  "qty": "3",
+                  "why": "Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. DIRECTIVE: Inject hệ số 0,5: 3 cái = 1,5 máu mỗi viên, 3 viên mỗi loạt. Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 3 cái thì đồ xanh khác lợi hơn."
                 }
               ]
             },
@@ -3865,11 +3865,6 @@
                   "id": "ukulele",
                   "qty": "2–4",
                   "why": "Sét lan sang nhiều địch. Thêm cái chỉ thêm 2 mục tiêu, sát thương không tăng."
-                },
-                {
-                  "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Mỗi lần trúng hồi máu, Pylon giật 6 địch mỗi giây."
                 }
               ]
             },
@@ -3920,6 +3915,11 @@
                   "id": "repulsion-armor-plate",
                   "qty": "6",
                   "why": "Mỗi tấm trừ thẳng 5 sát thương mỗi đòn (tối thiểu còn 1): 6 tấm = −30/đòn, mạnh nhất khi bị nhiều đòn nhỏ đánh dồn. Quái tăng sát thương theo cấp nên tấm giáp yếu dần cuối game, đừng dồn quá."
+                },
+                {
+                  "id": "leeching-seed",
+                  "qty": "3",
+                  "why": "Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. M551 Pylon hệ số 0,5, giật 6 địch mỗi giây: 3 cái = 9 máu/giây mỗi pylon; Knuckleboom hệ số 1,0 nhưng chỉ ~1,7 cú/giây (wiki: Loader đánh ít đòn nên hạt yếu). Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 3 cái thì đồ xanh khác lợi hơn."
                 }
               ]
             },
@@ -4350,8 +4350,8 @@
               "items": [
                 {
                   "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Mỗi viên trúng hồi máu, 8 viên mỗi phát."
+                  "qty": "3",
+                  "why": "Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. Vulcan Shotgun 8 viên hệ số 0,75: 3 cái = 8 × 0,75 × 3 = 18 máu mỗi phát trúng đủ. Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 3 cái thì đồ xanh khác lợi hơn."
                 },
                 {
                   "id": "tougher-times",
@@ -4587,11 +4587,6 @@
               "group": "survive",
               "items": [
                 {
-                  "id": "leeching-seed",
-                  "qty": "∞",
-                  "why": "Mỗi phát trúng hồi máu."
-                },
-                {
                   "id": "tougher-times",
                   "qty": "6",
                   "why": "Mỗi con +15% máu hiệu dụng, cộng đều (chặn p phần đòn thì máu hiệu dụng ×1/(1−p) = 1 + 0,15 × số con). 6 con = chặn 47%, chịu đòn ×1,9; thêm vẫn lợi, nhưng đồ trắng còn phải chia cho đồ sát thương. Không bị may mắn ảnh hưởng, kể cả Purity."
@@ -4625,6 +4620,11 @@
                   "id": "lens-makers-glasses",
                   "qty": "1",
                   "why": "Railgunner không chí mạng ngẫu nhiên: mỗi cái chỉ +10% vào hệ số điểm yếu (×2,01 → ×2,11, +5%; có 2 Laser Scope thì chỉ +2,5%). Crowbar, Armor-Piercing Rounds lợi hơn ngay từ cái đầu, đừng in thêm Lens."
+                },
+                {
+                  "id": "leeching-seed",
+                  "qty": "2",
+                  "why": "Hồi 1 máu × hệ số kích mỗi đòn trúng, cộng đều. HH44 Marksman chỉ 2 phát/giây, hệ số 1,0: 2 cái = 4 máu/giây, rất ít so với máu tối đa. Lượng hồi không tăng theo cấp còn máu tối đa thì tăng, nên cuối game hạt yếu dần; quá 2 cái thì đồ xanh khác lợi hơn."
                 }
               ]
             },
