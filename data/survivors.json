@@ -1937,8 +1937,8 @@
               "items": [
                 {
                   "id": "crowbar",
-                  "qty": "∞",
-                  "why": "+75% sát thương lên địch còn trên 90% máu mỗi cái: phát Lights Out đầu tiên dễ giết hơn."
+                  "qty": "4",
+                  "why": "Phát Lights Out đầu tiên dễ giết hơn. +75% lên địch còn trên 90% máu mỗi cái: 4 cái = +300%, đòn đầu ×4. Cái thứ 5 chỉ thêm 75/400 ≈ 18,8% cho đòn đầu, kém 1 món +20% mới tính cho mọi đòn (Focus Crystal, Delicate Watch)."
                 },
                 {
                   "id": "lysate-cell",
@@ -2085,8 +2085,8 @@
                 },
                 {
                   "id": "crowbar",
-                  "qty": "∞",
-                  "why": "+75% sát thương lên địch còn trên 90% máu mỗi cái: đúng phát mở màn có Band."
+                  "qty": "3",
+                  "why": "Đúng phát mở màn có Band. +75% lên địch còn trên 90% máu mỗi cái: 3 cái = +225%, đòn đầu ×3,3. Cái thứ 4 chỉ thêm 75/325 ≈ 23,1% và chỉ cho đòn đầu, nên nhặt món khác."
                 }
               ]
             },
@@ -2278,8 +2278,8 @@
               "items": [
                 {
                   "id": "crowbar",
-                  "qty": "∞",
-                  "why": "+75% sát thương lên địch còn trên 90% máu mỗi cái. Phát Rebar đầu tiên giết luôn."
+                  "qty": "4",
+                  "why": "Phát Rebar đầu tiên giết luôn. +75% lên địch còn trên 90% máu mỗi cái: 4 cái = +300%, đòn đầu ×4. Cái thứ 5 chỉ thêm 75/400 ≈ 18,8% cho đòn đầu, kém 1 món +20% mới tính cho mọi đòn (Focus Crystal, Delicate Watch)."
                 },
                 {
                   "id": "kjaros-band",
@@ -2973,8 +2973,8 @@
               "items": [
                 {
                   "id": "crowbar",
-                  "qty": "∞",
-                  "why": "Wiki khuyên cho Artificer: +75% sát thương lên địch còn trên 90% máu mỗi cái, đúng phát bom mở màn."
+                  "qty": "3",
+                  "why": "Wiki khuyên cho Artificer: đúng phát bom mở màn. +75% lên địch còn trên 90% máu mỗi cái: 3 cái = +225%, đòn đầu ×3,3. Cái thứ 4 chỉ thêm 75/325 ≈ 23,1% và chỉ cho đòn đầu, nên nhặt món khác."
                 },
                 {
                   "id": "lens-makers-glasses",
@@ -3090,8 +3090,8 @@
                 },
                 {
                   "id": "crowbar",
-                  "qty": "∞",
-                  "why": "+75% sát thương lên địch còn trên 90% máu mỗi cái."
+                  "qty": "3",
+                  "why": "+75% lên địch còn trên 90% máu mỗi cái: 3 cái = +225%, đòn đầu ×3,3. Cái thứ 4 chỉ thêm 75/325 ≈ 23,1% và chỉ cho đòn đầu, nên nhặt món khác."
                 }
               ]
             },
@@ -3245,8 +3245,8 @@
               "items": [
                 {
                   "id": "crowbar",
-                  "qty": "∞",
-                  "why": "+75% sát thương lên địch còn trên 90% máu mỗi cái. Mạnh ở nhát mở màn."
+                  "qty": "2",
+                  "why": "Mạnh ở nhát mở màn. +75% lên địch còn trên 90% máu mỗi cái: 2 cái = +150%, đòn đầu ×2,5. Cái thứ 3 chỉ thêm 75/250 ≈ 30% và chỉ cho đòn đầu, nên nhặt món khác."
                 },
                 {
                   "id": "delicate-watch",
@@ -3429,8 +3429,8 @@
                 },
                 {
                   "id": "crowbar",
-                  "qty": "∞",
-                  "why": "+75% lên địch còn trên 90% máu mỗi cái: đúng nhát mở màn có Band."
+                  "qty": "3",
+                  "why": "Đúng nhát mở màn có Band. +75% lên địch còn trên 90% máu mỗi cái: 3 cái = +225%, đòn đầu ×3,3. Cái thứ 4 chỉ thêm 75/325 ≈ 23,1% và chỉ cho đòn đầu, nên nhặt món khác."
                 },
                 {
                   "id": "lens-makers-glasses",
@@ -3765,8 +3765,8 @@
                 },
                 {
                   "id": "crowbar",
-                  "qty": "∞",
-                  "why": "+75% sát thương lên địch còn trên 90% máu mỗi cái: đúng cú đấm mở màn."
+                  "qty": "3",
+                  "why": "Đúng cú đấm mở màn. +75% lên địch còn trên 90% máu mỗi cái: 3 cái = +225%, đòn đầu ×3,3. Cái thứ 4 chỉ thêm 75/325 ≈ 23,1% và chỉ cho đòn đầu, nên nhặt món khác."
                 },
                 {
                   "id": "lens-makers-glasses",
@@ -4220,8 +4220,8 @@
                 },
                 {
                   "id": "crowbar",
-                  "qty": "∞",
-                  "why": "+75% sát thương lên địch còn trên 90% máu mỗi cái: đúng quả mở màn."
+                  "qty": "3",
+                  "why": "Đúng quả mở màn. +75% lên địch còn trên 90% máu mỗi cái: 3 cái = +225%, đòn đầu ×3,3. Cái thứ 4 chỉ thêm 75/325 ≈ 23,1% và chỉ cho đòn đầu, nên nhặt món khác."
                 },
                 {
                   "id": "lens-makers-glasses",
@@ -4430,8 +4430,8 @@
                 },
                 {
                   "id": "crowbar",
-                  "qty": "∞",
-                  "why": "Wiki khuyên. +75% sát thương lên địch còn trên 90% máu mỗi cái: phát M99 đầu tiên thường giết luôn."
+                  "qty": "4",
+                  "why": "Wiki khuyên: phát M99 đầu tiên thường giết luôn. +75% lên địch còn trên 90% máu mỗi cái: 4 cái = +300%, đòn đầu ×4. Cái thứ 5 chỉ thêm 75/400 ≈ 18,8% cho đòn đầu, kém 1 món +20% mới tính cho mọi đòn (Focus Crystal, Delicate Watch)."
                 }
               ]
             },
@@ -4607,8 +4607,8 @@
                 },
                 {
                   "id": "crowbar",
-                  "qty": "∞",
-                  "why": "+75% sát thương lên địch còn trên 90% máu mỗi cái."
+                  "qty": "2",
+                  "why": "+75% lên địch còn trên 90% máu mỗi cái: 2 cái = +150%, đòn đầu ×2,5. Cái thứ 3 chỉ thêm 75/250 ≈ 30% và chỉ cho đòn đầu, nên nhặt món khác."
                 },
                 {
                   "id": "lens-makers-glasses",
