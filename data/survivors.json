@@ -2502,8 +2502,8 @@
               "items": [
                 {
                   "id": "bustling-fungus",
-                  "qty": "∞",
-                  "why": "Turret đứng yên nên luôn hồi máu. Mỗi cái hồi thêm và vùng hồi rộng hơn, đặt turret xa nhau hơn được."
+                  "qty": "4",
+                  "why": "Turret đứng yên nên luôn hồi máu. Hồi 4,5% + 2,25% mỗi cái thêm máu/giây, bán kính 3m + 1,5m: 4 cái = 11,25%/giây (đầy máu sau ~9 giây), bán kính 7,5m, đủ đặt turret xa nhau để không chắn đạn. Cái thứ 5 chỉ thêm 1/5 lượng hồi."
                 },
                 {
                   "id": "soldiers-syringe",
