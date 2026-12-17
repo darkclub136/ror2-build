@@ -2870,8 +2870,8 @@
               "items": [
                 {
                   "id": "ignition-tank",
-                  "qty": "5",
-                  "why": "Đốt gây thêm 300% mỗi cái, tức sát thương đốt ×(1 + 3 × số cái): 5 cái = ×16. Cái thứ 5 còn +23%, cái thứ 6 chỉ +19%."
+                  "qty": "8–12",
+                  "why": "Đốt gây thêm 300% mỗi cái, cộng thẳng: sát thương đốt ×(1 + 3 × số cái), 8 cái = ×25, 12 cái = ×37."
                 },
                 {
                   "id": "gasoline",
