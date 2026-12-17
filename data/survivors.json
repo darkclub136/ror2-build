@@ -4679,8 +4679,8 @@
               "items": [
                 {
                   "id": "polylute",
-                  "qty": "3",
-                  "why": "Mỗi cái: 25% × 60% × 3 lần sét = +45% sát thương mỗi đòn hệ số kích 1,0, mỗi lần sét còn kích Plasma Shrimp. 3 cái = 9 lần sét, +135%; cái thứ 4 chỉ thêm 45/235 ≈ 19,1%, chưa bằng nửa cái đầu. Mọi Ukulele nhặt sau cũng hoá Polylute."
+                  "qty": "8–12",
+                  "why": "Mỗi cái: 25% × 60% × 3 lần sét = +45% sát thương mỗi đòn hệ số kích 1,0, mỗi lần sét còn kích Plasma Shrimp. Cộng thẳng: 8 cái = 24 lần sét, +360%; 12 cái = 36 lần sét, +540%; cái thứ 13 chỉ thêm 45/640 ≈ 7%. Mọi Ukulele nhặt sau cũng hoá Polylute."
                 },
                 {
                   "id": "plasma-shrimp",
