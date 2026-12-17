@@ -1078,8 +1078,8 @@
                 },
                 {
                   "id": "rose-buckler",
-                  "qty": "3",
-                  "why": "Chỉ có tác dụng khi chạy nhanh. +30 giáp khi chạy nhanh mỗi cái; máu hiệu dụng ×(1 + giáp/100) nên cộng đều, mỗi cái +0,3 lần máu: 3 cái = ×1,9 (giảm 47% sát thương)."
+                  "qty": "3–5",
+                  "why": "Chỉ có tác dụng khi chạy nhanh nên lấy ít hơn món sống sót luôn có tác dụng. +30 giáp khi chạy nhanh mỗi cái; máu hiệu dụng ×(1 + giáp/100) nên cộng thẳng: 3 cái = ×1,9 (giảm 47% sát thương), 5 cái = ×2,5 (giảm 60%)."
                 }
               ]
             },
@@ -1545,8 +1545,8 @@
                 },
                 {
                   "id": "rose-buckler",
-                  "qty": "4",
-                  "why": "Huntress bắn được khi đang chạy nên gần như lúc nào cũng có giáp. +30 giáp khi chạy nhanh mỗi cái; máu hiệu dụng ×(1 + giáp/100) nên cộng đều, mỗi cái +0,3 lần máu: 4 cái = ×2,2 (giảm 55% sát thương)."
+                  "qty": "4–6",
+                  "why": "Huntress bắn được khi đang chạy nên gần như lúc nào cũng có giáp. +30 giáp khi chạy nhanh mỗi cái; máu hiệu dụng ×(1 + giáp/100) nên cộng thẳng: 4 cái = ×2,2 (giảm 55% sát thương), 6 cái = ×2,8 (giảm 64%)."
                 },
                 {
                   "id": "tougher-times",
@@ -1654,8 +1654,8 @@
               "items": [
                 {
                   "id": "rose-buckler",
-                  "qty": "4",
-                  "why": "Huntress bắn được khi đang chạy nên gần như lúc nào cũng có giáp. +30 giáp khi chạy nhanh mỗi cái; máu hiệu dụng ×(1 + giáp/100) nên cộng đều, mỗi cái +0,3 lần máu: 4 cái = ×2,2 (giảm 55% sát thương)."
+                  "qty": "4–6",
+                  "why": "Huntress bắn được khi đang chạy nên gần như lúc nào cũng có giáp. +30 giáp khi chạy nhanh mỗi cái; máu hiệu dụng ×(1 + giáp/100) nên cộng thẳng: 4 cái = ×2,2 (giảm 55% sát thương), 6 cái = ×2,8 (giảm 64%)."
                 },
                 {
                   "id": "energy-drink",
@@ -1766,8 +1766,8 @@
               "items": [
                 {
                   "id": "rose-buckler",
-                  "qty": "4",
-                  "why": "Huntress bắn được khi đang chạy nên gần như lúc nào cũng có giáp. +30 giáp khi chạy nhanh mỗi cái; máu hiệu dụng ×(1 + giáp/100) nên cộng đều, mỗi cái +0,3 lần máu: 4 cái = ×2,2 (giảm 55% sát thương)."
+                  "qty": "4–6",
+                  "why": "Huntress bắn được khi đang chạy nên gần như lúc nào cũng có giáp. +30 giáp khi chạy nhanh mỗi cái; máu hiệu dụng ×(1 + giáp/100) nên cộng thẳng: 4 cái = ×2,2 (giảm 55% sát thương), 6 cái = ×2,8 (giảm 64%)."
                 },
                 {
                   "id": "tougher-times",
@@ -2821,8 +2821,8 @@
                 },
                 {
                   "id": "rose-buckler",
-                  "qty": "2",
-                  "why": "Bạn chạy nhiều, turret đi theo. +30 giáp khi chạy nhanh mỗi cái; máu hiệu dụng ×(1 + giáp/100) nên cộng đều, mỗi cái +0,3 lần máu: 2 cái = ×1,6 (giảm 38% sát thương)."
+                  "qty": "2–4",
+                  "why": "Bạn chạy nhiều, turret đi theo. +30 giáp khi chạy nhanh mỗi cái; máu hiệu dụng ×(1 + giáp/100) nên cộng thẳng: 2 cái = ×1,6 (giảm 38% sát thương), 4 cái = ×2,2 (giảm 55%)."
                 }
               ]
             },
