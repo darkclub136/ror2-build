@@ -940,8 +940,8 @@
               "items": [
                 {
                   "id": "spare-drone-parts",
-                  "qty": "2",
-                  "why": "Cái đầu cho Col. Droneman, tên lửa và súng máy cho mọi drone; thêm cái chỉ +25% tốc đánh (cộng đều) và hồi chiêu ×0,75 (nhân dồn): 2 cái = +50% tốc đánh, hồi chiêu ×0,56. Đồ đỏ hiếm, cái thứ 3 chỉ thêm +25% tốc đánh nên dừng ở 2."
+                  "qty": "3–5",
+                  "why": "Cái đầu cho Col. Droneman, tên lửa và súng máy cho mọi drone; thêm cái chỉ +25% tốc đánh (cộng đều) và hồi chiêu ×0,75 (nhân dồn): 3 cái = +75% tốc đánh, hồi chiêu ×0,42; 5 cái = +125%, ×0,24. Cái thứ 6 chỉ thêm 25/225 ≈ 11% tốc đánh."
                 },
                 {
                   "id": "empathy-cores",
@@ -2751,8 +2751,8 @@
               "items": [
                 {
                   "id": "spare-drone-parts",
-                  "qty": "2",
-                  "why": "Turret được súng máy, tên lửa và +25% tốc đánh mỗi cái; turret không gọi thêm Col. Droneman (wiki). 2 cái = +50% tốc đánh, hồi chiêu ×0,56. Đồ đỏ hiếm, cái thứ 3 chỉ thêm +25% tốc đánh nên dừng ở 2."
+                  "qty": "3–5",
+                  "why": "Turret được súng máy, tên lửa và +25% tốc đánh mỗi cái; turret không gọi thêm Col. Droneman (wiki). Hồi chiêu ×0,75 mỗi cái, nhân dồn: 3 cái = +75% tốc đánh, hồi chiêu ×0,42; 5 cái = +125%, ×0,24. Cái thứ 6 chỉ thêm 25/225 ≈ 11% tốc đánh."
                 },
                 {
                   "id": "lysate-cell",
