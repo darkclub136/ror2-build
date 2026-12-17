@@ -44,8 +44,8 @@
               "items": [
                 {
                   "id": "fuel-cell",
-                  "qty": "4",
-                  "why": "+1 lượt equipment và hồi chiêu ×0,85 mỗi cái: 4 cái = hồi chiêu ×0,52, bắn gần gấp đôi. Mỗi cái thêm luôn +18% tần suất, nên gặp nữa vẫn lấy."
+                  "qty": "5–8",
+                  "why": "+1 lượt equipment và hồi chiêu ×0,85 mỗi cái, nhân dồn nên mỗi cái thêm +18% tần suất: 5 cái = 6 lượt, hồi chiêu ×0,44 (bắn gấp 2,3 lần); 8 cái = 9 lượt, hồi chiêu ×0,27 (gấp 3,7 lần)."
                 },
                 {
                   "id": "bottled-chaos",
