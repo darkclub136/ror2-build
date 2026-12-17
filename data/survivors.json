@@ -950,8 +950,8 @@
                 },
                 {
                   "id": "queens-gland",
-                  "qty": "∞",
-                  "why": "Mỗi cái thêm 1 Beetle Guard."
+                  "qty": "3",
+                  "why": "Mỗi cái thêm 1 Beetle Guard (+300% sát thương, +100% máu), cộng đều; Guard chết thì 30 giây sau gọi lại. 3 cái = 3 Guard. Đồ boss, phải chia với Empathy Cores và Defense Nucleus."
                 }
               ]
             },
