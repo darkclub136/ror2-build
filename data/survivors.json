@@ -570,8 +570,8 @@
                 },
                 {
                   "id": "laser-scope",
-                  "qty": "3",
-                  "why": "Mỗi cái +100% sát thương chí mạng, chí mạng ×(2 + số Scope): 3 cái = ×5; cái thứ 4 chỉ thêm 1/5 = 20%, đồ đỏ hiếm nên lấy món đỏ khác."
+                  "qty": "3–5",
+                  "why": "Mỗi cái +100% sát thương chí mạng, cộng thẳng: chí mạng ×(2 + số Scope), 3 cái = ×5, 5 cái = ×7; cái thứ 6 chỉ thêm 1/7 ≈ 14%."
                 }
               ]
             },
@@ -1396,8 +1396,8 @@
                 },
                 {
                   "id": "laser-scope",
-                  "qty": "2",
-                  "why": "Mỗi cái +100% sát thương chí mạng, chí mạng ×(2 + số Scope): 2 cái = ×4; cái thứ 3 chỉ thêm 1/4 = 25%, đồ đỏ hiếm nên lấy món đỏ khác."
+                  "qty": "2–3",
+                  "why": "Mỗi cái +100% sát thương chí mạng, cộng thẳng: chí mạng ×(2 + số Scope), 2 cái = ×4, 3 cái = ×5; cái thứ 4 chỉ thêm 1/5 ≈ 20%."
                 },
                 {
                   "id": "armor-piercing-rounds",
@@ -1515,8 +1515,8 @@
               "items": [
                 {
                   "id": "laser-scope",
-                  "qty": "2",
-                  "why": "Mũi nào cũng chí mạng. Mỗi cái +100% sát thương chí mạng, chí mạng ×(2 + số Scope): 2 cái = ×4; cái thứ 3 chỉ thêm 1/4 = 25%, đồ đỏ hiếm nên lấy món đỏ khác."
+                  "qty": "2–3",
+                  "why": "Mũi nào cũng chí mạng. Mỗi cái +100% sát thương chí mạng, cộng thẳng: chí mạng ×(2 + số Scope), 2 cái = ×4, 3 cái = ×5; cái thứ 4 chỉ thêm 1/5 ≈ 20%."
                 },
                 {
                   "id": "soldiers-syringe",
@@ -1751,8 +1751,8 @@
                 },
                 {
                   "id": "laser-scope",
-                  "qty": "2",
-                  "why": "Mỗi cái +100% sát thương chí mạng, chí mạng ×(2 + số Scope): 2 cái = ×4; cái thứ 3 chỉ thêm 1/4 = 25%, đồ đỏ hiếm nên lấy món đỏ khác."
+                  "qty": "2–3",
+                  "why": "Mỗi cái +100% sát thương chí mạng, cộng thẳng: chí mạng ×(2 + số Scope), 2 cái = ×4, 3 cái = ×5; cái thứ 4 chỉ thêm 1/5 ≈ 20%."
                 },
                 {
                   "id": "alien-head",
@@ -1863,8 +1863,8 @@
                 },
                 {
                   "id": "laser-scope",
-                  "qty": "2",
-                  "why": "Đánh sau lưng luôn chí mạng. Mỗi cái +100% sát thương chí mạng, chí mạng ×(2 + số Scope): 2 cái = ×4; cái thứ 3 chỉ thêm 1/4 = 25%, đồ đỏ hiếm nên lấy món đỏ khác."
+                  "qty": "2–3",
+                  "why": "Đánh sau lưng luôn chí mạng. Mỗi cái +100% sát thương chí mạng, cộng thẳng: chí mạng ×(2 + số Scope), 2 cái = ×4, 3 cái = ×5; cái thứ 4 chỉ thêm 1/5 ≈ 20%."
                 },
                 {
                   "id": "hardlight-afterburner",
@@ -1965,8 +1965,8 @@
               "items": [
                 {
                   "id": "laser-scope",
-                  "qty": "2",
-                  "why": "Đánh sau lưng luôn chí mạng. Mỗi cái +100% sát thương chí mạng, chí mạng ×(2 + số Scope): 2 cái = ×4; cái thứ 3 chỉ thêm 1/4 = 25%, đồ đỏ hiếm nên lấy món đỏ khác."
+                  "qty": "2–3",
+                  "why": "Đánh sau lưng luôn chí mạng. Mỗi cái +100% sát thương chí mạng, cộng thẳng: chí mạng ×(2 + số Scope), 2 cái = ×4, 3 cái = ×5; cái thứ 4 chỉ thêm 1/5 ≈ 20%."
                 },
                 {
                   "id": "lens-makers-glasses",
@@ -2083,8 +2083,8 @@
                 },
                 {
                   "id": "laser-scope",
-                  "qty": "2",
-                  "why": "Đánh sau lưng luôn chí mạng. Mỗi cái +100% sát thương chí mạng, chí mạng ×(2 + số Scope): 2 cái = ×4; cái thứ 3 chỉ thêm 1/4 = 25%, đồ đỏ hiếm nên lấy món đỏ khác."
+                  "qty": "2–3",
+                  "why": "Đánh sau lưng luôn chí mạng. Mỗi cái +100% sát thương chí mạng, cộng thẳng: chí mạng ×(2 + số Scope), 2 cái = ×4, 3 cái = ×5; cái thứ 4 chỉ thêm 1/5 ≈ 20%."
                 },
                 {
                   "id": "lens-makers-glasses",
@@ -2321,8 +2321,8 @@
                 },
                 {
                   "id": "laser-scope",
-                  "qty": "2",
-                  "why": "Mỗi cái +100% sát thương chí mạng, chí mạng ×(2 + số Scope): 2 cái = ×4; cái thứ 3 chỉ thêm 1/4 = 25%, đồ đỏ hiếm nên lấy món đỏ khác."
+                  "qty": "2–3",
+                  "why": "Mỗi cái +100% sát thương chí mạng, cộng thẳng: chí mạng ×(2 + số Scope), 2 cái = ×4, 3 cái = ×5; cái thứ 4 chỉ thêm 1/5 ≈ 20%."
                 }
               ]
             },
@@ -2417,8 +2417,8 @@
                 },
                 {
                   "id": "laser-scope",
-                  "qty": "2",
-                  "why": "Mỗi cái +100% sát thương chí mạng, chí mạng ×(2 + số Scope): 2 cái = ×4; cái thứ 3 chỉ thêm 1/4 = 25%, đồ đỏ hiếm nên lấy món đỏ khác."
+                  "qty": "2–3",
+                  "why": "Mỗi cái +100% sát thương chí mạng, cộng thẳng: chí mạng ×(2 + số Scope), 2 cái = ×4, 3 cái = ×5; cái thứ 4 chỉ thêm 1/5 ≈ 20%."
                 },
                 {
                   "id": "armor-piercing-rounds",
@@ -2672,8 +2672,8 @@
                 },
                 {
                   "id": "laser-scope",
-                  "qty": "2",
-                  "why": "Mỗi cái +100% sát thương chí mạng, chí mạng ×(2 + số Scope): 2 cái = ×4; cái thứ 3 chỉ thêm 1/4 = 25%, đồ đỏ hiếm nên lấy món đỏ khác."
+                  "qty": "2–3",
+                  "why": "Mỗi cái +100% sát thương chí mạng, cộng thẳng: chí mạng ×(2 + số Scope), 2 cái = ×4, 3 cái = ×5; cái thứ 4 chỉ thêm 1/5 ≈ 20%."
                 }
               ]
             },
@@ -2993,8 +2993,8 @@
                 },
                 {
                   "id": "laser-scope",
-                  "qty": "2",
-                  "why": "Mỗi cái +100% sát thương chí mạng, chí mạng ×(2 + số Scope): 2 cái = ×4; cái thứ 3 chỉ thêm 1/4 = 25%, đồ đỏ hiếm nên lấy món đỏ khác."
+                  "qty": "2–3",
+                  "why": "Mỗi cái +100% sát thương chí mạng, cộng thẳng: chí mạng ×(2 + số Scope), 2 cái = ×4, 3 cái = ×5; cái thứ 4 chỉ thêm 1/5 ≈ 20%."
                 },
                 {
                   "id": "armor-piercing-rounds",
@@ -3786,8 +3786,8 @@
                 },
                 {
                   "id": "laser-scope",
-                  "qty": "2",
-                  "why": "Mỗi cái +100% sát thương chí mạng, chí mạng ×(2 + số Scope): 2 cái = ×4; cái thứ 3 chỉ thêm 1/4 = 25%, đồ đỏ hiếm nên lấy món đỏ khác."
+                  "qty": "2–3",
+                  "why": "Mỗi cái +100% sát thương chí mạng, cộng thẳng: chí mạng ×(2 + số Scope), 2 cái = ×4, 3 cái = ×5; cái thứ 4 chỉ thêm 1/5 ≈ 20%."
                 }
               ]
             },
@@ -4242,8 +4242,8 @@
                 },
                 {
                   "id": "laser-scope",
-                  "qty": "2",
-                  "why": "Mỗi cái +100% sát thương chí mạng, chí mạng ×(2 + số Scope): 2 cái = ×4; cái thứ 3 chỉ thêm 1/4 = 25%, đồ đỏ hiếm nên lấy món đỏ khác."
+                  "qty": "2–3",
+                  "why": "Mỗi cái +100% sát thương chí mạng, cộng thẳng: chí mạng ×(2 + số Scope), 2 cái = ×4, 3 cái = ×5; cái thứ 4 chỉ thêm 1/5 ≈ 20%."
                 }
               ]
             },
@@ -4452,8 +4452,8 @@
               "items": [
                 {
                   "id": "laser-scope",
-                  "qty": "2",
-                  "why": "Áp lên mọi phát trúng điểm yếu. Mỗi cái +100% sát thương chí mạng, điểm yếu ×(2,01 + số Scope): 2 cái = ×4,01; cái thứ 3 chỉ thêm 1/4 = 25%, đồ đỏ hiếm nên lấy món đỏ khác."
+                  "qty": "2–3",
+                  "why": "Áp lên mọi phát trúng điểm yếu. Mỗi cái +100% sát thương chí mạng, cộng thẳng: điểm yếu ×(2,01 + số Scope), 2 cái = ×4,01, 3 cái = ×5,01; cái thứ 4 chỉ thêm 1/5,01 ≈ 20%."
                 },
                 {
                   "id": "armor-piercing-rounds",
@@ -4564,8 +4564,8 @@
               "items": [
                 {
                   "id": "laser-scope",
-                  "qty": "2",
-                  "why": "Áp lên mọi phát trúng điểm yếu. Mỗi cái +100% sát thương chí mạng, điểm yếu ×(2,01 + số Scope): 2 cái = ×4,01; cái thứ 3 chỉ thêm 1/4 = 25%, đồ đỏ hiếm nên lấy món đỏ khác."
+                  "qty": "2–3",
+                  "why": "Áp lên mọi phát trúng điểm yếu. Mỗi cái +100% sát thương chí mạng, cộng thẳng: điểm yếu ×(2,01 + số Scope), 2 cái = ×4,01, 3 cái = ×5,01; cái thứ 4 chỉ thêm 1/5,01 ≈ 20%."
                 },
                 {
                   "id": "soldiers-syringe",
@@ -4801,8 +4801,8 @@
               "items": [
                 {
                   "id": "laser-scope",
-                  "qty": "2",
-                  "why": "Mỗi cái +100% sát thương chí mạng, chí mạng ×(2 + số Scope): 2 cái = ×4; cái thứ 3 chỉ thêm 1/4 = 25%, đồ đỏ hiếm nên lấy món đỏ khác."
+                  "qty": "2–3",
+                  "why": "Mỗi cái +100% sát thương chí mạng, cộng thẳng: chí mạng ×(2 + số Scope), 2 cái = ×4, 3 cái = ×5; cái thứ 4 chỉ thêm 1/5 ≈ 20%."
                 },
                 {
                   "id": "soldiers-syringe",
