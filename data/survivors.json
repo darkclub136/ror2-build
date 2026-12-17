@@ -960,8 +960,8 @@
               "items": [
                 {
                   "id": "defense-nucleus",
-                  "qty": "2",
-                  "why": "Giết elite gọi Alpha Construct (+300% sát thương, +300% máu). Mỗi cái +4 con tối đa, cộng đều: 2 cái = 8 con. Construct chỉ sinh khi giết elite nên khó giữ nhiều hơn 8."
+                  "qty": "2–3",
+                  "why": "Giết elite gọi Alpha Construct (+300% sát thương, +300% máu). Mỗi cái +4 con tối đa, cộng đều: 2 cái = 8 con, 3 cái = 12 con. Construct chỉ sinh khi giết elite, nên trần cao chỉ có ích khi giết elite đủ nhiều."
                 },
                 {
                   "id": "happiest-mask",
