@@ -40,7 +40,13 @@
   .legend { color:var(--muted); font-size:13px; margin:-6px 0 16px; }
   .legend b { color:var(--accent); }
   .group { margin:0 0 18px; }
-  .items-title { margin-top:32px; }
+  .icons { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+  .ic { width:56px; height:56px; padding:4px; background:var(--card); border:1px solid var(--line); border-bottom:3px solid var(--r,#888); border-radius:6px; cursor:pointer; }
+  .ic img { width:100%; height:100%; display:block; }
+  .ic:hover, .ic:focus-visible, .ic.on { background:#262c38; border-color:var(--r,#888); outline:none; }
+  #tip { position:absolute; z-index:10; width:max-content; max-width:min(320px, calc(100vw - 16px)); background:#12151b; border:1px solid var(--line); border-top:3px solid var(--r,#888); border-radius:8px; padding:8px 10px; font-size:13px; box-shadow:0 6px 20px #000a; pointer-events:none; }
+  #tip.pin { pointer-events:auto; }
+  #tip .name { display:block; font-weight:600; font-size:14px; margin-bottom:4px; }
   .diff { font-size:13px; color:var(--muted); margin:0 0 6px; }
   .diff b { color:var(--accent); letter-spacing:1px; }
   .diff b span { color:var(--line); }
@@ -83,17 +89,51 @@
 
   function home() {
     document.title = "RoR2 Build – Chọn tướng";
-    app.innerHTML = `<h1>Chọn tướng</h1><div class="grid">${SURVIVORS.map(s => `
+    const all = Object.values(ITEMS);
+    app.innerHTML = `<h1>Chọn tướng</h1><div class="grid">
+      <a class="hero generic" href="#/items">${icon({ icon: `img/items/${all[0].id}.png`, name: "Item" })}<div>Toàn bộ item</div>
+        <div class="count">${all.length} món</div></a>${SURVIVORS.map(s => `
       <a class="hero${s.generic ? " generic" : ""}" href="#/${s.id}">${icon(s)}<div>${s.name}${tags(s)}</div>
-        <div class="count">${s.styles.length ? s.styles.length + " lối chơi" : "Đang cập nhật"}</div></a>`).join("")}</div>
-      <h1 class="items-title">Toàn bộ item</h1><p class="legend">Chạm vào món để xem nó làm gì, bấm tên (↗) để mở Wiki.</p>
+        <div class="count">${s.styles.length ? s.styles.length + " lối chơi" : "Đang cập nhật"}</div></a>`).join("")}</div>`;
+  }
+
+  // Trang toàn bộ item: lưới icon theo độ hiếm như Wiki. Di chuột hiện tên + chức năng, bấm để giữ khung (có link Wiki).
+  function items() {
+    document.title = "RoR2 Build – Toàn bộ item";
+    app.innerHTML = `<h1><a class="back" href="#/">← Tướng</a>Toàn bộ item</h1>
+      <p class="legend">Di chuột vào món để xem tên và chức năng. Bấm (hoặc chạm) để giữ khung, trong khung có link Wiki.</p>
       ${Object.entries(RARITY).map(([r, label]) => {
         const list = Object.values(ITEMS).filter(i => i.rarity === r);
         return list.length ? `<section class="group"><h2>${label}</h2><p class="hint">${list.length} món</p>
-          <div class="rows">${list.map(i => row({ id: i.id })).join("")}</div></section>` : "";
+          <div class="icons">${list.map(i => `<button class="ic ${r}" data-id="${i.id}" aria-label="${i.name}"><img src="img/items/${i.id}.png" alt="" loading="lazy"></button>`).join("")}</div></section>` : "";
       }).join("")}`;
   }
-  // Thứ tự và tên nhóm độ hiếm ở danh sách item trang chủ (giá trị rarity trong items.json).
+  const tip = document.body.appendChild(Object.assign(document.createElement("div"), { id: "tip", hidden: true }));
+  let pinned = null;
+  const hideTip = () => { tip.hidden = true; pinned?.classList.remove("on"); pinned = null; };
+  const showTip = b => {
+    const i = ITEMS[b.dataset.id];
+    tip.className = i.rarity;
+    tip.innerHTML = `<a class="name" href="${wikiUrl(i)}" target="_blank" rel="noopener">${i.name} ↗</a><div>${i.desc}${i.cooldown ? ` Hồi chiêu ${i.cooldown} giây.` : ""}</div>`;
+    tip.hidden = false;
+    tip.style.left = tip.style.top = "0px"; // đo ở góc trái, kẻo vị trí cũ sát mép làm khung co lại
+    // Đặt dưới icon, sát mép thì kéo vào trong; hết chỗ bên dưới thì lật lên trên.
+    const r = b.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+    const left = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), document.documentElement.clientWidth - w - 8);
+    const top = r.bottom + 8 + h > innerHeight && r.top > h + 8 ? r.top - h - 8 : r.bottom + 8;
+    tip.style.left = left + scrollX + "px"; tip.style.top = top + scrollY + "px";
+  };
+  app.addEventListener("mouseover", e => { const b = e.target.closest(".ic"); if (b && !pinned) showTip(b); });
+  app.addEventListener("mouseout", e => { if (e.target.closest(".ic") && !pinned) tip.hidden = true; });
+  document.addEventListener("click", e => {
+    const b = e.target.closest(".ic");
+    if (tip.contains(e.target)) return;
+    const same = b && b === pinned;
+    hideTip();
+    if (b && !same) { pinned = b; b.classList.add("on"); showTip(b); tip.classList.add("pin"); }
+  });
+
+  // Thứ tự và tên nhóm độ hiếm ở trang toàn bộ item (giá trị rarity trong items.json).
   const RARITY = { common: "Thường (trắng)", uncommon: "Không phổ biến (xanh lá)", legendary: "Huyền thoại (đỏ)", boss: "Boss (vàng)",
     void: "Void (tím)", lunar: "Lunar (xanh dương)", equipment: "Equipment", lunar_equipment: "Equipment Lunar", elite: "Equipment Elite" };
 
@@ -158,7 +198,8 @@
   function route() {
     const [sid, stid] = location.hash.slice(2).split("/");
     const s = SURVIVORS.find(x => x.id === sid), st = s?.styles.find(x => x.id === stid && x.build);
-    st ? build(s, st) : s ? hero(s) : home();
+    hideTip();
+    sid === "items" ? items() : st ? build(s, st) : s ? hero(s) : home();
     scrollTo(0, 0);
   }
   const load = f => fetch(f, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(f + " " + r.status); return r.json(); });
