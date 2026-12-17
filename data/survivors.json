@@ -1073,8 +1073,8 @@
                 },
                 {
                   "id": "cautious-slug",
-                  "qty": "∞",
-                  "why": "Hồi máu nhanh khi ra khỏi giao tranh."
+                  "qty": "2",
+                  "why": "+3 hp/s mỗi cái, cộng đều, chỉ khi ra khỏi giao tranh: 2 cái = +6 hp/s để hồi lại giữa các trận. Lúc đánh nhau không có tác dụng nên không dồn nhiều."
                 },
                 {
                   "id": "rose-buckler",
@@ -4912,7 +4912,7 @@
                 {
                   "id": "cautious-slug",
                   "qty": "3",
-                  "why": "Wiki: 2 cái là bù được phần mất máu, 3 cái là hồi máu bình thường khi ra khỏi giao tranh."
+                  "why": "Wiki: 2 cái là bù được phần mất máu, 3 cái là hồi máu bình thường khi ra khỏi giao tranh. 3 cái = +9 hp/s khi ra khỏi giao tranh."
                 }
               ]
             },
