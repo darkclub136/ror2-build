@@ -21,7 +21,7 @@ Tra cứu lối chơi và build đồ Risk of Rain 2, cho bản gốc + DLC Surv
 - Ô số lượng: `1`, `3–5`, `10`… hoặc **∞** = càng nhiều càng tốt (cộng dồn tuyến tính, không có trần). Món ∞ hiện thêm "Mỗi cái: +…".
 - Chạm vào dòng item để xem đầy đủ lý do và mô tả gốc. Bấm tên món (↗) để mở Wiki.
 - Ô đầu tiên ở trang chủ là **Toàn bộ item**: lưới icon theo độ hiếm như Wiki. Di chuột vào món để xem tên và chức năng, bấm để giữ khung (có link Wiki).
-- Trang build có ô lọc theo độ hiếm (Trắng, Xanh lá, Đỏ…) và ô **Chi tiết**: bỏ tick để xem dạng lưới icon, số lượng ở góc icon, di chuột hoặc chạm để xem lý do và chức năng.
+- Trang build có ô lọc theo độ hiếm (Trắng, Xanh lá, Đỏ…) và ô **Chi tiết**: mặc định là lưới icon (số lượng dưới icon), tick để xem dạng dòng có lý do; di chuột hoặc chạm để xem lý do và chức năng.
 - Gửi link cho bạn bè được, VD `…/ror2-build/#/any/spam-ten-lua-equipment`.
 
 ## Thêm hoặc sửa build

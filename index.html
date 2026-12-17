@@ -51,10 +51,13 @@
   .chip { display:inline-flex; align-items:center; gap:5px; font-size:13px; padding:3px 10px 3px 6px; background:var(--card); border:1px solid var(--line); border-left:3px solid var(--r,var(--accent)); border-radius:6px; cursor:pointer; user-select:none; }
   .chip:has(input:not(:checked)) { opacity:.5; }
   .chip input { margin:0; accent-color:var(--r,var(--accent)); }
-  .ic { position:relative; }
-  .ic .q { position:absolute; right:-3px; bottom:-3px; font-size:13px; font-weight:700; line-height:1.25; padding:0 4px; background:#12151bdd; border:1px solid var(--line); border-radius:4px; }
-  .ic .q.inf { color:var(--accent); border-color:var(--accent); font-size:17px; line-height:1; }
-  .ic .q.x { color:#e5534b; border-color:#e5534b; }
+  /* Icon trang build: số lượng là dải chữ dưới icon (button không tự kế thừa màu/font của trang). */
+  .ic { color:inherit; font:inherit; }
+  .ic.bi { width:64px; height:auto; padding:4px 4px 0; display:flex; flex-direction:column; align-items:center; }
+  .ic.bi img { width:48px; height:48px; }
+  .ic .q { display:block; width:100%; margin-top:3px; border-top:1px solid var(--line); text-align:center; font-size:15px; font-weight:700; line-height:24px; color:var(--text); }
+  .ic .q.inf { color:var(--accent); font-size:24px; }
+  .ic .q.x { color:#e5534b; }
   #tip .name { display:block; font-weight:600; font-size:14px; margin-bottom:4px; }
   .diff { font-size:13px; color:var(--muted); margin:0 0 6px; }
   .diff b { color:var(--accent); letter-spacing:1px; }
@@ -188,11 +191,11 @@
   // Icon kiểu trang Toàn bộ item, góc dưới có số lượng; lý do đi vào tooltip.
   const icn = (e, avoid) => {
     const i = ITEMS[e.id], why = (e.why || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;");
-    return `<button class="ic ${i.rarity}" data-id="${i.id}"${why ? ` data-why="${why}"` : ""} aria-label="${i.name}"><img src="img/items/${i.id}.png" alt="" loading="lazy">
+    return `<button class="ic bi ${i.rarity}" data-id="${i.id}"${why ? ` data-why="${why}"` : ""} aria-label="${i.name}"><img src="img/items/${i.id}.png" alt="" loading="lazy">
       <span class="q${e.qty === "∞" ? " inf" : ""}${avoid ? " x" : ""}">${avoid ? "✕" : e.qty}</span></button>`;
   };
   // Bộ lọc trang build: độ hiếm đang ẩn, xem dạng dòng chi tiết hay lưới icon. Giữ nguyên khi chuyển sang build khác.
-  const VIEW = { hide: new Set(), detail: true };
+  const VIEW = { hide: new Set(), detail: false };
   const SHORT = { common: "Trắng", uncommon: "Xanh lá", legendary: "Đỏ", boss: "Boss", void: "Void", lunar: "Lunar",
     equipment: "Equipment", lunar_equipment: "Equipment Lunar", elite: "Elite" };
   let CUR = null;
