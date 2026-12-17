@@ -662,8 +662,8 @@
                 },
                 {
                   "id": "runalds-band",
-                  "qty": "∞",
-                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                  "qty": "3",
+                  "why": "Băng gây 750% sát thương của đòn kích, làm chậm 80% trong 9 giây, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 2,5/17,5 ≈ 14%."
                 }
               ]
             },
@@ -1434,7 +1434,7 @@
                 {
                   "id": "runalds-band",
                   "qty": "1",
-                  "why": "Như Kjaro's Band, thêm làm chậm."
+                  "why": "1 cái: phát kích thêm 250% sát thương của đòn đó và làm chậm 80% trong 3 giây."
                 },
                 {
                   "id": "brainstalks",
@@ -1722,8 +1722,8 @@
                 },
                 {
                   "id": "runalds-band",
-                  "qty": "∞",
-                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                  "qty": "3",
+                  "why": "Băng gây 750% sát thương của đòn kích, làm chậm 80% trong 9 giây, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 2,5/17,5 ≈ 14%."
                 }
               ]
             },
@@ -2059,8 +2059,8 @@
                 },
                 {
                   "id": "runalds-band",
-                  "qty": "∞",
-                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                  "qty": "3",
+                  "why": "Băng gây 750% sát thương của đòn kích, làm chậm 80% trong 9 giây, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 2,5/17,5 ≈ 14%."
                 }
               ]
             },
@@ -2287,8 +2287,8 @@
                 },
                 {
                   "id": "runalds-band",
-                  "qty": "∞",
-                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                  "qty": "3",
+                  "why": "Băng gây 750% sát thương của đòn kích, làm chậm 80% trong 9 giây, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 2,5/17,5 ≈ 14%."
                 }
               ]
             },
@@ -2647,8 +2647,8 @@
                 },
                 {
                   "id": "runalds-band",
-                  "qty": "∞",
-                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                  "qty": "2",
+                  "why": "Băng gây 500% sát thương của đòn kích, làm chậm 80% trong 6 giây, hồi 10 giây. 2 Kjaro + 2 Runald: phát kích = 1 + 6 + 5 = 12 lần đòn đó; Band không phải nguồn sát thương chính của build và chỉ nổ 1 lần mỗi 10 giây, nên cái thứ 3 (+21% phát kích) nhường cho món khác."
                 },
                 {
                   "id": "armor-piercing-rounds",
@@ -2962,8 +2962,8 @@
                 },
                 {
                   "id": "runalds-band",
-                  "qty": "∞",
-                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                  "qty": "3",
+                  "why": "Băng gây 750% sát thương của đòn kích, làm chậm 80% trong 9 giây, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 2,5/17,5 ≈ 14%."
                 }
               ]
             },
@@ -3408,8 +3408,8 @@
                 },
                 {
                   "id": "runalds-band",
-                  "qty": "∞",
-                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                  "qty": "3",
+                  "why": "Băng gây 750% sát thương của đòn kích, làm chậm 80% trong 9 giây, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 2,5/17,5 ≈ 14%."
                 }
               ]
             },
@@ -3581,7 +3581,7 @@
                 {
                   "id": "runalds-band",
                   "qty": "1",
-                  "why": "Như Kjaro's Band, thêm làm chậm."
+                  "why": "1 cái: phát kích thêm 250% sát thương của đòn đó và làm chậm 80% trong 3 giây."
                 }
               ]
             },
@@ -3739,8 +3739,8 @@
                 },
                 {
                   "id": "runalds-band",
-                  "qty": "∞",
-                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                  "qty": "3",
+                  "why": "Băng gây 750% sát thương của đòn kích, làm chậm 80% trong 9 giây, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 2,5/17,5 ≈ 14%."
                 },
                 {
                   "id": "ukulele",
@@ -4199,8 +4199,8 @@
                 },
                 {
                   "id": "runalds-band",
-                  "qty": "∞",
-                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                  "qty": "3",
+                  "why": "Băng gây 750% sát thương của đòn kích, làm chậm 80% trong 9 giây, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 2,5/17,5 ≈ 14%."
                 }
               ]
             },
@@ -4424,8 +4424,8 @@
                 },
                 {
                   "id": "runalds-band",
-                  "qty": "∞",
-                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                  "qty": "3",
+                  "why": "Băng gây 750% sát thương của đòn kích, làm chậm 80% trong 9 giây, hồi 10 giây. 3 Kjaro + 3 Runald: phát kích = 1 + 9 + 7,5 = 17,5 lần đòn đó; cái thứ 4 chỉ thêm 2,5/17,5 ≈ 14%."
                 },
                 {
                   "id": "crowbar",
@@ -4802,8 +4802,8 @@
                 },
                 {
                   "id": "runalds-band",
-                  "qty": "∞",
-                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                  "qty": "2",
+                  "why": "Băng gây 500% sát thương của đòn kích, làm chậm 80% trong 6 giây, hồi 10 giây. 2 Kjaro + 2 Runald: phát kích = 1 + 6 + 5 = 12 lần đòn đó; Band không phải nguồn sát thương chính của build và chỉ nổ 1 lần mỗi 10 giây, nên cái thứ 3 (+21% phát kích) nhường cho món khác."
                 },
                 {
                   "id": "armor-piercing-rounds",
@@ -4922,8 +4922,8 @@
                 },
                 {
                   "id": "runalds-band",
-                  "qty": "∞",
-                  "why": "Băng làm chậm. Mỗi cái +250% sát thương."
+                  "qty": "2",
+                  "why": "Băng gây 500% sát thương của đòn kích, làm chậm 80% trong 6 giây, hồi 10 giây. 2 Kjaro + 2 Runald: phát kích = 1 + 6 + 5 = 12 lần đòn đó; Band không phải nguồn sát thương chính của build và chỉ nổ 1 lần mỗi 10 giây, nên cái thứ 3 (+21% phát kích) nhường cho món khác."
                 },
                 {
                   "id": "armor-piercing-rounds",
