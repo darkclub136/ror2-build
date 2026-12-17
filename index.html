@@ -77,6 +77,23 @@
   .qty { min-width:44px; text-align:center; font-size:16px; font-weight:700; padding:2px 6px; border-radius:6px; background:#12151b; border:1px solid var(--line); white-space:nowrap; }
   .group.avoid .row { opacity:.75; }
   .group.avoid .qty { color:#e5534b; border-color:#e5534b; }
+  /* Trang build: 2 cột (Cốt lõi | Tăng sức mạnh, Sống sót | Có thì tốt), Tránh nằm ngang cuối. */
+  main.wide { max-width:1280px; }
+  .groups { display:grid; grid-template-columns:1fr 1fr; grid-template-areas:"core power" "survive nice" "avoid avoid"; gap:10px 14px; align-items:start; }
+  .groups .group { margin:0; background:#13161c; border:1px solid var(--line); border-top:3px solid var(--g); border-radius:8px; padding:8px 10px 10px; }
+  .group.core { grid-area:core; --g:#f29a3e; } .group.power { grid-area:power; --g:#b57cf0; } .group.survive { grid-area:survive; --g:#4ea4f2; }
+  .group.nice { grid-area:nice; --g:#e6c84b; } .group.avoid { grid-area:avoid; --g:#e5534b; }
+  .group h2 { color:var(--g); }
+  .group h2 .gi { display:inline-grid; place-items:center; width:20px; height:20px; margin-right:6px; border-radius:5px; background:var(--g); color:#0f1115; font-size:12px; vertical-align:2px; }
+  .groups .group.avoid { background:rgba(229,83,75,.06); border:1px solid rgba(229,83,75,.45); }
+  .group.avoid .ic img { opacity:.55; filter:grayscale(.4); }
+  .ic.bi { border-bottom:4px solid var(--r,#888); box-shadow:0 5px 10px -6px var(--r,#888); }
+  .ic.bi:hover, .ic.bi.on { box-shadow:0 0 12px -2px var(--r,#888); }
+  #tip .head { display:flex; align-items:baseline; gap:10px; }
+  #tip .name { color:var(--r,#888); margin:0; }
+  #tip .tq { margin-left:auto; font-weight:700; white-space:nowrap; }
+  #tip .head + div { margin-top:4px; }
+  #tip .line { max-width:340px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; color:var(--muted); }
 </style>
 </head>
 <body>
@@ -121,10 +138,11 @@
   const tip = document.body.appendChild(Object.assign(document.createElement("div"), { id: "tip", hidden: true }));
   let pinned = null;
   const hideTip = () => { tip.hidden = true; pinned?.classList.remove("on"); pinned = null; };
-  const showTip = b => {
-    const i = ITEMS[b.dataset.id];
-    tip.className = i.rarity;
-    tip.innerHTML = `<a class="name" href="${wikiUrl(i)}" target="_blank" rel="noopener">${i.name} ↗</a>${b.dataset.why ? `<div class="why">${b.dataset.why}</div>` : ""}<div>${i.desc}${i.cooldown ? ` Hồi chiêu ${i.cooldown} giây.` : ""}</div>`;
+  const showTip = (b, full) => {
+    const i = ITEMS[b.dataset.id], { q, why } = b.dataset, desc = `${i.desc}${i.cooldown ? ` Hồi chiêu ${i.cooldown} giây.` : ""}`;
+    tip.className = i.rarity + (full ? " pin" : "");
+    tip.innerHTML = `<div class="head"><a class="name" href="${wikiUrl(i)}" target="_blank" rel="noopener">${i.name}${full ? " ↗" : ""}</a>${q ? `<span class="tq">${q}</span>` : ""}</div>`
+      + (full ? `${why ? `<div class="why">${why}</div>` : ""}<div>${desc}</div>` : `<div class="line">${why || desc}</div>`);
     tip.hidden = false;
     tip.style.left = tip.style.top = "0px"; // đo ở góc trái, kẻo vị trí cũ sát mép làm khung co lại
     // Đặt dưới icon, sát mép thì kéo vào trong; hết chỗ bên dưới thì lật lên trên.
@@ -140,7 +158,7 @@
     if (tip.contains(e.target)) return;
     const same = b && b === pinned;
     hideTip();
-    if (b && !same) { pinned = b; b.classList.add("on"); showTip(b); tip.classList.add("pin"); }
+    if (b && !same) { pinned = b; b.classList.add("on"); showTip(b, true); }
   });
 
   // Thứ tự và tên nhóm độ hiếm ở trang toàn bộ item (giá trị rarity trong items.json).
@@ -188,31 +206,33 @@
   // Icon kiểu trang Toàn bộ item, góc dưới có số lượng; lý do đi vào tooltip.
   const icn = (e, avoid) => {
     const i = ITEMS[e.id], why = (e.why || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;");
-    return `<button class="ic bi ${i.rarity}" data-id="${i.id}"${why ? ` data-why="${why}"` : ""} aria-label="${i.name}"><img src="img/items/${i.id}.png" alt="" loading="lazy">
+    return `<button class="ic bi ${i.rarity}" data-id="${i.id}" data-q="${avoid ? "✕ Tránh" : e.qty}"${why ? ` data-why="${why}"` : ""} aria-label="${i.name}"><img src="img/items/${i.id}.png" alt="" loading="lazy">
       <span class="q${avoid ? " x" : ""}">${avoid ? "✕" : e.qty}</span></button>`;
   };
   // Bộ lọc trang build: độ hiếm đang ẩn, xem dạng dòng chi tiết hay lưới icon. Giữ nguyên khi chuyển sang build khác.
   const VIEW = { hide: new Set(), detail: false };
   const SHORT = { common: "Trắng", uncommon: "Xanh lá", legendary: "Đỏ", boss: "Boss", void: "Void", lunar: "Lunar",
     equipment: "Equipment", lunar_equipment: "Equipment Lunar", elite: "Elite" };
+  const RANK = ["common", "uncommon", "legendary", "boss", "equipment", "elite", "lunar", "lunar_equipment", "void"];
+  const GI = { core: "◆", power: "▲", survive: "✚", nice: "●", avoid: "✕" };
   let CUR = null;
   function build(s, st) {
     CUR = [s, st];
     document.title = `RoR2 Build – ${st.name}`;
     const rar = e => ITEMS[e.id]?.rarity;
     const present = Object.keys(SHORT).filter(r => st.build.some(g => g.items.some(e => rar(e) === r)));
-    const groups = st.build.map(g => ({ ...g, items: g.items.filter(e => rar(e) && !VIEW.hide.has(rar(e))) })).filter(g => g.items.length);
+    const groups = st.build.map(g => ({ ...g, items: g.items.filter(e => rar(e) && !VIEW.hide.has(rar(e))).sort((a, b) => RANK.indexOf(rar(a)) - RANK.indexOf(rar(b))) })).filter(g => g.items.length);
     app.innerHTML = `<h1><a class="back" href="#/${s.id}">← ${s.name}</a>${st.name}</h1>${stars(st)}
       <p class="legend">Số ở mỗi món là khoảng nên gom trong 1 ván dài (có in đồ): đủ số nhỏ thì build chạy tốt, quá số lớn thì dồn đồ sang món khác. ${VIEW.detail
         ? "Chạm vào dòng để xem đầy đủ lý do và mô tả gốc, bấm tên món (↗) để mở Wiki."
-        : "Di chuột vào món để xem lý do và chức năng, bấm (hoặc chạm) để giữ khung."}</p>
+        : "Di chuột vào món để xem nhanh, bấm để xem đủ lý do và link Wiki."}</p>
       <p>${st.desc}</p>${st.skills ? `<p class="skills">${st.skills}</p>` : ""}
       <div class="filters">${present.map(r => `<label class="chip ${r}"><input type="checkbox" data-r="${r}"${VIEW.hide.has(r) ? "" : " checked"}>${SHORT[r]}</label>`).join("")}
         <label class="chip detail"><input type="checkbox" data-detail${VIEW.detail ? " checked" : ""}>Chi tiết</label></div>
-      ${groups.length ? groups.map(g => `<section class="group ${g.group}">
-        <h2>${GROUPS[g.group][0]}</h2><p class="hint">${GROUPS[g.group][1]}</p>
+      ${groups.length ? `<div class="groups">${groups.map(g => `<section class="group ${g.group}">
+        <h2><span class="gi">${GI[g.group]}</span>${GROUPS[g.group][0]}</h2><p class="hint">${GROUPS[g.group][1]}</p>
         ${VIEW.detail ? `<div class="rows">${g.items.map(e => row(e, g.group === "avoid")).join("")}</div>`
-          : `<div class="icons">${g.items.map(e => icn(e, g.group === "avoid")).join("")}</div>`}</section>`).join("")
+          : `<div class="icons">${g.items.map(e => icn(e, g.group === "avoid")).join("")}</div>`}</section>`).join("")}</div>`
         : `<p class="empty">Bộ lọc đang ẩn hết món, tick lại độ hiếm ở trên.</p>`}`;
   }
   app.addEventListener("change", e => {
@@ -237,6 +257,7 @@
     const [sid, stid] = location.hash.slice(2).split("/");
     const s = SURVIVORS.find(x => x.id === sid), st = s?.styles.find(x => x.id === stid && x.build);
     hideTip();
+    app.classList.toggle("wide", !!st);
     sid === "items" ? items() : st ? build(s, st) : s ? hero(s) : home();
     scrollTo(0, 0);
   }
