@@ -1053,8 +1053,8 @@
                 },
                 {
                   "id": "aegis",
-                  "qty": "2",
-                  "why": "Hồi tràn máu thành giáp ảo (barrier), 50% mỗi cái: 2 cái = 100% lượng hồi tràn. Giáp ảo có trần bằng máu tối đa và tự giảm dần, nên cái thứ 3 chỉ làm đầy nhanh hơn."
+                  "qty": "2–3",
+                  "why": "Hồi tràn máu thành giáp ảo (barrier), 50% mỗi cái, cộng đều: 2 cái = 100%, 3 cái = 150% lượng hồi tràn. Giáp ảo có trần bằng máu tối đa và tự giảm dần, nên thêm cái chỉ làm đầy nhanh hơn, không vượt trần."
                 }
               ]
             },
