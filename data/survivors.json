@@ -2647,8 +2647,8 @@
               "items": [
                 {
                   "id": "hardlight-afterburner",
-                  "qty": "2",
-                  "why": "Purity đã đưa hồi chiêu về đáy 0,5 giây, nên phần giảm 33% vô ích; chỉ còn +2 lao mỗi loạt. 2 cái = 8 lao (gốc 4) × 500%, loạt mở màn gấp đôi."
+                  "qty": "2–3",
+                  "why": "Purity đã đưa hồi chiêu về đáy 0,5 giây, nên phần giảm 33% vô ích; mỗi cái chỉ còn +2 lao mỗi loạt, cộng thẳng: 2 cái = 8 lao (gốc 4, gấp đôi), 3 cái = 10 lao, mỗi lao 500%."
                 },
                 {
                   "id": "kjaros-band",
@@ -4227,8 +4227,8 @@
                 },
                 {
                   "id": "hardlight-afterburner",
-                  "qty": "1",
-                  "why": "Orbital Probe là skill Utility: 1 cái = thêm 2 lượt (theo mô tả món), hồi 11 giây ×0,67 ≈ 7,4 giây; cái thứ 2 không giảm hồi thêm. Lượt thêm không kích Band (hồi 10 giây) nhưng vẫn 1000% mỗi quả."
+                  "qty": "1–2",
+                  "why": "Orbital Probe là skill Utility: mỗi cái thêm 2 lượt (theo mô tả món): 1 cái = +2 lượt, 2 cái = +4 lượt. Hồi 11 giây ×0,67 ≈ 7,4 giây chỉ có ở cái đầu, cái thứ 2 chỉ thêm lượt. Lượt thêm không kích Band (hồi 10 giây) nhưng vẫn 1000% mỗi quả."
                 },
                 {
                   "id": "crowbar",
@@ -4951,8 +4951,8 @@
               "items": [
                 {
                   "id": "hardlight-afterburner",
-                  "qty": "1",
-                  "why": "Shadowfade: 1 cái = 3 lượt và hồi chiêu ×0,67; cái thứ 2 chỉ thêm 2 lượt, không giảm hồi thêm. Mỗi lượt là thêm lần tàng hình và hồi máu."
+                  "qty": "1–2",
+                  "why": "Shadowfade: 1 cái = 3 lượt, 2 cái = 5 lượt; hồi chiêu ×0,67 chỉ tính ở cái đầu. Mỗi lượt là thêm lần tàng hình và hồi máu."
                 },
                 {
                   "id": "titanic-knurl",
