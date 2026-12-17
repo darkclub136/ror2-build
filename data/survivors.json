@@ -165,11 +165,6 @@
               "group": "power",
               "items": [
                 {
-                  "id": "backup-magazine",
-                  "qty": "∞",
-                  "why": "Thêm lượt skill phụ (Secondary)."
-                },
-                {
                   "id": "hardlight-afterburner",
                   "qty": "1",
                   "why": "Utility: 1 cái = 3 lượt và hồi chiêu ×0,67; cái thứ 2 chỉ thêm 2 lượt, không giảm hồi thêm."
@@ -208,7 +203,13 @@
             },
             {
               "group": "nice",
-              "items": []
+              "items": [
+                {
+                  "id": "backup-magazine",
+                  "qty": "1",
+                  "why": "1 cái = 2 lượt Secondary. Secondary vốn hồi ngắn, 2 Alien Head (×0,56) rồi Purity −2 giây kéo về sát đáy 0,5 giây, nên lượt thêm gần như không dùng tới."
+                }
+              ]
             },
             {
               "group": "avoid",
@@ -1400,11 +1401,6 @@
                   "id": "armor-piercing-rounds",
                   "qty": "5",
                   "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
-                },
-                {
-                  "id": "backup-magazine",
-                  "qty": "1–3",
-                  "why": "Dồn lượt để xả loạt lúc gặp boss. Lượt hồi lần lượt từng cái nên thêm nhiều không bắn nhanh hơn."
                 }
               ]
             },
@@ -1445,6 +1441,11 @@
                   "id": "brainstalks",
                   "qty": "1",
                   "why": "Hồi chiêu đã gần đáy, Brainstalks chỉ giúp bắn nhanh hơn chút khi giết elite. 1 cái = 4 giây không hồi chiêu sau mỗi lần giết elite."
+                },
+                {
+                  "id": "backup-magazine",
+                  "qty": "1",
+                  "why": "1 cái = 2 phát Phase Round liền. Purity + Alien Head đã đưa hồi chiêu về đáy 0,5 giây và lượt hồi lần lượt từng cái, nên thêm lượt không bắn nhanh hơn."
                 }
               ]
             },
@@ -3030,8 +3031,8 @@
               "items": [
                 {
                   "id": "backup-magazine",
-                  "qty": "1–3",
-                  "why": "Mỗi cái +1 Nano-Bomb. Chỉ phát đầu kích Band (hồi 10 giây), các phát sau vẫn to."
+                  "qty": "1",
+                  "why": "1 cái = 2 quả Nano-Bomb (hồi 5 giây). Chỉ quả đầu kích Band (hồi 10 giây), quả sau vẫn to; quả thứ 3 thì Band chưa hồi, không đáng."
                 }
               ]
             },
@@ -4107,11 +4108,6 @@
               "group": "power",
               "items": [
                 {
-                  "id": "backup-magazine",
-                  "qty": "∞",
-                  "why": "Mỗi cái +1 lượt Ravenous Bite, chồng Blight nhanh hơn."
-                },
-                {
                   "id": "hardlight-afterburner",
                   "qty": "1",
                   "why": "Caustic Leap gốc 2 lượt, hồi 6 giây: 1 cái = 4 lượt; ×0,67 cùng Alien Head rồi Purity −2 giây là chạm đáy 0,5 giây. Cái thứ 2 chỉ thêm lượt."
@@ -4160,6 +4156,11 @@
                   "id": "delicate-watch",
                   "qty": "3",
                   "why": "Wiki: tăng cả sát thương độc. +20% sát thương mỗi cái: 3 cái = +60% (×1,6). Cái thứ 4 chỉ thêm 20/160 ≈ 12,5%, mà máu xuống dưới 25% là vỡ cả chồng, nên đừng dồn nhiều hơn Focus Crystal."
+                },
+                {
+                  "id": "backup-magazine",
+                  "qty": "1",
+                  "why": "1 cái = 2 lượt Ravenous Bite. Bite hồi 2 giây, Purity −2 giây là chạm đáy 0,5 giây, nên lượt thêm gần như không dùng tới."
                 }
               ]
             },
@@ -4489,8 +4490,8 @@
               "items": [
                 {
                   "id": "backup-magazine",
-                  "qty": "1–2",
-                  "why": "Bắn liền nhiều phát M99 trước khi nạp. Wiki: phát thêm không được +500% của Active Reload, nạp đúng lúc tốt thì không cần."
+                  "qty": "1",
+                  "why": "1 cái = 2 phát M99 liền trước khi nạp. Wiki: phát thêm không được +500% của Active Reload, nạp đúng lúc tốt thì không cần thêm."
                 },
                 {
                   "id": "atg-missile-mk-1",
@@ -4923,8 +4924,8 @@
                 },
                 {
                   "id": "backup-magazine",
-                  "qty": "∞",
-                  "why": "Thêm lượt Slicing Maelstrom mà không làm hồi lâu hơn (wiki)."
+                  "qty": "3",
+                  "why": "Thêm lượt Slicing Maelstrom mà không làm hồi lâu hơn (wiki). Purity đưa hồi chiêu 5 giây còn 3 giây, bằng thời gian 1 quả: 3 cái = 4 quả thả liền, mỗi quả 875%/giây rồi nổ 700%."
                 },
                 {
                   "id": "kjaros-band",
