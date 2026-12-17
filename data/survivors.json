@@ -254,8 +254,8 @@
                 },
                 {
                   "id": "ceremonial-dagger",
-                  "qty": "3",
-                  "why": "Giết là bắn 3 dao tự tìm mục tiêu, mỗi dao 150% (+150% mỗi cái): 3 cái = 3 × 450%. Cái thứ 3 còn +50%, đồ đỏ hiếm nên dừng ở đây."
+                  "qty": "3–5",
+                  "why": "Giết là bắn 3 dao tự tìm mục tiêu, mỗi dao 150% (+150% mỗi cái), cộng thẳng: 3 cái = 3 × 450%, 5 cái = 3 × 750%."
                 }
               ]
             },
@@ -2025,8 +2025,8 @@
                 },
                 {
                   "id": "ceremonial-dagger",
-                  "qty": "1",
-                  "why": "Giết là bắn 3 dao tự tìm mục tiêu, mỗi dao 150%. 1 cái là đủ dọn quái yếu quanh con vừa chết."
+                  "qty": "1–2",
+                  "why": "Giết là bắn 3 dao tự tìm mục tiêu, mỗi dao 150% (+150% mỗi cái), cộng thẳng: 1 cái = 3 × 150%, 2 cái = 3 × 300%. Dọn quái yếu quanh con vừa chết."
                 }
               ]
             },
