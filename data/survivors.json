@@ -274,8 +274,8 @@
                 },
                 {
                   "id": "soldiers-syringe",
-                  "qty": "4",
-                  "why": "Giết nhanh hơn thì dây chuyền chạy nhanh hơn. Tốc đánh cộng thẳng: 4 cái = +60%. Cái thứ 5 chỉ thêm 15/160 ≈ 9,4%, kém 1 món trắng sát thương mới (khoảng +10%)."
+                  "qty": "10–15",
+                  "why": "Giết nhanh hơn thì dây chuyền chạy nhanh hơn. +15% tốc đánh mỗi cái, cộng thẳng: 10 cái = +150%, 15 cái = +225%; cái thứ 16 chỉ thêm 15/325 ≈ 4,6%."
                 }
               ]
             },
@@ -349,8 +349,8 @@
               "items": [
                 {
                   "id": "soldiers-syringe",
-                  "qty": "7",
-                  "why": "Đánh càng nhanh càng kích nhiều. Tốc đánh cộng thẳng: 7 cái = +105%. Cái thứ 8 chỉ thêm 15/205 ≈ 7,3%, chưa bằng nửa cái đầu, nên dồn sang món khác."
+                  "qty": "15–20",
+                  "why": "Đánh càng nhanh càng kích nhiều. +15% tốc đánh mỗi cái, cộng thẳng: 15 cái = +225%, 20 cái = +300%; cái thứ 21 chỉ thêm 15/400 ≈ 3,8%."
                 },
                 {
                   "id": "ukulele",
@@ -480,8 +480,8 @@
                 },
                 {
                   "id": "soldiers-syringe",
-                  "qty": "4",
-                  "why": "Meat Hook kích theo đòn đánh, đánh nhanh kích nhiều. Tốc đánh cộng thẳng: 4 cái = +60%. Cái thứ 5 chỉ thêm 15/160 ≈ 9,4%, kém 1 món trắng sát thương mới (khoảng +10%)."
+                  "qty": "10–15",
+                  "why": "Meat Hook kích theo đòn đánh, đánh nhanh kích nhiều. +15% tốc đánh mỗi cái, cộng thẳng: 10 cái = +150%, 15 cái = +225%; cái thứ 16 chỉ thêm 15/325 ≈ 4,6%."
                 },
                 {
                   "id": "ukulele",
@@ -590,8 +590,8 @@
                 },
                 {
                   "id": "soldiers-syringe",
-                  "qty": "4",
-                  "why": "Tốc đánh cộng thẳng: 4 cái = +60%. Cái thứ 5 chỉ thêm 15/160 ≈ 9,4%, kém 1 món trắng sát thương mới (khoảng +10%)."
+                  "qty": "10–15",
+                  "why": "+15% tốc đánh mỗi cái, cộng thẳng: 10 cái = +150%, 15 cái = +225%; cái thứ 16 chỉ thêm 15/325 ≈ 4,6%."
                 }
               ]
             },
@@ -810,8 +810,8 @@
               "items": [
                 {
                   "id": "soldiers-syringe",
-                  "qty": "2",
-                  "why": "Đánh nhanh thì gây hiệu ứng nhanh. Tốc đánh cộng thẳng: 2 cái = +30%. Cái thứ 3 chỉ thêm 15/130 ≈ 11,5%, món phụ nên nhường chỗ cho món chính."
+                  "qty": "5–8",
+                  "why": "Đánh nhanh thì gây hiệu ứng nhanh. +15% tốc đánh mỗi cái, cộng thẳng: 5 cái = +75%, 8 cái = +120%; cái thứ 9 chỉ thêm 15/220 ≈ 6,8%."
                 }
               ]
             },
@@ -902,8 +902,8 @@
               "items": [
                 {
                   "id": "soldiers-syringe",
-                  "qty": "2",
-                  "why": "Đánh nhanh thì Shrimp bắn nhiều. Tốc đánh cộng thẳng: 2 cái = +30%. Cái thứ 3 chỉ thêm 15/130 ≈ 11,5%, món phụ nên nhường chỗ cho món chính."
+                  "qty": "5–8",
+                  "why": "Đánh nhanh thì Shrimp bắn nhiều. +15% tốc đánh mỗi cái, cộng thẳng: 5 cái = +75%, 8 cái = +120%; cái thứ 9 chỉ thêm 15/220 ≈ 6,8%."
                 }
               ]
             },
@@ -1140,8 +1140,8 @@
               "items": [
                 {
                   "id": "soldiers-syringe",
-                  "qty": "7",
-                  "why": "Bắn nhanh hơn là kích đồ nhiều hơn. Suppressive Fire cũng bắn thêm viên. Tốc đánh cộng thẳng: 7 cái = +105%. Cái thứ 8 chỉ thêm 15/205 ≈ 7,3%, chưa bằng nửa cái đầu, nên dồn sang món khác."
+                  "qty": "15–20",
+                  "why": "Bắn nhanh hơn là kích đồ nhiều hơn. Suppressive Fire cũng bắn thêm viên. +15% tốc đánh mỗi cái, cộng thẳng: 15 cái = +225%, 20 cái = +300%; cái thứ 21 chỉ thêm 15/400 ≈ 3,8%."
                 },
                 {
                   "id": "ukulele",
@@ -1263,8 +1263,8 @@
                 },
                 {
                   "id": "soldiers-syringe",
-                  "qty": "7",
-                  "why": "Tốc đánh càng cao, Suppressive Fire bắn càng nhiều viên. Tốc đánh cộng thẳng: 7 cái = +105%. Cái thứ 8 chỉ thêm 15/205 ≈ 7,3%, chưa bằng nửa cái đầu, nên dồn sang món khác."
+                  "qty": "15–20",
+                  "why": "Tốc đánh càng cao, Suppressive Fire bắn càng nhiều viên. +15% tốc đánh mỗi cái, cộng thẳng: 15 cái = +225%, 20 cái = +300%; cái thứ 21 chỉ thêm 15/400 ≈ 3,8%."
                 },
                 {
                   "id": "alien-head",
@@ -1520,8 +1520,8 @@
                 },
                 {
                   "id": "soldiers-syringe",
-                  "qty": "4",
-                  "why": "Bắn loạt nhanh hơn. Tốc đánh cộng thẳng: 4 cái = +60%. Cái thứ 5 chỉ thêm 15/160 ≈ 9,4%, kém 1 món trắng sát thương mới (khoảng +10%)."
+                  "qty": "10–15",
+                  "why": "Bắn loạt nhanh hơn. +15% tốc đánh mỗi cái, cộng thẳng: 10 cái = +150%, 15 cái = +225%; cái thứ 16 chỉ thêm 15/325 ≈ 4,6%."
                 },
                 {
                   "id": "shatterspleen",
@@ -1609,8 +1609,8 @@
               "items": [
                 {
                   "id": "soldiers-syringe",
-                  "qty": "7",
-                  "why": "Bắn nhanh hơn là kích đồ nhiều hơn. Tốc đánh cộng thẳng: 7 cái = +105%. Cái thứ 8 chỉ thêm 15/205 ≈ 7,3%, chưa bằng nửa cái đầu, nên dồn sang món khác."
+                  "qty": "15–20",
+                  "why": "Bắn nhanh hơn là kích đồ nhiều hơn. +15% tốc đánh mỗi cái, cộng thẳng: 15 cái = +225%, 20 cái = +300%; cái thứ 21 chỉ thêm 15/400 ≈ 3,8%."
                 },
                 {
                   "id": "atg-missile-mk-1",
@@ -1791,8 +1791,8 @@
                 },
                 {
                   "id": "soldiers-syringe",
-                  "qty": "2",
-                  "why": "Strafe bắn nhanh hơn giữa các lần Ballista. Tốc đánh cộng thẳng: 2 cái = +30%. Cái thứ 3 chỉ thêm 15/130 ≈ 11,5%, món phụ nên nhường chỗ cho món chính."
+                  "qty": "5–8",
+                  "why": "Strafe bắn nhanh hơn giữa các lần Ballista. +15% tốc đánh mỗi cái, cộng thẳng: 5 cái = +75%, 8 cái = +120%; cái thứ 9 chỉ thêm 15/220 ≈ 6,8%."
                 }
               ]
             },
@@ -1843,8 +1843,8 @@
                 },
                 {
                   "id": "soldiers-syringe",
-                  "qty": "7",
-                  "why": "Nạp đạn nhanh hơn, chảy máu không kịp hết giữa hai loạt bắn. Tốc đánh cộng thẳng: 7 cái = +105%. Cái thứ 8 chỉ thêm 15/205 ≈ 7,3%, chưa bằng nửa cái đầu, nên dồn sang món khác."
+                  "qty": "15–20",
+                  "why": "Nạp đạn nhanh hơn, chảy máu không kịp hết giữa hai loạt bắn. +15% tốc đánh mỗi cái, cộng thẳng: 15 cái = +225%, 20 cái = +300%; cái thứ 21 chỉ thêm 15/400 ≈ 3,8%."
                 }
               ]
             },
@@ -1955,8 +1955,8 @@
                 },
                 {
                   "id": "soldiers-syringe",
-                  "qty": "7",
-                  "why": "Wiki: Lights Out ra nhanh hơn theo tốc đánh, giết liên tục nhanh hơn. Tốc đánh cộng thẳng: 7 cái = +105%. Cái thứ 8 chỉ thêm 15/205 ≈ 7,3%, chưa bằng nửa cái đầu, nên dồn sang món khác."
+                  "qty": "15–20",
+                  "why": "Wiki: Lights Out ra nhanh hơn theo tốc đánh, giết liên tục nhanh hơn. +15% tốc đánh mỗi cái, cộng thẳng: 15 cái = +225%, 20 cái = +300%; cái thứ 21 chỉ thêm 15/400 ≈ 3,8%."
                 }
               ]
             },
@@ -2199,8 +2199,8 @@
                 },
                 {
                   "id": "soldiers-syringe",
-                  "qty": "4",
-                  "why": "Cưa nhanh hơn, thêm nhát mỗi giây. Tốc đánh cộng thẳng: 4 cái = +60%. Cái thứ 5 chỉ thêm 15/160 ≈ 9,4%, kém 1 món trắng sát thương mới (khoảng +10%)."
+                  "qty": "10–15",
+                  "why": "Cưa nhanh hơn, thêm nhát mỗi giây. +15% tốc đánh mỗi cái, cộng thẳng: 10 cái = +150%, 15 cái = +225%; cái thứ 16 chỉ thêm 15/325 ≈ 4,6%."
                 },
                 {
                   "id": "molten-perforator",
@@ -2306,8 +2306,8 @@
               "items": [
                 {
                   "id": "soldiers-syringe",
-                  "qty": "4",
-                  "why": "Bắn Rebar nhanh hơn. Wiki: có tốc đánh thì giữ cả nút bắn và Retool cùng lúc để bắn rất nhanh. Tốc đánh cộng thẳng: 4 cái = +60%. Cái thứ 5 chỉ thêm 15/160 ≈ 9,4%, kém 1 món trắng sát thương mới (khoảng +10%)."
+                  "qty": "10–15",
+                  "why": "Bắn Rebar nhanh hơn. Wiki: có tốc đánh thì giữ cả nút bắn và Retool cùng lúc để bắn rất nhanh. +15% tốc đánh mỗi cái, cộng thẳng: 10 cái = +150%, 15 cái = +225%; cái thứ 16 chỉ thêm 15/325 ≈ 4,6%."
                 },
                 {
                   "id": "armor-piercing-rounds",
@@ -2407,8 +2407,8 @@
               "items": [
                 {
                   "id": "soldiers-syringe",
-                  "qty": "4",
-                  "why": "Rút ngắn khoảng nghỉ 0,3 giây giữa các phát. Tốc đánh cộng thẳng: 4 cái = +60%. Cái thứ 5 chỉ thêm 15/160 ≈ 9,4%, kém 1 món trắng sát thương mới (khoảng +10%)."
+                  "qty": "10–15",
+                  "why": "Rút ngắn khoảng nghỉ 0,3 giây giữa các phát. +15% tốc đánh mỗi cái, cộng thẳng: 10 cái = +150%, 15 cái = +225%; cái thứ 16 chỉ thêm 15/325 ≈ 4,6%."
                 },
                 {
                   "id": "lens-makers-glasses",
@@ -2507,8 +2507,8 @@
                 },
                 {
                   "id": "soldiers-syringe",
-                  "qty": "7",
-                  "why": "Turret bắn nhanh hơn, cả bạn lẫn turret kích đồ nhiều hơn. Tốc đánh cộng thẳng: 7 cái = +105%. Cái thứ 8 chỉ thêm 15/205 ≈ 7,3%, chưa bằng nửa cái đầu, nên dồn sang món khác."
+                  "qty": "15–20",
+                  "why": "Turret bắn nhanh hơn, cả bạn lẫn turret kích đồ nhiều hơn. +15% tốc đánh mỗi cái, cộng thẳng: 15 cái = +225%, 20 cái = +300%; cái thứ 21 chỉ thêm 15/400 ≈ 3,8%."
                 },
                 {
                   "id": "atg-missile-mk-1",
@@ -2766,8 +2766,8 @@
               "items": [
                 {
                   "id": "soldiers-syringe",
-                  "qty": "4",
-                  "why": "Laser của turret đánh nhanh hơn, kích đồ nhiều hơn. Tốc đánh cộng thẳng: 4 cái = +60%. Cái thứ 5 chỉ thêm 15/160 ≈ 9,4%, kém 1 món trắng sát thương mới (khoảng +10%)."
+                  "qty": "10–15",
+                  "why": "Laser của turret đánh nhanh hơn, kích đồ nhiều hơn. +15% tốc đánh mỗi cái, cộng thẳng: 10 cái = +150%, 15 cái = +225%; cái thứ 16 chỉ thêm 15/325 ≈ 4,6%."
                 },
                 {
                   "id": "ukulele",
@@ -2885,8 +2885,8 @@
               "items": [
                 {
                   "id": "soldiers-syringe",
-                  "qty": "4",
-                  "why": "Wiki: tốc đánh giúp Artificer sạc Nano-Bomb nhanh hơn, Flamethrower đốt thêm nhát, và giảm hồi chiêu của Flame Bolt / Plasma Bolt. Tốc đánh cộng thẳng: 4 cái = +60%. Cái thứ 5 chỉ thêm 15/160 ≈ 9,4%, kém 1 món trắng sát thương mới (khoảng +10%)."
+                  "qty": "10–15",
+                  "why": "Wiki: tốc đánh giúp Artificer sạc Nano-Bomb nhanh hơn, Flamethrower đốt thêm nhát, và giảm hồi chiêu của Flame Bolt / Plasma Bolt. +15% tốc đánh mỗi cái, cộng thẳng: 10 cái = +150%, 15 cái = +225%; cái thứ 16 chỉ thêm 15/325 ≈ 4,6%."
                 },
                 {
                   "id": "molten-perforator",
@@ -3003,8 +3003,8 @@
                 },
                 {
                   "id": "soldiers-syringe",
-                  "qty": "4",
-                  "why": "Wiki: tốc đánh giúp Artificer sạc Nano-Bomb nhanh hơn, Flamethrower đốt thêm nhát, và giảm hồi chiêu của Flame Bolt / Plasma Bolt. Tốc đánh cộng thẳng: 4 cái = +60%. Cái thứ 5 chỉ thêm 15/160 ≈ 9,4%, kém 1 món trắng sát thương mới (khoảng +10%)."
+                  "qty": "10–15",
+                  "why": "Wiki: tốc đánh giúp Artificer sạc Nano-Bomb nhanh hơn, Flamethrower đốt thêm nhát, và giảm hồi chiêu của Flame Bolt / Plasma Bolt. +15% tốc đánh mỗi cái, cộng thẳng: 10 cái = +150%, 15 cái = +225%; cái thứ 16 chỉ thêm 15/325 ≈ 4,6%."
                 }
               ]
             },
@@ -3075,8 +3075,8 @@
                 },
                 {
                   "id": "soldiers-syringe",
-                  "qty": "7",
-                  "why": "Wiki: tốc đánh giúp Artificer sạc Nano-Bomb nhanh hơn, Flamethrower đốt thêm nhát, và giảm hồi chiêu của Flame Bolt / Plasma Bolt. Tốc đánh cộng thẳng: 7 cái = +105%. Cái thứ 8 chỉ thêm 15/205 ≈ 7,3%, chưa bằng nửa cái đầu, nên dồn sang món khác."
+                  "qty": "15–20",
+                  "why": "Wiki: tốc đánh giúp Artificer sạc Nano-Bomb nhanh hơn, Flamethrower đốt thêm nhát, và giảm hồi chiêu của Flame Bolt / Plasma Bolt. +15% tốc đánh mỗi cái, cộng thẳng: 15 cái = +225%, 20 cái = +300%; cái thứ 21 chỉ thêm 15/400 ≈ 3,8%."
                 }
               ]
             },
@@ -3377,8 +3377,8 @@
                 },
                 {
                   "id": "soldiers-syringe",
-                  "qty": "2",
-                  "why": "Laser Sword nhanh hơn, nhưng wiki lưu ý tốc đánh làm Whirlwind lướt ngắn hơn. Tốc đánh cộng thẳng: 2 cái = +30%. Cái thứ 3 chỉ thêm 15/130 ≈ 11,5%, món phụ nên nhường chỗ cho món chính."
+                  "qty": "5–8",
+                  "why": "Laser Sword nhanh hơn, nhưng wiki lưu ý tốc đánh làm Whirlwind lướt ngắn hơn. +15% tốc đánh mỗi cái, cộng thẳng: 5 cái = +75%, 8 cái = +120%; cái thứ 9 chỉ thêm 15/220 ≈ 6,8%."
                 }
               ]
             },
@@ -3700,8 +3700,8 @@
               "items": [
                 {
                   "id": "soldiers-syringe",
-                  "qty": "2",
-                  "why": "Inject bắn nhanh hơn, gây hiệu ứng nhanh hơn. Tốc đánh cộng thẳng: 2 cái = +30%. Cái thứ 3 chỉ thêm 15/130 ≈ 11,5%, món phụ nên nhường chỗ cho món chính."
+                  "qty": "5–8",
+                  "why": "Inject bắn nhanh hơn, gây hiệu ứng nhanh hơn. +15% tốc đánh mỗi cái, cộng thẳng: 5 cái = +75%, 8 cái = +120%; cái thứ 9 chỉ thêm 15/220 ≈ 6,8%."
                 }
               ]
             },
@@ -3879,8 +3879,8 @@
                 },
                 {
                   "id": "soldiers-syringe",
-                  "qty": "4",
-                  "why": "Đấm nhanh hơn, giáp ảo đầy nhanh hơn. Wiki: tốc đánh quá cao làm quái nhỏ bị đẩy văng khỏi tầm đấm. Pylon không nhanh hơn theo tốc đánh. Tốc đánh cộng thẳng: 4 cái = +60%. Cái thứ 5 chỉ thêm 15/160 ≈ 9,4%, kém 1 món trắng sát thương mới (khoảng +10%)."
+                  "qty": "8–12",
+                  "why": "Đấm nhanh hơn, giáp ảo đầy nhanh hơn. Wiki: tốc đánh quá cao làm quái nhỏ bị đẩy văng khỏi tầm đấm. Pylon không nhanh hơn theo tốc đánh. +15% tốc đánh mỗi cái, cộng thẳng: 8 cái = +120%, 12 cái = +180%; cái thứ 13 chỉ thêm 15/280 ≈ 5,4%. Vì quái nhỏ dễ văng nên không dồn quá 12 cái."
                 },
                 {
                   "id": "molten-perforator",
@@ -4306,8 +4306,8 @@
               "items": [
                 {
                   "id": "soldiers-syringe",
-                  "qty": "7",
-                  "why": "Gom đạn nhanh hơn (1,2 giây ở tốc đánh gốc), bắn nhiều loạt hơn. Tốc đánh cộng thẳng: 7 cái = +105%. Cái thứ 8 chỉ thêm 15/205 ≈ 7,3%, chưa bằng nửa cái đầu, nên dồn sang món khác."
+                  "qty": "15–20",
+                  "why": "Gom đạn nhanh hơn (1,2 giây ở tốc đánh gốc), bắn nhiều loạt hơn. +15% tốc đánh mỗi cái, cộng thẳng: 15 cái = +225%, 20 cái = +300%; cái thứ 21 chỉ thêm 15/400 ≈ 3,8%."
                 },
                 {
                   "id": "atg-missile-mk-1",
@@ -4569,8 +4569,8 @@
                 },
                 {
                   "id": "soldiers-syringe",
-                  "qty": "4",
-                  "why": "HH44 bắn nhanh hơn. Tốc đánh cộng thẳng: 4 cái = +60%. Cái thứ 5 chỉ thêm 15/160 ≈ 9,4%, kém 1 món trắng sát thương mới (khoảng +10%)."
+                  "qty": "10–15",
+                  "why": "HH44 bắn nhanh hơn. +15% tốc đánh mỗi cái, cộng thẳng: 10 cái = +150%, 15 cái = +225%; cái thứ 16 chỉ thêm 15/325 ≈ 4,6%."
                 },
                 {
                   "id": "molten-perforator",
@@ -4806,8 +4806,8 @@
                 },
                 {
                   "id": "soldiers-syringe",
-                  "qty": "4",
-                  "why": "Drown bắn nhanh hơn; Corrupted Drown gây thêm nhát mỗi giây (wiki). Tốc đánh cộng thẳng: 4 cái = +60%. Cái thứ 5 chỉ thêm 15/160 ≈ 9,4%, kém 1 món trắng sát thương mới (khoảng +10%)."
+                  "qty": "10–15",
+                  "why": "Drown bắn nhanh hơn; Corrupted Drown gây thêm nhát mỗi giây (wiki). +15% tốc đánh mỗi cái, cộng thẳng: 10 cái = +150%, 15 cái = +225%; cái thứ 16 chỉ thêm 15/325 ≈ 4,6%."
                 },
                 {
                   "id": "kjaros-band",
