@@ -945,8 +945,8 @@
                 },
                 {
                   "id": "empathy-cores",
-                  "qty": "2",
-                  "why": "2 Solus Probe, mỗi cái +100% sát thương probe cho mỗi đồng minh: k đồng minh thì ×(1 + số cái × k). 2 cái với 5 đồng minh = ×11; cái thứ 3 chỉ thêm 5/11 ≈ 45%. Đồ boss, phải chia với Queen's Gland."
+                  "qty": "3–5",
+                  "why": "2 Solus Probe, mỗi cái +100% sát thương probe cho mỗi đồng minh: k đồng minh thì ×(1 + số cái × k). Với 5 đồng minh: 3 cái = ×16, 5 cái = ×26; cái thứ 6 chỉ thêm 5/26 ≈ 19,2%. Quá mức này thì dồn đồ boss sang Queen's Gland."
                 },
                 {
                   "id": "queens-gland",
