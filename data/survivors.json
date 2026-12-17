@@ -761,7 +761,7 @@
                 {
                   "id": "symbiotic-scorpion",
                   "qty": "1",
-                  "why": "1 cái đủ thêm 1 loại hiệu ứng xấu cho Death Mark. Mỗi đòn trừ 2 giáp vĩnh viễn: 50 đòn = −100 giáp, địch nhận ×1,5 sát thương. Cái thứ 2 chỉ làm nhanh gấp đôi, đồ đỏ hiếm."
+                  "why": "1 cái đủ thêm 1 loại hiệu ứng xấu cho Death Mark. Mỗi đòn trừ 2 giáp vĩnh viễn; giáp âm thì địch nhận ×(2 − 100/(100 − giáp)): 50 đòn = −100 giáp = ×1,5, tối đa ×2. Cái thứ 2 chỉ giảm giáp nhanh gấp đôi, không thêm loại hiệu ứng mới."
                 }
               ]
             },
@@ -3651,7 +3651,7 @@
                 {
                   "id": "symbiotic-scorpion",
                   "qty": "1",
-                  "why": "1 cái đủ thêm 1 loại hiệu ứng xấu cho Death Mark. Mỗi đòn trừ 2 giáp vĩnh viễn: 50 đòn = −100 giáp, địch nhận ×1,5 sát thương. Cái thứ 2 chỉ làm nhanh gấp đôi, đồ đỏ hiếm."
+                  "why": "1 cái đủ thêm 1 loại hiệu ứng xấu cho Death Mark. Mỗi đòn trừ 2 giáp vĩnh viễn; giáp âm thì địch nhận ×(2 − 100/(100 − giáp)): 50 đòn = −100 giáp = ×1,5, tối đa ×2. Cái thứ 2 chỉ giảm giáp nhanh gấp đôi, không thêm loại hiệu ứng mới."
                 },
                 {
                   "id": "shattering-justice",
@@ -3990,7 +3990,7 @@
                 {
                   "id": "symbiotic-scorpion",
                   "qty": "1",
-                  "why": "1 cái đủ thêm 1 loại hiệu ứng xấu cho Death Mark. Độc bị giáp giảm (wiki), nên giảm giáp là tăng độc. Mỗi đòn trừ 2 giáp vĩnh viễn: 50 đòn = −100 giáp, địch nhận ×1,5 sát thương. Cái thứ 2 chỉ làm nhanh gấp đôi, đồ đỏ hiếm."
+                  "why": "1 cái đủ thêm 1 loại hiệu ứng xấu cho Death Mark. Độc bị giáp giảm (wiki), nên giảm giáp là tăng độc. Mỗi đòn trừ 2 giáp vĩnh viễn; giáp âm thì địch nhận ×(2 − 100/(100 − giáp)): 50 đòn = −100 giáp = ×1,5, tối đa ×2. Cái thứ 2 chỉ giảm giáp nhanh gấp đôi, không thêm loại hiệu ứng mới."
                 },
                 {
                   "id": "shattering-justice",
