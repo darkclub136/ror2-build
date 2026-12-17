@@ -19,7 +19,7 @@ Tra cứu lối chơi và build đồ Risk of Rain 2, cho bản gốc + DLC Surv
 | **Tránh** | Phá build, đừng nhặt (VD món Void làm biến mất món cốt lõi). |
 
 - Ô số lượng: `1`, `3–5`, `10`… hoặc **∞** = càng nhiều càng tốt (cộng dồn tuyến tính, không có trần). Món ∞ hiện thêm "Mỗi cái: +…".
-- Chạm vào dòng item để xem mô tả gốc. Bấm tên món (↗) để mở Wiki.
+- Chạm vào dòng item để xem đầy đủ lý do và mô tả gốc. Bấm tên món (↗) để mở Wiki.
 - Gửi link cho bạn bè được, VD `…/ror2-build/#/any/spam-ten-lua-equipment`.
 
 ## Thêm hoặc sửa build
