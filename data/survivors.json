@@ -4699,8 +4699,8 @@
               "items": [
                 {
                   "id": "voidsent-flame",
-                  "qty": "2",
-                  "why": "Đánh địch còn đầy máu là nổ cột lửa: 260% sát thương gốc, bán kính 12m, mỗi cái thêm +156% và +2,4m. 2 cái = 416%, 14,4m; cái thứ 3 chỉ thêm 156/416 ≈ 37%. Đồ Void hiếm, dành chỗ cho Polylute và Plasma Shrimp."
+                  "qty": "4–6",
+                  "why": "Đánh địch còn đầy máu là nổ cột lửa: 260% sát thương gốc, bán kính 12m, mỗi cái thêm +156% và +2,4m. 4 cái = 728%, 19,2m; 6 cái = 1040%, 24m. Chỉ kích ở đòn đầu mỗi con nên dồn ít hơn Polylute và Plasma Shrimp (tác dụng ở mọi đòn). Mọi Will-o'-the-wisp nhặt sau cũng hoá Voidsent Flame."
                 },
                 {
                   "id": "lysate-cell",
