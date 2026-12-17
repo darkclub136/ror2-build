@@ -49,8 +49,8 @@
                 },
                 {
                   "id": "bottled-chaos",
-                  "qty": "2",
-                  "why": "Mỗi lần dùng equipment kích thêm 1 hiệu ứng equipment ngẫu nhiên mỗi cái: 2 cái = 3 hiệu ứng mỗi lần. Cái thứ 3 chỉ +33%, đồ đỏ hiếm nên dừng ở 2."
+                  "qty": "2–3",
+                  "why": "Mỗi lần dùng equipment kích thêm 1 hiệu ứng equipment ngẫu nhiên mỗi cái, cộng thẳng: 2 cái = 3 hiệu ứng mỗi lần, 3 cái = 4 hiệu ứng."
                 }
               ]
             },
