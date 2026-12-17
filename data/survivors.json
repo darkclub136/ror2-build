@@ -313,8 +313,8 @@
               "items": [
                 {
                   "id": "lens-makers-glasses",
-                  "qty": "10",
-                  "why": "Giết nhanh hơn. Đủ 10 cái là 100% chí mạng, hơn nữa thì phí."
+                  "qty": "5",
+                  "why": "Chí mạng nhân sát thương trung bình ×(1 + tỉ lệ): 5 cái + 1% gốc = 51%, ×1,51; cái thứ 6 chỉ thêm 0,1/1,51 ≈ 7%, kém món trắng sát thương khác chưa có."
                 }
               ]
             },
@@ -422,8 +422,8 @@
                 },
                 {
                   "id": "lens-makers-glasses",
-                  "qty": "10",
-                  "why": "Đủ 10 cái là 100% chí mạng."
+                  "qty": "5",
+                  "why": "Chí mạng nhân sát thương trung bình ×(1 + tỉ lệ): 5 cái + 1% gốc = 51%, ×1,51; cái thứ 6 chỉ thêm 0,1/1,51 ≈ 7%, kém món trắng sát thương khác chưa có."
                 }
               ]
             },
@@ -557,8 +557,8 @@
               "items": [
                 {
                   "id": "lens-makers-glasses",
-                  "qty": "9–10",
-                  "why": "Mỗi cái +10% chí mạng. Shatterspleen cho thêm 5%, Harvester's Scythe và Predatory Instincts mỗi món 5% nữa: có thêm 1 trong 2 món đó thì 9 cái là đủ 100%, không thì 10. Quá 100% là phí."
+                  "qty": "9",
+                  "why": "9 cái (90%) + 1% gốc + Shatterspleen (5%) + Predatory Instincts hoặc Harvester's Scythe (5%) = 101%. Chưa có món 5% thứ hai thì lấy cái thứ 10; quá 100% là phí."
                 },
                 {
                   "id": "shatterspleen",
@@ -707,8 +707,8 @@
               "items": [
                 {
                   "id": "lens-makers-glasses",
-                  "qty": "10",
-                  "why": "Đủ 10 cái là 100% chí mạng."
+                  "qty": "5",
+                  "why": "Chí mạng nhân sát thương trung bình ×(1 + tỉ lệ): 5 cái + 1% gốc = 51%, ×1,51; cái thứ 6 chỉ thêm 0,1/1,51 ≈ 7%, kém món trắng sát thương khác chưa có."
                 }
               ]
             },
@@ -1208,8 +1208,8 @@
               "items": [
                 {
                   "id": "lens-makers-glasses",
-                  "qty": "10",
-                  "why": "Đủ 10 cái là 100% chí mạng, mọi viên gấp đôi sát thương."
+                  "qty": "5",
+                  "why": "Chí mạng nhân sát thương trung bình ×(1 + tỉ lệ): 5 cái + 1% gốc = 51%, ×1,51; cái thứ 6 chỉ thêm 0,1/1,51 ≈ 7%, kém món trắng sát thương khác chưa có."
                 },
                 {
                   "id": "unstable-tesla-coil",
@@ -1320,8 +1320,8 @@
               "items": [
                 {
                   "id": "lens-makers-glasses",
-                  "qty": "10",
-                  "why": "Đủ 10 cái là 100% chí mạng."
+                  "qty": "5",
+                  "why": "Chí mạng nhân sát thương trung bình ×(1 + tỉ lệ): 5 cái + 1% gốc = 51%, ×1,51; cái thứ 6 chỉ thêm 0,1/1,51 ≈ 7%, kém món trắng sát thương khác chưa có."
                 },
                 {
                   "id": "sticky-bomb",
@@ -1384,7 +1384,7 @@
                 {
                   "id": "lens-makers-glasses",
                   "qty": "10",
-                  "why": "Mỗi phát là một đòn lớn, chí mạng gấp đôi. Đủ 10 cái là 100%."
+                  "why": "Mỗi phát là một đòn lớn, chí mạng gấp đôi. Laser Scope chỉ ăn khi chí mạng. Chí mạng gấp đôi sát thương đòn: 10 cái + 1% gốc = 101%, đòn nào cũng chí mạng; quá 100% là phí."
                 },
                 {
                   "id": "laser-scope",
@@ -1492,8 +1492,8 @@
               "items": [
                 {
                   "id": "lens-makers-glasses",
-                  "qty": "9–10",
-                  "why": "Mỗi cái +10% chí mạng. Predatory Instincts và Harvester's Scythe mỗi món cho thêm 5%: có cả hai thì 9 cái là đủ 100%. Quá 100% là phí."
+                  "qty": "9",
+                  "why": "Chí mạng thì Flurry bắn 6 mũi thay vì 3. 9 cái (90%) + 1% gốc + Predatory Instincts (5%) + Shatterspleen hoặc Harvester's Scythe (5%) = 101%. Chưa có món 5% thứ hai thì lấy cái thứ 10; quá 100% là phí."
                 },
                 {
                   "id": "predatory-instincts",
@@ -1675,8 +1675,8 @@
                 },
                 {
                   "id": "lens-makers-glasses",
-                  "qty": "10",
-                  "why": "Đủ 10 cái là 100% chí mạng."
+                  "qty": "5",
+                  "why": "Chí mạng nhân sát thương trung bình ×(1 + tỉ lệ): 5 cái + 1% gốc = 51%, ×1,51; cái thứ 6 chỉ thêm 0,1/1,51 ≈ 7%, kém món trắng sát thương khác chưa có."
                 }
               ]
             },
@@ -1738,7 +1738,7 @@
                 {
                   "id": "lens-makers-glasses",
                   "qty": "10",
-                  "why": "Mỗi phát 900% chí mạng thành 1800%. Đủ 10 cái là 100%."
+                  "why": "Mỗi phát 900% chí mạng thành 1800%. Laser Scope chỉ ăn khi chí mạng. Chí mạng gấp đôi sát thương đòn: 10 cái + 1% gốc = 101%, đòn nào cũng chí mạng; quá 100% là phí."
                 },
                 {
                   "id": "laser-scope",
@@ -1849,8 +1849,8 @@
                 },
                 {
                   "id": "lens-makers-glasses",
-                  "qty": "9–10",
-                  "why": "Backstab chỉ chí mạng khi ở sau lưng; kính giúp chí mạng cả mặt trước. Shatterspleen, Predatory Instincts, Harvester's Scythe mỗi món +5%: có thêm 1 trong 2 món sau thì 9 cái là đủ 100%."
+                  "qty": "9",
+                  "why": "Backstab chỉ chí mạng khi ở sau lưng; kính giúp chí mạng cả mặt trước. 9 cái (90%) + 1% gốc + Shatterspleen (5%) + Predatory Instincts hoặc Harvester's Scythe (5%) = 101%. Chưa có món 5% thứ hai thì lấy cái thứ 10; quá 100% là phí."
                 },
                 {
                   "id": "laser-scope",
@@ -1962,7 +1962,7 @@
                 {
                   "id": "lens-makers-glasses",
                   "qty": "10",
-                  "why": "Chí mạng cả khi không đứng sau lưng. Đủ 10 cái là 100%."
+                  "why": "Chí mạng cả khi không đứng sau lưng. Laser Scope chỉ ăn khi chí mạng. Chí mạng gấp đôi sát thương đòn: 10 cái + 1% gốc = 101%, đòn nào cũng chí mạng; quá 100% là phí."
                 },
                 {
                   "id": "brainstalks",
@@ -2080,7 +2080,7 @@
                 {
                   "id": "lens-makers-glasses",
                   "qty": "10",
-                  "why": "Đủ 10 cái là 100% chí mạng."
+                  "why": "Laser Scope chỉ ăn khi chí mạng. Chí mạng gấp đôi sát thương đòn: 10 cái + 1% gốc = 101%, đòn nào cũng chí mạng; quá 100% là phí."
                 },
                 {
                   "id": "crowbar",
@@ -2308,7 +2308,7 @@
                 {
                   "id": "lens-makers-glasses",
                   "qty": "10",
-                  "why": "Đủ 10 cái là 100% chí mạng."
+                  "why": "Laser Scope chỉ ăn khi chí mạng. Chí mạng gấp đôi sát thương đòn: 10 cái + 1% gốc = 101%, đòn nào cũng chí mạng; quá 100% là phí."
                 },
                 {
                   "id": "laser-scope",
@@ -2404,7 +2404,7 @@
                 {
                   "id": "lens-makers-glasses",
                   "qty": "10",
-                  "why": "Đủ 10 cái là 100% chí mạng."
+                  "why": "Laser Scope chỉ ăn khi chí mạng. Chí mạng gấp đôi sát thương đòn: 10 cái + 1% gốc = 101%, đòn nào cũng chí mạng; quá 100% là phí."
                 },
                 {
                   "id": "laser-scope",
@@ -2658,7 +2658,7 @@
                 {
                   "id": "lens-makers-glasses",
                   "qty": "10",
-                  "why": "Đủ 10 cái là 100% chí mạng."
+                  "why": "Laser Scope chỉ ăn khi chí mạng. Chí mạng gấp đôi sát thương đòn: 10 cái + 1% gốc = 101%, đòn nào cũng chí mạng; quá 100% là phí."
                 },
                 {
                   "id": "laser-scope",
@@ -2978,7 +2978,7 @@
                 {
                   "id": "lens-makers-glasses",
                   "qty": "10",
-                  "why": "Wiki khuyên cho Artificer. Đủ 10 cái là 100% chí mạng."
+                  "why": "Wiki khuyên cho Artificer. Laser Scope chỉ ăn khi chí mạng. Chí mạng gấp đôi sát thương đòn: 10 cái + 1% gốc = 101%, đòn nào cũng chí mạng; quá 100% là phí."
                 },
                 {
                   "id": "laser-scope",
@@ -3085,7 +3085,7 @@
                 {
                   "id": "lens-makers-glasses",
                   "qty": "10",
-                  "why": "Đủ 10 cái là 100% chí mạng."
+                  "why": "Chí mạng gấp đôi sát thương đòn: 10 cái + 1% gốc = 101%, đòn nào cũng chí mạng; quá 100% là phí."
                 },
                 {
                   "id": "crowbar",
@@ -3434,7 +3434,7 @@
                 {
                   "id": "lens-makers-glasses",
                   "qty": "10",
-                  "why": "Đủ 10 cái là 100% chí mạng."
+                  "why": "Chí mạng gấp đôi sát thương đòn: 10 cái + 1% gốc = 101%, đòn nào cũng chí mạng; quá 100% là phí."
                 }
               ]
             },
@@ -3536,7 +3536,7 @@
                 {
                   "id": "lens-makers-glasses",
                   "qty": "10",
-                  "why": "Đủ 10 cái là 100% chí mạng."
+                  "why": "Chí mạng hồi máu nhờ Harvester's Scythe. 10 cái (100%) + 1% gốc + Harvester's Scythe 5% = 106%; 9 cái chỉ 96%."
                 },
                 {
                   "id": "armor-piercing-rounds",
@@ -3770,7 +3770,7 @@
                 {
                   "id": "lens-makers-glasses",
                   "qty": "10",
-                  "why": "Đủ 10 cái là 100% chí mạng."
+                  "why": "Laser Scope chỉ ăn khi chí mạng. Chí mạng gấp đôi sát thương đòn: 10 cái + 1% gốc = 101%, đòn nào cũng chí mạng; quá 100% là phí."
                 },
                 {
                   "id": "laser-scope",
@@ -3921,8 +3921,8 @@
                 },
                 {
                   "id": "lens-makers-glasses",
-                  "qty": "10",
-                  "why": "Pylon chí mạng thì cả 14 lần giật đều chí mạng (wiki)."
+                  "qty": "5",
+                  "why": "Pylon chí mạng thì cả 14 lần giật đều chí mạng (wiki). Chí mạng nhân sát thương trung bình ×(1 + tỉ lệ): 5 cái + 1% gốc = 51%, ×1,51; cái thứ 6 chỉ thêm 0,1/1,51 ≈ 7%, kém món trắng sát thương khác chưa có."
                 }
               ]
             },
@@ -4225,7 +4225,7 @@
                 {
                   "id": "lens-makers-glasses",
                   "qty": "10",
-                  "why": "Đủ 10 cái là 100% chí mạng."
+                  "why": "Laser Scope chỉ ăn khi chí mạng. Chí mạng gấp đôi sát thương đòn: 10 cái + 1% gốc = 101%, đòn nào cũng chí mạng; quá 100% là phí."
                 },
                 {
                   "id": "laser-scope",
@@ -4329,7 +4329,7 @@
                 {
                   "id": "lens-makers-glasses",
                   "qty": "10",
-                  "why": "Đủ 10 cái là 100% chí mạng."
+                  "why": "Chí mạng gấp đôi sát thương đòn: 10 cái + 1% gốc = 101%, đòn nào cũng chí mạng; quá 100% là phí."
                 }
               ]
             },
@@ -4443,11 +4443,6 @@
                   "why": "Áp lên mọi phát trúng điểm yếu. Mỗi cái +100% sát thương chí mạng, điểm yếu ×(2,01 + số Scope): 2 cái = ×4,01; cái thứ 3 chỉ thêm 1/4 = 25%, đồ đỏ hiếm nên lấy món đỏ khác."
                 },
                 {
-                  "id": "lens-makers-glasses",
-                  "qty": "∞",
-                  "why": "Với Railgunner, mỗi 1% chí mạng thành +1% sát thương chí mạng ở điểm yếu (wiki), nên không có trần 100% như tướng khác. Mỗi cái +10%."
-                },
-                {
                   "id": "armor-piercing-rounds",
                   "qty": "∞",
                   "why": "+20% sát thương lên boss mỗi cái."
@@ -4491,6 +4486,11 @@
                   "id": "atg-missile-mk-1",
                   "qty": "∞",
                   "why": "Supercharge có hệ số kích 3,0: tỉ lệ 10% thành 30% mỗi phát (wiki), tên lửa tính theo tổng sát thương phát 4000%."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "1",
+                  "why": "Railgunner không chí mạng ngẫu nhiên: mỗi cái chỉ +10% vào hệ số điểm yếu (×2,01 → ×2,11, +5%; có 2 Laser Scope thì chỉ +2,5%). Crowbar, Armor-Piercing Rounds lợi hơn ngay từ cái đầu, đừng in thêm Lens."
                 }
               ]
             },
@@ -4555,11 +4555,6 @@
                   "why": "Áp lên mọi phát trúng điểm yếu. Mỗi cái +100% sát thương chí mạng, điểm yếu ×(2,01 + số Scope): 2 cái = ×4,01; cái thứ 3 chỉ thêm 1/4 = 25%, đồ đỏ hiếm nên lấy món đỏ khác."
                 },
                 {
-                  "id": "lens-makers-glasses",
-                  "qty": "∞",
-                  "why": "Với Railgunner, mỗi 1% chí mạng thành +1% sát thương chí mạng ở điểm yếu (wiki), nên không có trần 100% như tướng khác. Mỗi cái +10%."
-                },
-                {
                   "id": "soldiers-syringe",
                   "qty": "∞",
                   "why": "HH44 bắn nhanh hơn."
@@ -4613,6 +4608,11 @@
                   "id": "crowbar",
                   "qty": "∞",
                   "why": "+75% sát thương lên địch còn trên 90% máu mỗi cái."
+                },
+                {
+                  "id": "lens-makers-glasses",
+                  "qty": "1",
+                  "why": "Railgunner không chí mạng ngẫu nhiên: mỗi cái chỉ +10% vào hệ số điểm yếu (×2,01 → ×2,11, +5%; có 2 Laser Scope thì chỉ +2,5%). Crowbar, Armor-Piercing Rounds lợi hơn ngay từ cái đầu, đừng in thêm Lens."
                 }
               ]
             },
@@ -4772,8 +4772,8 @@
               "items": [
                 {
                   "id": "lens-makers-glasses",
-                  "qty": "9–10",
-                  "why": "Đủ 100% chí mạng thì mọi phát Drown đều cộng Corruption. Có Predatory Instincts (+5%) thì 9 cái là đủ."
+                  "qty": "10",
+                  "why": "Đủ 100% chí mạng thì mọi phát Drown đều cộng Corruption. 10 cái (100%) + 1% gốc + Predatory Instincts 5% = 106%; 9 cái chỉ 96%."
                 },
                 {
                   "id": "predatory-instincts",
