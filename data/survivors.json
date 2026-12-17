@@ -176,8 +176,8 @@
                 },
                 {
                   "id": "lysate-cell",
-                  "qty": "∞",
-                  "why": "Thêm lượt skill đặc biệt (Special)."
+                  "qty": "1",
+                  "why": "1 cái = 2 lượt Special xả liền. Lượt hồi từng cái một, mà Alien Head + Purity đã kéo hồi chiêu Special xuống thấp, nên lượt thứ 3 ít khi cần."
                 },
                 {
                   "id": "light-flux-pauldron",
@@ -1255,8 +1255,8 @@
               "items": [
                 {
                   "id": "lysate-cell",
-                  "qty": "∞",
-                  "why": "Mỗi cái thêm 1 lượt Suppressive Fire."
+                  "qty": "3",
+                  "why": "3 cái = 4 lượt Suppressive Fire xả liền, khoá địch liên tục khi mở trận. Lượt hồi từng cái một, nên thêm nữa chỉ dài loạt mở màn. Có 1 cái thì Fuel Cell nhặt sau tự thành Lysate Cell, nên in Fuel Cell là cách gom thêm."
                 },
                 {
                   "id": "soldiers-syringe",
@@ -1784,7 +1784,7 @@
                 {
                   "id": "lysate-cell",
                   "qty": "1",
-                  "why": "Thêm 1 lượt Ballista. Lượt thứ 2 không kích Band nhưng vẫn 3 phát 900%."
+                  "why": "1 cái = 2 lượt Ballista. Lượt thứ 2 không kích Band (hồi 10 giây) nhưng vẫn 3 phát 900%."
                 },
                 {
                   "id": "soldiers-syringe",
@@ -1947,8 +1947,8 @@
                 },
                 {
                   "id": "lysate-cell",
-                  "qty": "∞",
-                  "why": "Mỗi cái +1 lượt Lights Out. Lỡ phát nào không giết thì còn lượt bắn tiếp."
+                  "qty": "2",
+                  "why": "2 cái = 3 phát Lights Out liền nhau. Giết là hồi lại mọi lượt, nên lượt thêm chỉ để bắn tiếp khi phát trước không giết: 3 phát × 600% là đủ. Wiki: bấm lại trước khi đạn bay ra thì mất lượt thêm."
                 },
                 {
                   "id": "soldiers-syringe",
@@ -3212,8 +3212,8 @@
                 },
                 {
                   "id": "lysate-cell",
-                  "qty": "∞",
-                  "why": "Mỗi cái +1 lượt Eviscerate."
+                  "qty": "1",
+                  "why": "1 cái = 2 lượt Eviscerate (bất tử 1,3 giây + 0,6 giây mỗi lượt). Purity + Alien Head đã kéo hồi chiêu 6 giây xuống ~1,4 giây, ngang thời gian chém, nên lượt thứ 3 gần như không dùng tới."
                 },
                 {
                   "id": "focus-crystal",
@@ -3334,8 +3334,8 @@
                 },
                 {
                   "id": "lysate-cell",
-                  "qty": "∞",
-                  "why": "Mỗi cái +1 lượt Slicing Winds. Dùng chồng lên nhau được vì skill không khoá Merc."
+                  "qty": "2",
+                  "why": "2 cái = 3 lượt Slicing Winds (hồi 6 giây) phóng liền. Skill không khoá Merc nên 3 lượt chém chồng lên nhau, mỗi lượt 8 nhát kích đồ; thêm nữa chỉ dài loạt mở màn."
                 }
               ]
             },
@@ -4098,8 +4098,8 @@
                 },
                 {
                   "id": "lysate-cell",
-                  "qty": "∞",
-                  "why": "Wiki khuyên cho Blight. Mỗi cái +1 lượt Epidemic."
+                  "qty": "2",
+                  "why": "Wiki khuyên cho Blight. 2 cái = 3 lượt Epidemic, chồng 3 lớp Blight ngay khi mở trận. Purity + Alien Head đã kéo hồi chiêu 10 giây xuống ~2–4 giây, nên thêm lượt ít lợi hơn."
                 }
               ]
             },
@@ -4701,8 +4701,8 @@
                 },
                 {
                   "id": "lysate-cell",
-                  "qty": "∞",
-                  "why": "Thêm lượt Suppress, vẫn là 1 món Void."
+                  "qty": "3",
+                  "why": "Mỗi cái +1 lượt Suppress và +2% Corruption tối thiểu như mọi món Void: 3 cái = 4 lượt, +6%. Có 1 cái thì Fuel Cell nhặt sau tự thành Lysate Cell, nên in Fuel Cell là cách gom thêm."
                 },
                 {
                   "id": "pocket-icbm",
@@ -4918,8 +4918,8 @@
               "items": [
                 {
                   "id": "lysate-cell",
-                  "qty": "∞",
-                  "why": "Thêm lượt Ruin mà không làm Ruin hồi lâu hơn (wiki)."
+                  "qty": "1",
+                  "why": "1 cái = 2 lượt Ruin, không làm Ruin hồi lâu hơn (wiki). Kích Ruin là nổ hết lớp Ruin, nên lượt thứ 2 bấm ngay chỉ còn ít lớp: chỉ cần 1 lượt dự phòng."
                 },
                 {
                   "id": "backup-magazine",
@@ -5041,8 +5041,8 @@
                 },
                 {
                   "id": "lysate-cell",
-                  "qty": "∞",
-                  "why": "Thêm lượt Ruin mà không làm Ruin hồi lâu hơn (wiki)."
+                  "qty": "1",
+                  "why": "1 cái = 2 lượt Ruin, không làm Ruin hồi lâu hơn (wiki). Kích Ruin là nổ hết lớp Ruin, nên lượt thứ 2 bấm ngay chỉ còn ít lớp: chỉ cần 1 lượt dự phòng."
                 },
                 {
                   "id": "armor-piercing-rounds",
