@@ -877,8 +877,8 @@
                 },
                 {
                   "id": "personal-shield-generator",
-                  "qty": "5",
-                  "why": "+8% máu tối đa thành khiên mỗi cái, cộng đều: 5 cái = +40%. Wiki: phần +50% máu của Transcendence không nhân vào món này, nên khiên từ 150% lên 190% máu (cái thứ 5 chỉ thêm 8/182 ≈ 4,4%). Mỗi cái hơn 1 Bison Steak (+25 máu → +37,5 khiên) khi máu trên ~470."
+                  "qty": "10–15",
+                  "why": "+8% máu tối đa thành khiên mỗi cái, cộng đều. Wiki: phần +50% máu của Transcendence không nhân vào món này, nên khiên từ 150% máu lên 230% (10 cái) và 270% (15 cái); cái thứ 16 chỉ thêm 8/270 ≈ 3%. Mỗi cái hơn 1 Bison Steak (+25 máu → +37,5 khiên) khi máu trên ~470."
                 }
               ]
             },
@@ -5034,8 +5034,8 @@
               "items": [
                 {
                   "id": "personal-shield-generator",
-                  "qty": "5",
-                  "why": "+8% máu tối đa thành khiên mỗi cái, cộng đều: 5 cái = +40%. Wiki: phần +50% máu của Transcendence không nhân vào món này, nên khiên từ 150% lên 190% máu (cái thứ 5 chỉ thêm 8/182 ≈ 4,4%). Mỗi cái hơn 1 Bison Steak (+25 máu → +37,5 khiên) khi máu trên ~470; Heretic có 440 máu gốc nên gần như luôn hơn."
+                  "qty": "10–15",
+                  "why": "+8% máu tối đa thành khiên mỗi cái, cộng đều. Wiki: phần +50% máu của Transcendence không nhân vào món này, nên khiên từ 150% máu lên 230% (10 cái) và 270% (15 cái); cái thứ 16 chỉ thêm 8/270 ≈ 3%. Mỗi cái hơn 1 Bison Steak (+25 máu → +37,5 khiên) khi máu trên ~470; Heretic có 440 máu gốc nên gần như luôn hơn."
                 },
                 {
                   "id": "pocket-icbm",
