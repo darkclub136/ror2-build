@@ -249,8 +249,8 @@
                 },
                 {
                   "id": "gasoline",
-                  "qty": "∞",
-                  "why": "Giết là đốt cả bầy xung quanh."
+                  "qty": "5",
+                  "why": "Giết là đốt cả bầy xung quanh. Đốt 150% (+75% mỗi cái), bán kính 12m (+4m): 5 cái = 450%, 28m, phủ gần hết bầy. Cái thứ 6 chỉ thêm +17% sát thương."
                 },
                 {
                   "id": "ceremonial-dagger",
@@ -780,8 +780,8 @@
                 },
                 {
                   "id": "gasoline",
-                  "qty": "∞",
-                  "why": "Đốt cả bầy khi giết."
+                  "qty": "1",
+                  "why": "Giết là đốt cả bầy trong 12m. Death Mark chỉ cần Đốt là 1 loại hiệu ứng, nên 1 cái là đủ."
                 }
               ]
             },
@@ -2873,8 +2873,8 @@
                 },
                 {
                   "id": "gasoline",
-                  "qty": "∞",
-                  "why": "Giết là đốt cả bầy xung quanh, rồi Ignition Tank nhân lên."
+                  "qty": "5",
+                  "why": "Giết là đốt cả bầy, rồi Ignition Tank nhân lên. Đốt 150% (+75% mỗi cái), bán kính 12m (+4m): 5 cái = 450%, 28m. Cái thứ 6 chỉ thêm +17% sát thương."
                 }
               ]
             },
