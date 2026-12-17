@@ -565,8 +565,8 @@
                 },
                 {
                   "id": "shatterspleen",
-                  "qty": "2",
-                  "why": "Đồ boss: 1 cái là mọi đòn chí mạng gây chảy máu (240% sát thương gốc), địch chảy máu nổ khi chết. Mỗi cái +400% sát thương gốc + 15% máu tối đa cho vụ nổ: 2 cái = 800% + 30%, nổ dây chuyền mạnh hơn; cái thứ 3 chỉ thêm 50% vụ nổ. 5% chí mạng không cộng dồn."
+                  "qty": "3–5",
+                  "why": "Đồ boss: 1 cái là mọi đòn chí mạng gây chảy máu (240% sát thương gốc), địch chảy máu nổ khi chết. Mỗi cái +400% sát thương gốc + 15% máu tối đa cho vụ nổ, cộng đều: 3 cái = 1200% + 45%, 5 cái = 2000% + 75%, nổ dây chuyền mạnh hơn; cái thứ 6 chỉ thêm 1/5 = 20% vụ nổ. 5% chí mạng không cộng dồn."
                 },
                 {
                   "id": "laser-scope",
@@ -1525,8 +1525,8 @@
                 },
                 {
                   "id": "shatterspleen",
-                  "qty": "1",
-                  "why": "Đồ boss: 1 cái là mọi mũi chí mạng gây chảy máu, địch chảy máu nổ khi chết 400% sát thương gốc + 15% máu tối đa. Thêm cái chỉ làm vụ nổ to hơn, 5% chí mạng không cộng dồn."
+                  "qty": "2–3",
+                  "why": "Đồ boss: 1 cái là mọi mũi chí mạng gây chảy máu, địch chảy máu nổ khi chết. Mỗi cái +400% sát thương gốc + 15% máu tối đa cho vụ nổ, cộng đều: 2 cái = 800% + 30%, 3 cái = 1200% + 45%, nổ dây chuyền mạnh hơn; cái thứ 4 chỉ thêm 1/3 ≈ 33% vụ nổ. 5% chí mạng không cộng dồn."
                 },
                 {
                   "id": "armor-piercing-rounds",
@@ -1833,8 +1833,8 @@
               "items": [
                 {
                   "id": "shatterspleen",
-                  "qty": "2",
-                  "why": "Đồ boss: 1 cái là mọi đòn chí mạng gây chảy máu (240% sát thương gốc), địch chảy máu nổ khi chết. Mỗi cái +400% sát thương gốc + 15% máu tối đa cho vụ nổ: 2 cái = 800% + 30%, nổ dây chuyền mạnh hơn; cái thứ 3 chỉ thêm 50% vụ nổ. 5% chí mạng không cộng dồn."
+                  "qty": "3–5",
+                  "why": "Đồ boss: 1 cái là mọi đòn chí mạng gây chảy máu (240% sát thương gốc), địch chảy máu nổ khi chết. Mỗi cái +400% sát thương gốc + 15% máu tối đa cho vụ nổ, cộng đều: 3 cái = 1200% + 45%, 5 cái = 2000% + 75%, nổ dây chuyền mạnh hơn; cái thứ 6 chỉ thêm 1/5 = 20% vụ nổ. 5% chí mạng không cộng dồn."
                 },
                 {
                   "id": "tri-tip-dagger",
