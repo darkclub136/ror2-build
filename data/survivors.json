@@ -244,8 +244,8 @@
               "items": [
                 {
                   "id": "will-o-the-wisp",
-                  "qty": "∞",
-                  "why": "Giết là nổ cột lửa. Mỗi cái mạnh hơn và rộng hơn."
+                  "qty": "5",
+                  "why": "Giết là nổ cột lửa 350% (+280% mỗi cái), bán kính 12m (+2,4m): 5 cái = 1470%, 21,6m. Cái thứ 5 còn +24% sát thương, cái thứ 6 chỉ +19%."
                 },
                 {
                   "id": "gasoline",
@@ -2018,8 +2018,8 @@
               "items": [
                 {
                   "id": "will-o-the-wisp",
-                  "qty": "∞",
-                  "why": "Giết là nổ cột lửa lên quái xung quanh, làm yếu con tiếp theo."
+                  "qty": "2",
+                  "why": "Giết là nổ cột lửa lên quái xung quanh, làm yếu con tiếp theo. 2 cái = cột lửa 630% (gốc 350%), bán kính 14,4m."
                 },
                 {
                   "id": "ceremonial-dagger",
@@ -2928,8 +2928,8 @@
               "items": [
                 {
                   "id": "will-o-the-wisp",
-                  "qty": "∞",
-                  "why": "Giết là nổ cột lửa."
+                  "qty": "2",
+                  "why": "Giết là nổ cột lửa. 2 cái = cột lửa 630% (gốc 350%), bán kính 14,4m."
                 }
               ]
             },
