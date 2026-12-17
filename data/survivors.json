@@ -171,8 +171,8 @@
                 },
                 {
                   "id": "hardlight-afterburner",
-                  "qty": "∞",
-                  "why": "Thêm 2 lượt skill né (Utility), giảm 33% hồi chiêu skill đó."
+                  "qty": "1",
+                  "why": "Utility: 1 cái = 3 lượt và hồi chiêu ×0,67; cái thứ 2 chỉ thêm 2 lượt, không giảm hồi thêm."
                 },
                 {
                   "id": "lysate-cell",
@@ -1865,8 +1865,8 @@
                 },
                 {
                   "id": "hardlight-afterburner",
-                  "qty": "∞",
-                  "why": "Mỗi cái +2 lượt Smoke Bomb. Wiki: tàng hình gần như liên tục, tha hồ vòng ra sau lưng địch."
+                  "qty": "1",
+                  "why": "Smoke Bomb: 1 cái = 3 lượt và hồi chiêu ×0,67; cái thứ 2 chỉ thêm 2 lượt, không giảm hồi thêm. Hồi 6 giây còn 4 giây, tính từ lúc bấm nên tàng hình gần như liên tục (wiki)."
                 }
               ]
             },
@@ -1992,8 +1992,8 @@
               "items": [
                 {
                   "id": "hardlight-afterburner",
-                  "qty": "∞",
-                  "why": "Mỗi cái +2 lượt Smoke Bomb. Wiki: tàng hình gần như liên tục, tha hồ vòng ra sau lưng địch."
+                  "qty": "1",
+                  "why": "Smoke Bomb: 1 cái = 3 lượt và hồi chiêu ×0,67; cái thứ 2 chỉ thêm 2 lượt, không giảm hồi thêm. Hồi 6 giây còn 4 giây, tính từ lúc bấm nên tàng hình gần như liên tục (wiki)."
                 },
                 {
                   "id": "tougher-times",
@@ -2100,8 +2100,8 @@
               "items": [
                 {
                   "id": "hardlight-afterburner",
-                  "qty": "∞",
-                  "why": "Mỗi cái +2 lượt Smoke Bomb. Wiki: tàng hình gần như liên tục, tha hồ vòng ra sau lưng địch."
+                  "qty": "1",
+                  "why": "Smoke Bomb: 1 cái = 3 lượt và hồi chiêu ×0,67; cái thứ 2 chỉ thêm 2 lượt, không giảm hồi thêm. Hồi 6 giây còn 4 giây, tính từ lúc bấm nên tàng hình gần như liên tục (wiki)."
                 },
                 {
                   "id": "tougher-times",
@@ -2644,8 +2644,8 @@
               "items": [
                 {
                   "id": "hardlight-afterburner",
-                  "qty": "∞",
-                  "why": "Mỗi cái +2 lao tích trữ, phóng một loạt to hơn."
+                  "qty": "2",
+                  "why": "Purity đã đưa hồi chiêu về đáy 0,5 giây, nên phần giảm 33% vô ích; chỉ còn +2 lao mỗi loạt. 2 cái = 8 lao (gốc 4) × 500%, loạt mở màn gấp đôi."
                 },
                 {
                   "id": "kjaros-band",
@@ -3192,8 +3192,8 @@
                 },
                 {
                   "id": "hardlight-afterburner",
-                  "qty": "∞",
-                  "why": "Mỗi cái +2 lượt Blinding Assault, lần lướt nào cũng bất tử."
+                  "qty": "1",
+                  "why": "1 cái = 3 lượt Blinding Assault, hồi 8 giây ×0,67; cùng 2 Alien Head (×0,56) và Purity (−2 giây) còn ~1 giây mỗi lượt. Mỗi lượt lướt tối đa 3 lần, mỗi lần bất tử 0,6 giây, nên gần như bất tử liên tục (wiki). Cái thứ 2 chỉ thêm 2 lượt, không giảm hồi thêm."
                 }
               ]
             },
@@ -4113,8 +4113,8 @@
                 },
                 {
                   "id": "hardlight-afterburner",
-                  "qty": "∞",
-                  "why": "Mỗi cái +2 lượt Caustic Leap, mỗi cú nhảy gây độc."
+                  "qty": "1",
+                  "why": "Caustic Leap gốc 2 lượt, hồi 6 giây: 1 cái = 4 lượt; ×0,67 cùng Alien Head rồi Purity −2 giây là chạm đáy 0,5 giây. Cái thứ 2 chỉ thêm lượt."
                 },
                 {
                   "id": "brainstalks",
@@ -4224,8 +4224,8 @@
                 },
                 {
                   "id": "hardlight-afterburner",
-                  "qty": "1–2",
-                  "why": "Orbital Probe là skill Utility: theo mô tả món, mỗi cái +2 lượt dùng, và giảm 33% hồi chiêu. Lượt thêm không kích Band (hồi 10 giây) nhưng vẫn 1000% mỗi quả."
+                  "qty": "1",
+                  "why": "Orbital Probe là skill Utility: 1 cái = thêm 2 lượt (theo mô tả món), hồi 11 giây ×0,67 ≈ 7,4 giây; cái thứ 2 không giảm hồi thêm. Lượt thêm không kích Band (hồi 10 giây) nhưng vẫn 1000% mỗi quả."
                 },
                 {
                   "id": "crowbar",
@@ -4948,8 +4948,8 @@
               "items": [
                 {
                   "id": "hardlight-afterburner",
-                  "qty": "∞",
-                  "why": "Thêm lượt Shadowfade: thêm lần tàng hình và hồi máu."
+                  "qty": "1",
+                  "why": "Shadowfade: 1 cái = 3 lượt và hồi chiêu ×0,67; cái thứ 2 chỉ thêm 2 lượt, không giảm hồi thêm. Mỗi lượt là thêm lần tàng hình và hồi máu."
                 },
                 {
                   "id": "titanic-knurl",
