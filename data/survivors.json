@@ -622,8 +622,8 @@
               "items": [
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "3",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 3 cái = +60%, đánh boss ×1,6. Cái thứ 4 chỉ thêm 20/160 ≈ 12,5% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 }
               ]
             },
@@ -673,8 +673,8 @@
               "items": [
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "Band là build đánh boss: +20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "Band là build đánh boss: +20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 },
                 {
                   "id": "alien-head",
@@ -1394,8 +1394,8 @@
                 },
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 },
                 {
                   "id": "backup-magazine",
@@ -1523,8 +1523,8 @@
                 },
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 }
               ]
             },
@@ -1733,8 +1733,8 @@
               "items": [
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "Build đánh boss: +20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "Build đánh boss: +20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 },
                 {
                   "id": "lens-makers-glasses",
@@ -1895,8 +1895,8 @@
               "items": [
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "3",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 3 cái = +60%, đánh boss ×1,6. Cái thứ 4 chỉ thêm 20/160 ≈ 12,5% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 }
               ]
             },
@@ -1977,8 +1977,8 @@
                 },
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 }
               ]
             },
@@ -2070,8 +2070,8 @@
               "items": [
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 },
                 {
                   "id": "laser-scope",
@@ -2303,8 +2303,8 @@
                 },
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 },
                 {
                   "id": "lens-makers-glasses",
@@ -2414,8 +2414,8 @@
                 },
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 }
               ]
             },
@@ -2653,8 +2653,8 @@
                 },
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 },
                 {
                   "id": "lens-makers-glasses",
@@ -2988,8 +2988,8 @@
                 },
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 },
                 {
                   "id": "soldiers-syringe",
@@ -3424,8 +3424,8 @@
                 },
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 },
                 {
                   "id": "crowbar",
@@ -3541,8 +3541,8 @@
                 },
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 },
                 {
                   "id": "harvesters-scythe",
@@ -3760,8 +3760,8 @@
                 },
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 },
                 {
                   "id": "crowbar",
@@ -3997,8 +3997,8 @@
                 },
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 },
                 {
                   "id": "delicate-watch",
@@ -4119,8 +4119,8 @@
                 },
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 }
               ]
             },
@@ -4210,8 +4210,8 @@
               "items": [
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 },
                 {
                   "id": "hardlight-afterburner",
@@ -4445,8 +4445,8 @@
                 },
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 },
                 {
                   "id": "predatory-instincts",
@@ -4808,8 +4808,8 @@
                 },
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 }
               ]
             },
@@ -4928,8 +4928,8 @@
                 },
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 }
               ]
             },
@@ -5036,8 +5036,8 @@
                 },
                 {
                   "id": "armor-piercing-rounds",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên boss mỗi cái."
+                  "qty": "5",
+                  "why": "+20% lên boss mỗi cái, cộng thẳng: 5 cái = +100%, đánh boss ×2. Cái thứ 6 chỉ thêm 20/200 ≈ 10% và chỉ với boss, kém 1 món trắng mới tính cho mọi địch."
                 }
               ]
             },
