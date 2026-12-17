@@ -872,8 +872,8 @@
                 },
                 {
                   "id": "titanic-knurl",
-                  "qty": "∞",
-                  "why": "Tăng máu, tức là tăng khiên."
+                  "qty": "2",
+                  "why": "+40 máu tối đa và +1,6 hp/s mỗi cái, cộng đều: 2 cái = +80 máu, +3,2 hp/s. Có Transcendence thì máu thành khiên, còn được +50%: 2 cái ≈ +120 khiên. Phần hồi máu vô dụng vì máu chỉ còn 1. Đồ boss (Stone Titan), khó gom nhiều."
                 },
                 {
                   "id": "pocket-icbm",
@@ -1038,8 +1038,8 @@
                 },
                 {
                   "id": "titanic-knurl",
-                  "qty": "∞",
-                  "why": "Tăng máu và hồi máu."
+                  "qty": "3",
+                  "why": "+40 máu tối đa và +1,6 hp/s mỗi cái, cộng đều: 3 cái = +120 máu, +4,8 hp/s. Máu thêm làm Medkit và Bustling Fungus (tính theo % máu) hồi nhiều hơn. Đồ boss (Stone Titan), khó gom nhiều."
                 }
               ]
             },
@@ -3571,8 +3571,8 @@
                 },
                 {
                   "id": "titanic-knurl",
-                  "qty": "∞",
-                  "why": "Thêm máu tối đa và hồi máu liên tục."
+                  "qty": "2",
+                  "why": "+40 máu tối đa và +1,6 hp/s mỗi cái, cộng đều: 2 cái = +80 máu, +3,2 hp/s. Đồ boss (Stone Titan), khó gom nhiều."
                 },
                 {
                   "id": "bison-steak",
@@ -3795,8 +3795,8 @@
               "items": [
                 {
                   "id": "titanic-knurl",
-                  "qty": "∞",
-                  "why": "Scrap Barrier cho giáp ảo theo 5% máu tối đa mỗi lần đấm trúng: thêm máu là thêm giáp ảo."
+                  "qty": "2",
+                  "why": "+40 máu tối đa và +1,6 hp/s mỗi cái, cộng đều: 2 cái = +80 máu, +3,2 hp/s. Scrap Barrier cho giáp ảo theo 5% máu tối đa mỗi lần đấm trúng: thêm máu là thêm giáp ảo. Đồ boss (Stone Titan), khó gom nhiều."
                 },
                 {
                   "id": "bison-steak",
@@ -3898,8 +3898,8 @@
               "items": [
                 {
                   "id": "titanic-knurl",
-                  "qty": "∞",
-                  "why": "Scrap Barrier cho giáp ảo theo 5% máu tối đa mỗi lần đấm trúng: thêm máu là thêm giáp ảo."
+                  "qty": "2",
+                  "why": "+40 máu tối đa và +1,6 hp/s mỗi cái, cộng đều: 2 cái = +80 máu, +3,2 hp/s. Scrap Barrier cho giáp ảo theo 5% máu tối đa mỗi lần đấm trúng: thêm máu là thêm giáp ảo. Đồ boss (Stone Titan), khó gom nhiều."
                 },
                 {
                   "id": "bison-steak",
@@ -4955,8 +4955,8 @@
                 },
                 {
                   "id": "titanic-knurl",
-                  "qty": "∞",
-                  "why": "Thêm máu và hồi máu liên tục, bù phần mất máu."
+                  "qty": "2",
+                  "why": "+40 máu tối đa và +1,6 hp/s mỗi cái, cộng đều: 2 cái = +80 máu, +3,2 hp/s. Knurl hồi cả lúc giao tranh (Cautious Slug thì không), bù một phần mất máu của Heretic. Đồ boss (Stone Titan), khó gom nhiều."
                 },
                 {
                   "id": "bison-steak",
@@ -5063,8 +5063,8 @@
                 },
                 {
                   "id": "titanic-knurl",
-                  "qty": "∞",
-                  "why": "Thêm máu tối đa, tức thêm khiên."
+                  "qty": "2",
+                  "why": "+40 máu tối đa và +1,6 hp/s mỗi cái, cộng đều: 2 cái = +80 máu, +3,2 hp/s. Có Transcendence thì máu thành khiên, còn được +50%: 2 cái ≈ +120 khiên. Phần hồi máu vô dụng vì máu chỉ còn 1. Đồ boss (Stone Titan), khó gom nhiều."
                 },
                 {
                   "id": "repulsion-armor-plate",
