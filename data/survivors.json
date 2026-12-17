@@ -1068,7 +1068,8 @@
                 },
                 {
                   "id": "medkit",
-                  "qty": "∞"
+                  "qty": "3",
+                  "why": "2 giây sau mỗi lần bị đánh hồi 20 + 5% máu tối đa mỗi cái, cộng đều: 3 cái = 20 + 15% mỗi đòn; 2 Rejuvenation Rack (×3) thành 60 máu + 45% mỗi đòn, gần nửa thanh máu; thêm nữa chỉ hồi tràn (Aegis đã đổi phần tràn thành giáp ảo)."
                 },
                 {
                   "id": "cautious-slug",
@@ -3521,8 +3522,8 @@
               "items": [
                 {
                   "id": "medkit",
-                  "qty": "∞",
-                  "why": "Wiki: máu trả cho skill cũng kích Medkit. Mỗi cái hồi thêm 5% máu tối đa sau 2 giây."
+                  "qty": "3",
+                  "why": "Wiki: máu trả cho skill cũng kích Medkit, mỗi lần trả là 1 lần hồi riêng. Seed Barrage trả 15% máu hiện tại, giáp gốc của REX giảm còn 12,5%. Medkit hồi 20 + 5% máu tối đa mỗi cái: 3 cái = 20 máu + 15%, luôn hồi đủ phần trả. Có Rejuvenation Rack thì nhân đôi."
                 },
                 {
                   "id": "leeching-seed",
@@ -3674,8 +3675,8 @@
               "items": [
                 {
                   "id": "medkit",
-                  "qty": "∞",
-                  "why": "Máu trả cho skill cũng kích Medkit (wiki)."
+                  "qty": "2",
+                  "why": "Wiki: máu trả cho skill cũng kích Medkit, mỗi lần trả là 1 lần hồi riêng. Seed Barrage trả 15% máu hiện tại, giáp gốc của REX giảm còn 12,5%. Medkit hồi 20 + 5% máu tối đa mỗi cái: 2 cái = 20 máu + 10%, vẫn đủ bù khi máu tối đa dưới 800 (REX khoảng cấp 18)."
                 },
                 {
                   "id": "repulsion-armor-plate",
