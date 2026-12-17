@@ -2186,8 +2186,8 @@
               "items": [
                 {
                   "id": "focus-crystal",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên địch trong 13m mỗi cái. Cưa là cận chiến nên luôn có."
+                  "qty": "5",
+                  "why": "Cưa là cận chiến nên luôn có. +20% lên địch trong 13m mỗi cái, cộng thẳng: 5 cái = +100% (×2). Cái thứ 6 chỉ thêm 20/200 ≈ 10%, kém 1 món trắng mới."
                 },
                 {
                   "id": "soldiers-syringe",
@@ -2343,8 +2343,8 @@
               "items": [
                 {
                   "id": "focus-crystal",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên địch trong 13m mỗi cái."
+                  "qty": "3",
+                  "why": "+20% lên địch trong 13m mỗi cái, cộng thẳng: 3 cái = +60% (×1,6). Cái thứ 4 chỉ thêm 20/160 ≈ 12,5%, món phụ nên nhường chỗ cho món chính."
                 }
               ]
             },
@@ -3210,8 +3210,8 @@
                 },
                 {
                   "id": "focus-crystal",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên địch trong 13m mỗi cái. Merc đánh cận chiến nên gần như luôn có."
+                  "qty": "5",
+                  "why": "Merc đánh cận chiến nên gần như luôn có. +20% lên địch trong 13m mỗi cái, cộng thẳng: 5 cái = +100% (×2). Cái thứ 6 chỉ thêm 20/200 ≈ 10%, kém 1 món trắng mới."
                 }
               ]
             },
@@ -3301,8 +3301,8 @@
                 },
                 {
                   "id": "focus-crystal",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên địch trong 13m mỗi cái. Merc đánh cận chiến nên gần như luôn có."
+                  "qty": "6",
+                  "why": "Merc đánh cận chiến nên gần như luôn có. +20% lên địch trong 13m mỗi cái, cộng thẳng: 6 cái = +120% (×2,2). Cái thứ 7 chỉ thêm 20/220 ≈ 9,1%, chưa bằng nửa cái đầu."
                 }
               ]
             },
@@ -3419,8 +3419,8 @@
               "items": [
                 {
                   "id": "focus-crystal",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên địch trong 13m mỗi cái. Merc đánh cận chiến nên gần như luôn có."
+                  "qty": "5",
+                  "why": "Merc đánh cận chiến nên gần như luôn có. +20% lên địch trong 13m mỗi cái, cộng thẳng: 5 cái = +100% (×2). Cái thứ 6 chỉ thêm 20/200 ≈ 10%, kém 1 món trắng mới."
                 },
                 {
                   "id": "armor-piercing-rounds",
@@ -3992,8 +3992,8 @@
               "items": [
                 {
                   "id": "focus-crystal",
-                  "qty": "∞",
-                  "why": "Wiki: tăng cả sát thương độc. +20% lên địch trong 13m mỗi cái, Acrid đánh gần nên gần như luôn có."
+                  "qty": "5",
+                  "why": "Wiki: tăng cả sát thương độc. Acrid đánh gần nên gần như luôn có. +20% lên địch trong 13m mỗi cái, cộng thẳng: 5 cái = +100% (×2). Cái thứ 6 chỉ thêm 20/200 ≈ 10%, kém 1 món trắng mới."
                 },
                 {
                   "id": "armor-piercing-rounds",
@@ -4114,8 +4114,8 @@
                 },
                 {
                   "id": "focus-crystal",
-                  "qty": "∞",
-                  "why": "Wiki: tăng cả sát thương độc. +20% lên địch trong 13m mỗi cái, Acrid đánh gần nên gần như luôn có."
+                  "qty": "5",
+                  "why": "Wiki: tăng cả sát thương độc. Acrid đánh gần nên gần như luôn có. +20% lên địch trong 13m mỗi cái, cộng thẳng: 5 cái = +100% (×2). Cái thứ 6 chỉ thêm 20/200 ≈ 10%, kém 1 món trắng mới."
                 },
                 {
                   "id": "armor-piercing-rounds",
@@ -4314,8 +4314,8 @@
               "items": [
                 {
                   "id": "focus-crystal",
-                  "qty": "∞",
-                  "why": "+20% sát thương lên địch trong 13m mỗi cái. Shotgun bắn gần."
+                  "qty": "5",
+                  "why": "Shotgun bắn gần. +20% lên địch trong 13m mỗi cái, cộng thẳng: 5 cái = +100% (×2). Cái thứ 6 chỉ thêm 20/200 ≈ 10%, kém 1 món trắng mới."
                 },
                 {
                   "id": "molten-perforator",
@@ -4838,8 +4838,8 @@
               "items": [
                 {
                   "id": "focus-crystal",
-                  "qty": "∞",
-                  "why": "Corrupted Drown là tia tầm ngắn: +20% sát thương lên địch trong 13m mỗi cái."
+                  "qty": "3",
+                  "why": "Corrupted Drown là tia tầm ngắn nên địch thường trong 13m. +20% lên địch trong 13m mỗi cái, cộng thẳng: 3 cái = +60% (×1,6). Cái thứ 4 chỉ thêm 20/160 ≈ 12,5%, món phụ nên nhường chỗ cho món chính."
                 }
               ]
             },
