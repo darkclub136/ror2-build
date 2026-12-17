@@ -46,6 +46,15 @@
   .ic:hover, .ic:focus-visible, .ic.on { background:#262c38; border-color:var(--r,#888); outline:none; }
   #tip { position:absolute; z-index:10; width:max-content; max-width:min(320px, calc(100vw - 16px)); background:#12151b; border:1px solid var(--line); border-top:3px solid var(--r,#888); border-radius:8px; padding:8px 10px; font-size:13px; box-shadow:0 6px 20px #000a; pointer-events:none; }
   #tip.pin { pointer-events:auto; }
+  #tip .why { color:var(--accent); margin-bottom:4px; }
+  .filters { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 16px; }
+  .chip { display:inline-flex; align-items:center; gap:5px; font-size:13px; padding:3px 10px 3px 6px; background:var(--card); border:1px solid var(--line); border-left:3px solid var(--r,var(--accent)); border-radius:6px; cursor:pointer; user-select:none; }
+  .chip:has(input:not(:checked)) { opacity:.5; }
+  .chip input { margin:0; accent-color:var(--r,var(--accent)); }
+  .ic { position:relative; }
+  .ic .q { position:absolute; right:-3px; bottom:-3px; font-size:13px; font-weight:700; line-height:1.25; padding:0 4px; background:#12151bdd; border:1px solid var(--line); border-radius:4px; }
+  .ic .q.inf { color:var(--accent); border-color:var(--accent); font-size:17px; line-height:1; }
+  .ic .q.x { color:#e5534b; border-color:#e5534b; }
   #tip .name { display:block; font-weight:600; font-size:14px; margin-bottom:4px; }
   .diff { font-size:13px; color:var(--muted); margin:0 0 6px; }
   .diff b { color:var(--accent); letter-spacing:1px; }
@@ -114,7 +123,7 @@
   const showTip = b => {
     const i = ITEMS[b.dataset.id];
     tip.className = i.rarity;
-    tip.innerHTML = `<a class="name" href="${wikiUrl(i)}" target="_blank" rel="noopener">${i.name} ↗</a><div>${i.desc}${i.cooldown ? ` Hồi chiêu ${i.cooldown} giây.` : ""}</div>`;
+    tip.innerHTML = `<a class="name" href="${wikiUrl(i)}" target="_blank" rel="noopener">${i.name} ↗</a>${b.dataset.why ? `<div class="why">${b.dataset.why}</div>` : ""}<div>${i.desc}${i.cooldown ? ` Hồi chiêu ${i.cooldown} giây.` : ""}</div>`;
     tip.hidden = false;
     tip.style.left = tip.style.top = "0px"; // đo ở góc trái, kẻo vị trí cũ sát mép làm khung co lại
     // Đặt dưới icon, sát mép thì kéo vào trong; hết chỗ bên dưới thì lật lên trên.
@@ -176,15 +185,44 @@
         <div class="desc">${i.desc}${i.cooldown ? ` Hồi chiêu ${i.cooldown} giây.` : ""}</div></div>
       ${avoid || e.qty ? `<div class="qty${inf ? " inf" : ""}">${avoid ? "✕" : e.qty}</div>` : ""}</div>`;
   };
+  // Icon kiểu trang Toàn bộ item, góc dưới có số lượng; lý do đi vào tooltip.
+  const icn = (e, avoid) => {
+    const i = ITEMS[e.id], why = (e.why || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+    return `<button class="ic ${i.rarity}" data-id="${i.id}"${why ? ` data-why="${why}"` : ""} aria-label="${i.name}"><img src="img/items/${i.id}.png" alt="" loading="lazy">
+      <span class="q${e.qty === "∞" ? " inf" : ""}${avoid ? " x" : ""}">${avoid ? "✕" : e.qty}</span></button>`;
+  };
+  // Bộ lọc trang build: độ hiếm đang ẩn, xem dạng dòng chi tiết hay lưới icon. Giữ nguyên khi chuyển sang build khác.
+  const VIEW = { hide: new Set(), detail: true };
+  const SHORT = { common: "Trắng", uncommon: "Xanh lá", legendary: "Đỏ", boss: "Boss", void: "Void", lunar: "Lunar",
+    equipment: "Equipment", lunar_equipment: "Equipment Lunar", elite: "Elite" };
+  let CUR = null;
   function build(s, st) {
+    CUR = [s, st];
     document.title = `RoR2 Build – ${st.name}`;
+    const rar = e => ITEMS[e.id]?.rarity;
+    const present = Object.keys(SHORT).filter(r => st.build.some(g => g.items.some(e => rar(e) === r)));
+    const groups = st.build.map(g => ({ ...g, items: g.items.filter(e => rar(e) && !VIEW.hide.has(rar(e))) })).filter(g => g.items.length);
     app.innerHTML = `<h1><a class="back" href="#/${s.id}">← ${s.name}</a>${st.name}</h1>${stars(st)}
-      <p class="legend"><b>∞</b> = càng nhiều càng tốt (cộng dồn tuyến tính, không có trần). Chạm vào dòng để xem đầy đủ lý do và mô tả gốc, bấm tên món (↗) để mở Wiki.</p>
+      <p class="legend"><b>∞</b> = càng nhiều càng tốt (cộng dồn tuyến tính, không có trần). ${VIEW.detail
+        ? "Chạm vào dòng để xem đầy đủ lý do và mô tả gốc, bấm tên món (↗) để mở Wiki."
+        : "Di chuột vào món để xem lý do và chức năng, bấm (hoặc chạm) để giữ khung."}</p>
       <p>${st.desc}</p>${st.skills ? `<p class="skills">${st.skills}</p>` : ""}
-      ${st.build.filter(g => g.items.length).map(g => `<section class="group ${g.group}">
+      <div class="filters">${present.map(r => `<label class="chip ${r}"><input type="checkbox" data-r="${r}"${VIEW.hide.has(r) ? "" : " checked"}>${SHORT[r]}</label>`).join("")}
+        <label class="chip detail"><input type="checkbox" data-detail${VIEW.detail ? " checked" : ""}>Chi tiết</label></div>
+      ${groups.length ? groups.map(g => `<section class="group ${g.group}">
         <h2>${GROUPS[g.group][0]}</h2><p class="hint">${GROUPS[g.group][1]}</p>
-        <div class="rows">${g.items.map(e => row(e, g.group === "avoid")).join("")}</div></section>`).join("")}`;
+        ${VIEW.detail ? `<div class="rows">${g.items.map(e => row(e, g.group === "avoid")).join("")}</div>`
+          : `<div class="icons">${g.items.map(e => icn(e, g.group === "avoid")).join("")}</div>`}</section>`).join("")
+        : `<p class="empty">Bộ lọc đang ẩn hết món, tick lại độ hiếm ở trên.</p>`}`;
   }
+  app.addEventListener("change", e => {
+    const c = e.target;
+    if (!CUR || !c.closest(".filters")) return;
+    if (c.dataset.r) c.checked ? VIEW.hide.delete(c.dataset.r) : VIEW.hide.add(c.dataset.r);
+    else VIEW.detail = c.checked;
+    hideTip(); build(...CUR);
+    app.querySelector(c.dataset.r ? `[data-r="${c.dataset.r}"]` : "[data-detail]")?.focus(); // giữ chỗ cho người dùng bàn phím
+  });
 
   // Chạm/bấm vào dòng item (trừ link tên) thì hiện/ẩn mô tả gốc. Enter cũng được, cho bàn phím.
   const toggleDesc = e => {
