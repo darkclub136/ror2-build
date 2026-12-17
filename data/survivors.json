@@ -3250,8 +3250,8 @@
                 },
                 {
                   "id": "delicate-watch",
-                  "qty": "∞",
-                  "why": "+20% sát thương mỗi cái, vỡ khi máu xuống dưới 25%. Merc bất tử nhiều nên giữ được lâu."
+                  "qty": "3",
+                  "why": "Merc bất tử nhiều nên giữ được lâu. +20% sát thương mỗi cái: 3 cái = +60% (×1,6). Cái thứ 4 chỉ thêm 20/160 ≈ 12,5%, mà máu xuống dưới 25% là vỡ cả chồng, nên đừng dồn nhiều hơn Focus Crystal."
                 }
               ]
             },
@@ -3464,8 +3464,8 @@
               "items": [
                 {
                   "id": "delicate-watch",
-                  "qty": "∞",
-                  "why": "+20% sát thương mỗi cái, vỡ khi máu xuống dưới 25%."
+                  "qty": "3",
+                  "why": "+20% sát thương mỗi cái: 3 cái = +60% (×1,6). Cái thứ 4 chỉ thêm 20/160 ≈ 12,5%, mà máu xuống dưới 25% là vỡ cả chồng, nên đừng dồn nhiều hơn Focus Crystal."
                 },
                 {
                   "id": "leeching-seed",
@@ -4002,8 +4002,8 @@
                 },
                 {
                   "id": "delicate-watch",
-                  "qty": "∞",
-                  "why": "Wiki: tăng cả sát thương độc. +20% mỗi cái, vỡ khi máu xuống dưới 25%."
+                  "qty": "4",
+                  "why": "Wiki: tăng cả sát thương độc. +20% sát thương mỗi cái: 4 cái = +80% (×1,8). Cái thứ 5 chỉ thêm 20/180 ≈ 11,1%, mà máu xuống dưới 25% là vỡ cả chồng, nên đừng dồn nhiều hơn Focus Crystal."
                 },
                 {
                   "id": "tri-tip-dagger",
@@ -4149,8 +4149,8 @@
               "items": [
                 {
                   "id": "delicate-watch",
-                  "qty": "∞",
-                  "why": "Wiki: tăng cả sát thương độc. +20% mỗi cái, vỡ khi máu xuống dưới 25%."
+                  "qty": "3",
+                  "why": "Wiki: tăng cả sát thương độc. +20% sát thương mỗi cái: 3 cái = +60% (×1,6). Cái thứ 4 chỉ thêm 20/160 ≈ 12,5%, mà máu xuống dưới 25% là vỡ cả chồng, nên đừng dồn nhiều hơn Focus Crystal."
                 }
               ]
             },
