@@ -4312,7 +4312,7 @@
                 {
                   "id": "atg-missile-mk-1",
                   "qty": "4",
-                  "why": "8 viên mỗi phát, viên nào cũng có thể bắn tên lửa. Mỗi cái 10% × 300% = +30% sát thương mỗi đòn hệ số kích 1,0: 4 cái = +120%. Cái thứ 5 chỉ thêm 30/220 ≈ 13,6%, chưa bằng nửa cái đầu."
+                  "why": "8 viên mỗi phát, viên nào cũng có thể bắn tên lửa. Vulcan Shotgun hệ số kích 0,75 (wiki): mỗi cái 10% × 0,75 × 300% = +22,5% sát thương mỗi viên. 4 cái = +90%; cái thứ 5 chỉ thêm 22,5/190 ≈ 12%, chưa bằng nửa cái đầu."
                 },
                 {
                   "id": "ukulele",
