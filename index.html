@@ -40,6 +40,7 @@
   .legend { color:var(--muted); font-size:13px; margin:-6px 0 16px; }
   .legend b { color:var(--accent); }
   .group { margin:0 0 18px; }
+  .items-title { margin-top:32px; }
   .diff { font-size:13px; color:var(--muted); margin:0 0 6px; }
   .diff b { color:var(--accent); letter-spacing:1px; }
   .diff b span { color:var(--line); }
@@ -84,8 +85,17 @@
     document.title = "RoR2 Build – Chọn tướng";
     app.innerHTML = `<h1>Chọn tướng</h1><div class="grid">${SURVIVORS.map(s => `
       <a class="hero${s.generic ? " generic" : ""}" href="#/${s.id}">${icon(s)}<div>${s.name}${tags(s)}</div>
-        <div class="count">${s.styles.length ? s.styles.length + " lối chơi" : "Đang cập nhật"}</div></a>`).join("")}</div>`;
+        <div class="count">${s.styles.length ? s.styles.length + " lối chơi" : "Đang cập nhật"}</div></a>`).join("")}</div>
+      <h1 class="items-title">Toàn bộ item</h1><p class="legend">Chạm vào món để xem nó làm gì, bấm tên (↗) để mở Wiki.</p>
+      ${Object.entries(RARITY).map(([r, label]) => {
+        const list = Object.values(ITEMS).filter(i => i.rarity === r);
+        return list.length ? `<section class="group"><h2>${label}</h2><p class="hint">${list.length} món</p>
+          <div class="rows">${list.map(i => row({ id: i.id })).join("")}</div></section>` : "";
+      }).join("")}`;
   }
+  // Thứ tự và tên nhóm độ hiếm ở danh sách item trang chủ (giá trị rarity trong items.json).
+  const RARITY = { common: "Thường (trắng)", uncommon: "Không phổ biến (xanh lá)", legendary: "Huyền thoại (đỏ)", boss: "Boss (vàng)",
+    void: "Void (tím)", lunar: "Lunar (xanh dương)", equipment: "Equipment", lunar_equipment: "Equipment Lunar", elite: "Equipment Elite" };
 
   // Món chủ chốt: lấy tên, độ hiếm, link Wiki từ data/items.json theo id.
   const core = st => st.core ? `<div class="chips">${st.core.map(id => ITEMS[id]).filter(Boolean).map(i => `
@@ -123,8 +133,8 @@
     return `<div class="row ${i.rarity}" tabindex="0" aria-expanded="false"><img src="img/items/${i.id}.png" alt="" loading="lazy">
       <div class="info"><a class="name" ${link}>${i.name} ↗</a>
         ${e.why ? `<div class="why">${e.why}</div>` : ""}${per ? `<div class="per">Mỗi cái: ${per}</div>` : ""}
-        <div class="desc">${i.desc}</div></div>
-      <div class="qty${inf ? " inf" : ""}">${avoid ? "✕" : e.qty || ""}</div></div>`;
+        <div class="desc">${i.desc}${i.cooldown ? ` Hồi chiêu ${i.cooldown} giây.` : ""}</div></div>
+      ${avoid || e.qty ? `<div class="qty${inf ? " inf" : ""}">${avoid ? "✕" : e.qty}</div>` : ""}</div>`;
   };
   function build(s, st) {
     document.title = `RoR2 Build – ${st.name}`;
