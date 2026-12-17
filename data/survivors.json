@@ -756,8 +756,8 @@
                 },
                 {
                   "id": "symbiotic-scorpion",
-                  "qty": "∞",
-                  "why": "Giảm giáp vĩnh viễn mỗi đòn, mỗi cái giảm thêm."
+                  "qty": "1",
+                  "why": "1 cái đủ thêm 1 loại hiệu ứng xấu cho Death Mark. Mỗi đòn trừ 2 giáp vĩnh viễn: 50 đòn = −100 giáp, địch nhận ×1,5 sát thương. Cái thứ 2 chỉ làm nhanh gấp đôi, đồ đỏ hiếm."
                 }
               ]
             },
@@ -3638,8 +3638,8 @@
               "items": [
                 {
                   "id": "symbiotic-scorpion",
-                  "qty": "∞",
-                  "why": "Giảm giáp vĩnh viễn mỗi đòn, mỗi cái giảm thêm 2."
+                  "qty": "1",
+                  "why": "1 cái đủ thêm 1 loại hiệu ứng xấu cho Death Mark. Mỗi đòn trừ 2 giáp vĩnh viễn: 50 đòn = −100 giáp, địch nhận ×1,5 sát thương. Cái thứ 2 chỉ làm nhanh gấp đôi, đồ đỏ hiếm."
                 },
                 {
                   "id": "shattering-justice",
@@ -3976,8 +3976,8 @@
                 },
                 {
                   "id": "symbiotic-scorpion",
-                  "qty": "∞",
-                  "why": "Giảm giáp vĩnh viễn mỗi đòn, mỗi cái giảm thêm 2. Độc bị giáp giảm (wiki), nên giảm giáp là tăng độc."
+                  "qty": "1",
+                  "why": "1 cái đủ thêm 1 loại hiệu ứng xấu cho Death Mark. Độc bị giáp giảm (wiki), nên giảm giáp là tăng độc. Mỗi đòn trừ 2 giáp vĩnh viễn: 50 đòn = −100 giáp, địch nhận ×1,5 sát thương. Cái thứ 2 chỉ làm nhanh gấp đôi, đồ đỏ hiếm."
                 },
                 {
                   "id": "shattering-justice",
