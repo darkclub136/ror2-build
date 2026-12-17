@@ -284,8 +284,8 @@
               "items": [
                 {
                   "id": "topaz-brooch",
-                  "qty": "4",
-                  "why": "Mỗi cái +15 giáp ảo mỗi lần giết: 4 cái = 60. Build giết liên tục nên giáp ảo được nạp lại liên tục. Số này không tăng theo cấp nên cuối game yếu dần."
+                  "qty": "8–12",
+                  "why": "Mỗi cái +15 giáp ảo mỗi lần giết, cộng thẳng: 8 cái = 120, 12 cái = 180. Build giết liên tục nên giáp ảo được nạp lại liên tục. Số này không tăng theo cấp, nhưng mỗi đợt giết hàng loạt nạp lại theo số con chết."
                 },
                 {
                   "id": "interstellar-desk-plant",
@@ -1093,8 +1093,8 @@
                 },
                 {
                   "id": "topaz-brooch",
-                  "qty": "2",
-                  "why": "Mỗi cái +15 giáp ảo mỗi lần giết: 2 cái = 30. Không tăng theo cấp và build này không giết nhanh, nên chỉ nhặt khi gặp."
+                  "qty": "3–5",
+                  "why": "Mỗi cái +15 giáp ảo mỗi lần giết, cộng thẳng: 3 cái = 45, 5 cái = 75. Không tăng theo cấp và build này không giết nhanh, nên không dồn nhiều."
                 }
               ]
             },
