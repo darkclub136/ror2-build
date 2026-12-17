@@ -3260,8 +3260,8 @@
                 },
                 {
                   "id": "delicate-watch",
-                  "qty": "3",
-                  "why": "Merc bất tử nhiều nên giữ được lâu. +20% sát thương mỗi cái: 3 cái = +60% (×1,6). Cái thứ 4 chỉ thêm 20/160 ≈ 12,5%, mà máu xuống dưới 25% là vỡ cả chồng, nên đừng dồn nhiều hơn Focus Crystal."
+                  "qty": "5–8",
+                  "why": "Merc bất tử nhiều nên giữ được lâu. +20% sát thương mỗi cái, cộng thẳng: 5 cái = +100% (×2), 8 cái = +160% (×2,6). Máu xuống dưới 25% là vỡ cả chồng, nên dồn ít hơn Focus Crystal."
                 }
               ]
             },
@@ -3475,8 +3475,8 @@
               "items": [
                 {
                   "id": "delicate-watch",
-                  "qty": "3",
-                  "why": "+20% sát thương mỗi cái: 3 cái = +60% (×1,6). Cái thứ 4 chỉ thêm 20/160 ≈ 12,5%, mà máu xuống dưới 25% là vỡ cả chồng, nên đừng dồn nhiều hơn Focus Crystal."
+                  "qty": "4–6",
+                  "why": "+20% sát thương mỗi cái, cộng thẳng: 4 cái = +80% (×1,8), 6 cái = +120% (×2,2). Máu xuống dưới 25% là vỡ cả chồng, nên dồn ít hơn Focus Crystal."
                 },
                 {
                   "id": "leeching-seed",
@@ -4014,8 +4014,8 @@
                 },
                 {
                   "id": "delicate-watch",
-                  "qty": "4",
-                  "why": "Wiki: tăng cả sát thương độc. +20% sát thương mỗi cái: 4 cái = +80% (×1,8). Cái thứ 5 chỉ thêm 20/180 ≈ 11,1%, mà máu xuống dưới 25% là vỡ cả chồng, nên đừng dồn nhiều hơn Focus Crystal."
+                  "qty": "8–12",
+                  "why": "Wiki: tăng cả sát thương độc. +20% sát thương mỗi cái, cộng thẳng: 8 cái = +160% (×2,6), 12 cái = +240% (×3,4). Máu xuống dưới 25% là vỡ cả chồng, nên dồn ít hơn Focus Crystal."
                 },
                 {
                   "id": "tri-tip-dagger",
@@ -4156,8 +4156,8 @@
               "items": [
                 {
                   "id": "delicate-watch",
-                  "qty": "3",
-                  "why": "Wiki: tăng cả sát thương độc. +20% sát thương mỗi cái: 3 cái = +60% (×1,6). Cái thứ 4 chỉ thêm 20/160 ≈ 12,5%, mà máu xuống dưới 25% là vỡ cả chồng, nên đừng dồn nhiều hơn Focus Crystal."
+                  "qty": "4–6",
+                  "why": "Wiki: tăng cả sát thương độc. +20% sát thương mỗi cái, cộng thẳng: 4 cái = +80% (×1,8), 6 cái = +120% (×2,2). Máu xuống dưới 25% là vỡ cả chồng, nên dồn ít hơn Focus Crystal."
                 },
                 {
                   "id": "backup-magazine",
