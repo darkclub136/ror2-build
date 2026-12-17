@@ -156,8 +156,8 @@
                 },
                 {
                   "id": "brainstalks",
-                  "qty": "∞",
-                  "why": "Giết elite thì skill không hồi chiêu. Mỗi cái thêm 4 giây."
+                  "qty": "2",
+                  "why": "Giết elite thì mọi skill không hồi chiêu, mỗi cái +4 giây: 2 cái = 8 giây. Giết thêm elite trong lúc đó là nối dài. Có lợi nhất cho skill hồi lâu (Special); skill ngắn đã chạm đáy nhờ Purity."
                 }
               ]
             },
@@ -1275,8 +1275,8 @@
               "items": [
                 {
                   "id": "brainstalks",
-                  "qty": "∞",
-                  "why": "Giết elite thì skill không hồi chiêu, xả Suppressive Fire liên tục."
+                  "qty": "2",
+                  "why": "Giết elite thì skill không hồi chiêu, xả Suppressive Fire liên tục. Mỗi cái +4 giây: 2 cái = 8 giây, đủ hạ elite tiếp theo để nối dài."
                 },
                 {
                   "id": "ukulele",
@@ -1444,7 +1444,7 @@
                 {
                   "id": "brainstalks",
                   "qty": "1",
-                  "why": "Hồi chiêu đã gần đáy, Brainstalks chỉ giúp bắn nhanh hơn chút khi giết elite."
+                  "why": "Hồi chiêu đã gần đáy, Brainstalks chỉ giúp bắn nhanh hơn chút khi giết elite. 1 cái = 4 giây không hồi chiêu sau mỗi lần giết elite."
                 }
               ]
             },
@@ -1972,8 +1972,8 @@
                 },
                 {
                   "id": "brainstalks",
-                  "qty": "∞",
-                  "why": "Giết elite thì skill không hồi chiêu. Mỗi cái thêm 4 giây."
+                  "qty": "1",
+                  "why": "Giết elite thì mọi skill không hồi chiêu: 1 cái = 4 giây. Build đã có giảm hồi chiêu nên cái thêm (+4 giây) lợi ít; nhường chỗ cho đồ đỏ khác."
                 },
                 {
                   "id": "alien-head",
@@ -3202,8 +3202,8 @@
               "items": [
                 {
                   "id": "brainstalks",
-                  "qty": "∞",
-                  "why": "Giết elite thì mọi skill không hồi chiêu. Mỗi cái thêm 4 giây."
+                  "qty": "1",
+                  "why": "Giết elite thì mọi skill không hồi chiêu: 1 cái = 4 giây. Build đã có giảm hồi chiêu nên cái thêm (+4 giây) lợi ít; nhường chỗ cho đồ đỏ khác."
                 },
                 {
                   "id": "light-flux-pauldron",
@@ -4118,8 +4118,8 @@
                 },
                 {
                   "id": "brainstalks",
-                  "qty": "∞",
-                  "why": "Giết elite thì skill không hồi chiêu, chồng Blight liên tục."
+                  "qty": "1",
+                  "why": "Giết elite thì mọi skill không hồi chiêu: 1 cái = 4 giây. Build đã có giảm hồi chiêu nên cái thêm (+4 giây) lợi ít; nhường chỗ cho đồ đỏ khác."
                 },
                 {
                   "id": "focus-crystal",
