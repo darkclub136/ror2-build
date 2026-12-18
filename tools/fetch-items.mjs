@@ -1,7 +1,7 @@
 // Tải dữ liệu item + equipment từ riskofrain2.wiki.gg → data/items.json, icon → img/items/<id>.png.
 // Chỉ giữ bản gốc + Survivors of the Void. Chạy lại được: icon đã có thì bỏ qua.
 // Cách chạy (ở thư mục gốc repo): node tools/fetch-items.mjs
-import { writeFileSync, mkdirSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 
 const WIKI = "https://riskofrain2.wiki.gg";
 const KEEP_DLC = [undefined, "SotV"];
@@ -78,6 +78,16 @@ const items = Object.entries(all)
   .sort((a, b) => Object.values(RARITY).indexOf(a.rarity) - Object.values(RARITY).indexOf(b.rarity) || a.name.localeCompare(b.name));
 
 if (new Set(items.map(i => i.id)).size !== items.length) throw new Error("Trùng id item");
+// desc = dòng tiếng Anh (Wiki) + "\n" + dòng tiếng Việt (dịch tay). Giữ bản dịch cũ theo id; Wiki đổi câu tiếng Anh thì báo để dịch lại.
+const old = existsSync("data/items.json") ? Object.fromEntries(JSON.parse(readFileSync("data/items.json", "utf8")).items.map(i => [i.id, i.desc])) : {};
+const stale = [];
+for (const it of items) {
+  const [en, ...vi] = (old[it.id] || "").split("\n");
+  if (!vi.length) continue;
+  if (en !== it.desc) stale.push(it.name);
+  it.desc += "\n" + vi.join("\n");
+}
+if (stale.length) console.log("Wiki đổi mô tả, cần dịch lại:", stale.join(", "));
 mkdirSync("data", { recursive: true });
 writeFileSync("data/items.json", JSON.stringify({ source: WIKI, items }, null, 2) + "\n");
 console.log("items.json:", items.length, "món", Object.entries(Object.groupBy(items, i => i.rarity)).map(([k, v]) => k + "=" + v.length).join(" "));

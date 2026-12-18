@@ -103,7 +103,7 @@ Skill mở khoá bằng thành tựu thì ghi "Mở khoá: thành tựu …" tro
 
 ## `data/items.json` (sinh tự động, không sửa tay)
 
-Do `node tools/fetch-items.mjs` sinh ra từ `Module:Items/Data` và `Module:Equipment/Data` trên riskofrain2.wiki.gg. Script chỉ giữ bản gốc + SotV, bỏ các món Unused/Untiered. Icon được lưu ở `img/items/<id>.png`. Chạy lại script khi Wiki cập nhật; icon đã có thì script bỏ qua.
+Do `node tools/fetch-items.mjs` sinh ra từ `Module:Items/Data` và `Module:Equipment/Data` trên riskofrain2.wiki.gg. Script chỉ giữ bản gốc + SotV, bỏ các món Unused/Untiered. `desc` gồm câu tiếng Anh từ Wiki, xuống dòng (`\n`), rồi bản dịch tiếng Việt viết tay: chạy lại script thì bản dịch được giữ theo `id`, câu tiếng Anh đổi thì script in tên món cần dịch lại. Icon được lưu ở `img/items/<id>.png`. Chạy lại script khi Wiki cập nhật; icon đã có thì script bỏ qua.
 
 ```jsonc
 { "id": "soldiers-syringe",            // dùng làm khoá khi ghép build, và làm tên file icon

@@ -47,6 +47,7 @@
   #tip { position:absolute; z-index:10; width:max-content; max-width:min(320px, calc(100vw - 16px)); background:#12151b; border:1px solid var(--line); border-top:3px solid var(--r,#888); border-radius:8px; padding:8px 10px; font-size:13px; box-shadow:0 6px 20px #000a; pointer-events:none; }
   #tip.pin { pointer-events:auto; }
   #tip .why { color:var(--accent); margin-bottom:4px; }
+  .desc { white-space:pre-line; } /* desc có dòng tiếng Anh + dòng tiếng Việt, cách nhau bằng \n */
   .filters { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 16px; }
   .chip { display:inline-flex; align-items:center; gap:5px; font-size:13px; padding:3px 10px 3px 6px; background:var(--card); border:1px solid var(--line); border-left:3px solid var(--r,var(--accent)); border-radius:6px; cursor:pointer; user-select:none; }
   .chip:has(input:not(:checked)) { opacity:.5; }
@@ -142,7 +143,7 @@
     const i = ITEMS[b.dataset.id], { q, why } = b.dataset, desc = `${i.desc}${i.cooldown ? ` Hồi chiêu ${i.cooldown} giây.` : ""}`;
     tip.className = i.rarity + (full ? " pin" : "");
     tip.innerHTML = `<div class="head"><a class="name" href="${wikiUrl(i)}" target="_blank" rel="noopener">${i.name}${full ? " ↗" : ""}</a>${q ? `<span class="tq">${q}</span>` : ""}</div>`
-      + (full ? `${why ? `<div class="why">${why}</div>` : ""}<div>${desc}</div>` : `<div class="line">${why || desc}</div>`);
+      + (full ? `${why ? `<div class="why">${why}</div>` : ""}<div class="desc">${desc}</div>` : why ? `<div class="line">${why}</div>` : `<div class="desc">${desc}</div>`);
     tip.hidden = false;
     tip.style.left = tip.style.top = "0px"; // đo ở góc trái, kẻo vị trí cũ sát mép làm khung co lại
     // Đặt dưới icon, sát mép thì kéo vào trong; hết chỗ bên dưới thì lật lên trên.
