@@ -5,7 +5,7 @@
       "id": "armor-piercing-rounds",
       "name": "Armor-Piercing Rounds",
       "rarity": "common",
-      "desc": "Deal an additional 20% damage (+20% per stack) to bosses.",
+      "desc": "Deal an additional 20% damage (+20% per stack) to bosses.\nGây thêm 20% sát thương (+20% mỗi stack) lên boss.",
       "stats": [
         {
           "stat": "Damage",
@@ -20,7 +20,7 @@
       "id": "backup-magazine",
       "name": "Backup Magazine",
       "rarity": "common",
-      "desc": "Add +1 (+1 per stack) charge of your Secondary skill.",
+      "desc": "Add +1 (+1 per stack) charge of your Secondary skill.\nThêm +1 (+1 mỗi stack) lượt sạc (charge) cho kỹ năng Secondary của bạn.",
       "stats": [
         {
           "stat": "Charge",
@@ -35,7 +35,7 @@
       "id": "bison-steak",
       "name": "Bison Steak",
       "rarity": "common",
-      "desc": "Increases maximum health by 25 (+25 per stack).",
+      "desc": "Increases maximum health by 25 (+25 per stack).\nTăng máu tối đa thêm 25 (+25 mỗi stack).",
       "stats": [
         {
           "stat": "Health",
@@ -50,7 +50,7 @@
       "id": "bundle-of-fireworks",
       "name": "Bundle of Fireworks",
       "rarity": "common",
-      "desc": "Activating an interactable launches 8 (+4 per stack) fireworks that deal 300% base damage.",
+      "desc": "Activating an interactable launches 8 (+4 per stack) fireworks that deal 300% base damage.\nKhi kích hoạt một vật thể tương tác (rương, shrine...), phóng ra 8 (+4 mỗi stack) quả pháo hoa, mỗi quả gây 300% sát thương cơ bản.",
       "stats": [
         {
           "stat": "Fireworks",
@@ -71,7 +71,7 @@
       "id": "bustling-fungus",
       "name": "Bustling Fungus",
       "rarity": "common",
-      "desc": "After standing still for 1 second, create a zone that heals for 4.5% (+2.25% per stack) of your health every second to all allies within 3m (+1.5m per stack).",
+      "desc": "After standing still for 1 second, create a zone that heals for 4.5% (+2.25% per stack) of your health every second to all allies within 3m (+1.5m per stack).\nSau khi đứng yên 1 giây, tạo một vùng hồi 4.5% (+2.25% mỗi stack) máu của bạn mỗi giây cho tất cả đồng minh trong bán kính 3m (+1.5m mỗi stack).",
       "stats": [
         {
           "stat": "Health per Second",
@@ -93,7 +93,7 @@
       "id": "cautious-slug",
       "name": "Cautious Slug",
       "rarity": "common",
-      "desc": "Increases base health regeneration by +3 hp/s (+3 hp/s per stack) while outside of combat.",
+      "desc": "Increases base health regeneration by +3 hp/s (+3 hp/s per stack) while outside of combat.\nTăng hồi máu cơ bản thêm +3 hp/s (+3 hp/s mỗi stack) khi đang ngoài giao tranh.",
       "stats": [
         {
           "stat": "Health Regen",
@@ -108,7 +108,7 @@
       "id": "crowbar",
       "name": "Crowbar",
       "rarity": "common",
-      "desc": "Deal +75% (+75% per stack) damage to enemies above 90% health.",
+      "desc": "Deal +75% (+75% per stack) damage to enemies above 90% health.\nGây thêm +75% (+75% mỗi stack) sát thương lên kẻ địch còn trên 90% máu.",
       "stats": [
         {
           "stat": "Damage",
@@ -124,7 +124,7 @@
       "name": "Delicate Watch",
       "rarity": "common",
       "dlc": "SotV",
-      "desc": "Increase damage by 20% (+20% per stack). Taking damage to below 25% health breaks this item.",
+      "desc": "Increase damage by 20% (+20% per stack). Taking damage to below 25% health breaks this item.\nTăng sát thương thêm 20% (+20% mỗi stack). Bị đánh tụt xuống dưới 25% máu sẽ làm vỡ item này.",
       "stats": [
         {
           "stat": "Damage",
@@ -139,7 +139,7 @@
       "id": "energy-drink",
       "name": "Energy Drink",
       "rarity": "common",
-      "desc": "Sprint speed is improved by 25% (+25% per stack).",
+      "desc": "Sprint speed is improved by 25% (+25% per stack).\nTăng tốc độ chạy nước rút (sprint) thêm 25% (+25% mỗi stack).",
       "stats": [
         {
           "stat": "Sprint Speed",
@@ -154,7 +154,7 @@
       "id": "focus-crystal",
       "name": "Focus Crystal",
       "rarity": "common",
-      "desc": "Increase damage to enemies within 13m by 20% (+20% per stack).",
+      "desc": "Increase damage to enemies within 13m by 20% (+20% per stack).\nTăng 20% (+20% mỗi stack) sát thương lên kẻ địch trong phạm vi 13m.",
       "stats": [
         {
           "stat": "Damage",
@@ -169,7 +169,7 @@
       "id": "gasoline",
       "name": "Gasoline",
       "rarity": "common",
-      "desc": "Killing an enemy ignites all enemies within 12m (+4m per stack) for 150% base damage. Additionally, enemies burn for 150% (+75% per stack) base damage.",
+      "desc": "Killing an enemy ignites all enemies within 12m (+4m per stack) for 150% base damage. Additionally, enemies burn for 150% (+75% per stack) base damage.\nHạ gục một kẻ địch sẽ thiêu đốt tất cả kẻ địch trong bán kính 12m (+4m mỗi stack), gây 150% sát thương cơ bản. Ngoài ra, kẻ địch bị cháy chịu thêm 150% (+75% mỗi stack) sát thương cơ bản.",
       "stats": [
         {
           "stat": "Damage",
@@ -196,14 +196,14 @@
       "id": "item-scrap-white",
       "name": "Item Scrap, White",
       "rarity": "common",
-      "desc": "Does nothing. Prioritized when used with 3D Printers.",
+      "desc": "Does nothing. Prioritized when used with 3D Printers.\nKhông có tác dụng gì. Được ưu tiên sử dụng khi dùng với 3D Printer.",
       "wiki": "Item_Scrap,_White"
     },
     {
       "id": "lens-makers-glasses",
       "name": "Lens-Maker's Glasses",
       "rarity": "common",
-      "desc": "Your attacks have a 10% (+10% per stack) chance to 'Critically Strike', dealing double damage.",
+      "desc": "Your attacks have a 10% (+10% per stack) chance to 'Critically Strike', dealing double damage.\nĐòn tấn công của bạn có 10% (+10% mỗi stack) cơ hội 'Chí mạng' (Critical Strike), gây sát thương gấp đôi.",
       "stats": [
         {
           "stat": "Critical Chance",
@@ -219,7 +219,7 @@
       "id": "medkit",
       "name": "Medkit",
       "rarity": "common",
-      "desc": "2 seconds after getting hurt, heal for 20 plus an additional 5% (+5% per stack) of maximum health.",
+      "desc": "2 seconds after getting hurt, heal for 20 plus an additional 5% (+5% per stack) of maximum health.\n2 giây sau khi bị thương, hồi 20 máu cộng thêm 5% (+5% mỗi stack) máu tối đa.",
       "stats": [
         {
           "stat": "Heal",
@@ -235,7 +235,7 @@
       "name": "Mocha",
       "rarity": "common",
       "dlc": "SotV",
-      "desc": "Increases attack speed by 7.5% (+7.5% per stack) and movement speed by 7% (+7% per stack).",
+      "desc": "Increases attack speed by 7.5% (+7.5% per stack) and movement speed by 7% (+7% per stack).\nTăng tốc độ đánh thêm 7.5% (+7.5% mỗi stack) và tốc độ di chuyển thêm 7% (+7% mỗi stack).",
       "stats": [
         {
           "stat": "Attack Speed",
@@ -256,7 +256,7 @@
       "id": "monster-tooth",
       "name": "Monster Tooth",
       "rarity": "common",
-      "desc": "Killing an enemy spawns a healing orb that heals for 8 plus an additional 2% (+2% per stack) of maximum health.",
+      "desc": "Killing an enemy spawns a healing orb that heals for 8 plus an additional 2% (+2% per stack) of maximum health.\nHạ gục một kẻ địch sẽ sinh ra một quả cầu hồi máu, hồi 8 máu cộng thêm 2% (+2% mỗi stack) máu tối đa.",
       "stats": [
         {
           "stat": "Health per Orb",
@@ -272,7 +272,7 @@
       "name": "Oddly-shaped Opal",
       "rarity": "common",
       "dlc": "SotV",
-      "desc": "Increase armor by 100 (+100 per stack) while out of danger.",
+      "desc": "Increase armor by 100 (+100 per stack) while out of danger.\nTăng giáp thêm 100 (+100 mỗi stack) khi đang ở trạng thái an toàn (không bị tấn công).",
       "stats": [
         {
           "stat": "Armor",
@@ -287,7 +287,7 @@
       "id": "pauls-goat-hoof",
       "name": "Paul's Goat Hoof",
       "rarity": "common",
-      "desc": "Increases movement speed by 14% (+14% per stack).",
+      "desc": "Increases movement speed by 14% (+14% per stack).\nTăng tốc độ di chuyển thêm 14% (+14% mỗi stack).",
       "stats": [
         {
           "stat": "Movement Speed",
@@ -302,7 +302,7 @@
       "id": "personal-shield-generator",
       "name": "Personal Shield Generator",
       "rarity": "common",
-      "desc": "Gain a shield equal to 8% (+8% per stack) of your maximum health. Recharges outside of danger.",
+      "desc": "Gain a shield equal to 8% (+8% per stack) of your maximum health. Recharges outside of danger.\nNhận một lớp khiên (shield) bằng 8% (+8% mỗi stack) máu tối đa. Tự hồi lại khi ở trạng thái an toàn.",
       "stats": [
         {
           "stat": "Shield",
@@ -318,14 +318,14 @@
       "name": "Power Elixir",
       "rarity": "common",
       "dlc": "SotV",
-      "desc": "Taking damage to below 25% health consumes this item, healing you for 75% of maximum health.",
+      "desc": "Taking damage to below 25% health consumes this item, healing you for 75% of maximum health.\nBị đánh tụt xuống dưới 25% máu sẽ tiêu hao item này, hồi cho bạn 75% máu tối đa.",
       "wiki": "Power_Elixir"
     },
     {
       "id": "repulsion-armor-plate",
       "name": "Repulsion Armor Plate",
       "rarity": "common",
-      "desc": "Reduce all incoming damage by 5 (+5 per stack). Cannot be reduced below 1.",
+      "desc": "Reduce all incoming damage by 5 (+5 per stack). Cannot be reduced below 1.\nGiảm 5 (+5 mỗi stack) mọi sát thương nhận vào. Sát thương không thể giảm xuống dưới 1.",
       "stats": [
         {
           "stat": "Damage Reduction",
@@ -341,7 +341,7 @@
       "name": "Roll of Pennies",
       "rarity": "common",
       "dlc": "SotV",
-      "desc": "Gain 3 (+3 per stack) gold on taking damage from an enemy. Scales over time.",
+      "desc": "Gain 3 (+3 per stack) gold on taking damage from an enemy. Scales over time.\nNhận 3 (+3 mỗi stack) vàng mỗi khi bị kẻ địch gây sát thương. Tăng dần theo thời gian.",
       "stats": [
         {
           "stat": "Base Gold",
@@ -356,7 +356,7 @@
       "id": "rusted-key",
       "name": "Rusted Key",
       "rarity": "common",
-      "desc": "A hidden cache containing an item (80%/20%) will appear in a random location on each stage. Opening the cache consumes this item.",
+      "desc": "A hidden cache containing an item (80%/20%) will appear in a random location on each stage. Opening the cache consumes this item.\nMột kho báu ẩn chứa 1 item (80%/20%) sẽ xuất hiện ở vị trí ngẫu nhiên trên mỗi màn. Mở kho báu sẽ tiêu hao item này.",
       "corrupts": "Encrusted Key",
       "wiki": "Rusted_Key"
     },
@@ -364,7 +364,7 @@
       "id": "soldiers-syringe",
       "name": "Soldier's Syringe",
       "rarity": "common",
-      "desc": "Increases attack speed by 15% (+15% per stack).",
+      "desc": "Increases attack speed by 15% (+15% per stack).\nTăng tốc độ đánh thêm 15% (+15% mỗi stack).",
       "stats": [
         {
           "stat": "Attack Speed",
@@ -379,7 +379,7 @@
       "id": "sticky-bomb",
       "name": "Sticky Bomb",
       "rarity": "common",
-      "desc": "5% (+5% per stack) chance on hit to attach a bomb to an enemy, detonating for 180% TOTAL damage.",
+      "desc": "5% (+5% per stack) chance on hit to attach a bomb to an enemy, detonating for 180% TOTAL damage.\n5% (+5% mỗi stack) cơ hội khi đánh trúng để gắn một quả bom lên kẻ địch, phát nổ gây 180% TỔNG sát thương.",
       "stats": [
         {
           "stat": "Chance",
@@ -400,7 +400,7 @@
       "id": "stun-grenade",
       "name": "Stun Grenade",
       "rarity": "common",
-      "desc": "5% (+5% on stack) chance on hit to stun enemies for 2 seconds.",
+      "desc": "5% (+5% on stack) chance on hit to stun enemies for 2 seconds.\n5% (+5% mỗi stack) cơ hội khi đánh trúng để làm choáng kẻ địch trong 2 giây.",
       "stats": [
         {
           "stat": "Chance",
@@ -415,7 +415,7 @@
       "id": "topaz-brooch",
       "name": "Topaz Brooch",
       "rarity": "common",
-      "desc": "Gain a temporary barrier on kill for 15 health (+15 per stack).",
+      "desc": "Gain a temporary barrier on kill for 15 health (+15 per stack).\nNhận một lớp lá chắn tạm thời (barrier) 15 máu (+15 mỗi stack) mỗi khi hạ gục kẻ địch.",
       "stats": [
         {
           "stat": "Barrier",
@@ -430,7 +430,7 @@
       "id": "tougher-times",
       "name": "Tougher Times",
       "rarity": "common",
-      "desc": "15% (+15% per stack) chance to block incoming damage. Unaffected by luck.",
+      "desc": "15% (+15% per stack) chance to block incoming damage. Unaffected by luck.\n15% (+15% mỗi stack) cơ hội chặn hoàn toàn sát thương nhận vào. Không bị ảnh hưởng bởi may mắn (luck).",
       "stats": [
         {
           "stat": "Block Chance",
@@ -446,7 +446,7 @@
       "id": "tri-tip-dagger",
       "name": "Tri-Tip Dagger",
       "rarity": "common",
-      "desc": "10% (+10% per stack) chance to bleed an enemy for 240% base damage.",
+      "desc": "10% (+10% per stack) chance to bleed an enemy for 240% base damage.\n10% (+10% mỗi stack) cơ hội gây chảy máu (bleed) lên kẻ địch, gây 240% sát thương cơ bản.",
       "stats": [
         {
           "stat": "Chance to Bleed",
@@ -462,7 +462,7 @@
       "id": "warbanner",
       "name": "Warbanner",
       "rarity": "common",
-      "desc": "On level up or starting the Teleporter event, drop a banner that strengthens all allies within 16m (+8m per stack). Raise attack and movement speed by 30%.",
+      "desc": "On level up or starting the Teleporter event, drop a banner that strengthens all allies within 16m (+8m per stack). Raise attack and movement speed by 30%.\nKhi lên cấp hoặc bắt đầu sự kiện Teleporter, cắm một lá cờ cường hóa tất cả đồng minh trong bán kính 16m (+8m mỗi stack). Tăng tốc độ đánh và tốc độ di chuyển thêm 30%.",
       "stats": [
         {
           "stat": "Radius",
@@ -477,7 +477,7 @@
       "id": "atg-missile-mk-1",
       "name": "AtG Missile Mk. 1",
       "rarity": "uncommon",
-      "desc": "10% chance to fire a missile that deals 300% (+300% per stack) TOTAL damage.",
+      "desc": "10% chance to fire a missile that deals 300% (+300% per stack) TOTAL damage.\n10% cơ hội bắn ra một tên lửa gây 300% (+300% mỗi stack) TỔNG sát thương.",
       "stats": [
         {
           "stat": "Damage",
@@ -499,7 +499,7 @@
       "id": "bandolier",
       "name": "Bandolier",
       "rarity": "uncommon",
-      "desc": "18% (+10% per stack) chance on kill to drop an ammo pack that resets all skill cooldowns.",
+      "desc": "18% (+10% per stack) chance on kill to drop an ammo pack that resets all skill cooldowns.\n18% (+10% mỗi stack) cơ hội khi hạ gục để rơi ra một gói đạn giúp làm mới thời gian hồi của tất cả kỹ năng.",
       "stats": [
         {
           "stat": "Chance",
@@ -514,7 +514,7 @@
       "id": "berzerkers-pauldron",
       "name": "Berzerker's Pauldron",
       "rarity": "uncommon",
-      "desc": "Killing 4 enemies within 1 second sends you into a frenzy for 6s (+4s per stack). Increases movement speed by 50% and attack speed by 100%.",
+      "desc": "Killing 4 enemies within 1 second sends you into a frenzy for 6s (+4s per stack). Increases movement speed by 50% and attack speed by 100%.\nHạ gục 4 kẻ địch trong vòng 1 giây sẽ khiến bạn rơi vào trạng thái cuồng nộ (frenzy) trong 6s (+4s mỗi stack). Tăng 50% tốc độ di chuyển và 100% tốc độ đánh.",
       "stats": [
         {
           "stat": "Frenzy Duration",
@@ -529,7 +529,7 @@
       "id": "chronobauble",
       "name": "Chronobauble",
       "rarity": "uncommon",
-      "desc": "Slow enemies on hit for -60% movement speed for 2s (+2s per stack).",
+      "desc": "Slow enemies on hit for -60% movement speed for 2s (+2s per stack).\nLàm chậm kẻ địch khi đánh trúng, giảm 60% tốc độ di chuyển trong 2s (+2s mỗi stack).",
       "stats": [
         {
           "stat": "Slow Duration",
@@ -545,7 +545,7 @@
       "id": "death-mark",
       "name": "Death Mark",
       "rarity": "uncommon",
-      "desc": "Enemies with 4 or more debuffs are marked for death, increasing damage taken by 50% from all sources for 7 (+7 per stack) seconds.",
+      "desc": "Enemies with 4 or more debuffs are marked for death, increasing damage taken by 50% from all sources for 7 (+7 per stack) seconds.\nKẻ địch dính từ 4 hiệu ứng bất lợi (debuff) trở lên sẽ bị đánh dấu tử vong, nhận thêm 50% sát thương từ mọi nguồn trong 7 (+7 mỗi stack) giây.",
       "stats": [
         {
           "stat": "Debuff Duration",
@@ -560,7 +560,7 @@
       "id": "fuel-cell",
       "name": "Fuel Cell",
       "rarity": "uncommon",
-      "desc": "Hold an additional equipment charge (+1 per stack). Reduce equipment cooldown by 15% (+15% per stack).",
+      "desc": "Hold an additional equipment charge (+1 per stack). Reduce equipment cooldown by 15% (+15% per stack).\nGiữ thêm 1 lượt sạc trang bị (+1 mỗi stack). Giảm thời gian hồi trang bị (Equipment) 15% (+15% mỗi stack).",
       "stats": [
         {
           "stat": "Charges",
@@ -582,7 +582,7 @@
       "id": "ghors-tome",
       "name": "Ghor's Tome",
       "rarity": "uncommon",
-      "desc": "4% (+4% on stack) chance on kill to drop a treasure worth $25. Scales over time.",
+      "desc": "4% (+4% on stack) chance on kill to drop a treasure worth $25. Scales over time.\n4% (+4% mỗi stack) cơ hội khi hạ gục để rơi ra kho báu trị giá $25. Tăng dần theo thời gian.",
       "stats": [
         {
           "stat": "Drop Chance",
@@ -597,7 +597,7 @@
       "id": "harvesters-scythe",
       "name": "Harvester's Scythe",
       "rarity": "uncommon",
-      "desc": "Gain 5% critical chance. Critical strikes heal for 8 (+4 per stack) health.",
+      "desc": "Gain 5% critical chance. Critical strikes heal for 8 (+4 per stack) health.\nNhận 5% tỉ lệ chí mạng. Đòn chí mạng hồi 8 (+4 mỗi stack) máu.",
       "stats": [
         {
           "stat": "Heal",
@@ -618,7 +618,7 @@
       "id": "hopoo-feather",
       "name": "Hopoo Feather",
       "rarity": "uncommon",
-      "desc": "Gain +1 (+1 per stack) maximum jump count.",
+      "desc": "Gain +1 (+1 per stack) maximum jump count.\nNhận thêm +1 (+1 mỗi stack) lần nhảy tối đa.",
       "stats": [
         {
           "stat": "Extra Jump",
@@ -634,7 +634,7 @@
       "name": "Hunter's Harpoon",
       "rarity": "uncommon",
       "dlc": "SotV",
-      "desc": "Killing an enemy increases movement speed by 125%, fading over 1 (+0.5 per stack) seconds.",
+      "desc": "Killing an enemy increases movement speed by 125%, fading over 1 (+0.5 per stack) seconds.\nHạ gục một kẻ địch giúp tăng 125% tốc độ di chuyển, giảm dần trong 1 (+0.5 mỗi stack) giây.",
       "stats": [
         {
           "stat": "Duration",
@@ -650,7 +650,7 @@
       "name": "Ignition Tank",
       "rarity": "uncommon",
       "dlc": "SotV",
-      "desc": "Ignite effects deal +300% (+300% per stack) more damage over time.",
+      "desc": "Ignite effects deal +300% (+300% per stack) more damage over time.\nHiệu ứng thiêu đốt (ignite) gây thêm +300% (+300% mỗi stack) sát thương theo thời gian.",
       "stats": [
         {
           "stat": "Damage",
@@ -665,7 +665,7 @@
       "id": "infusion",
       "name": "Infusion",
       "rarity": "uncommon",
-      "desc": "Killing an enemy increases your health permanently by 1 (+1 per stack), up to a maximum of 100 (+100 per stack) health.",
+      "desc": "Killing an enemy increases your health permanently by 1 (+1 per stack), up to a maximum of 100 (+100 per stack) health.\nHạ gục một kẻ địch giúp tăng vĩnh viễn 1 (+1 mỗi stack) máu, tối đa 100 (+100 mỗi stack) máu.",
       "stats": [
         {
           "stat": "Max Health Increase",
@@ -686,14 +686,14 @@
       "id": "item-scrap-green",
       "name": "Item Scrap, Green",
       "rarity": "uncommon",
-      "desc": "Does nothing. Prioritized when used with 3D Printers.",
+      "desc": "Does nothing. Prioritized when used with 3D Printers.\nKhông có tác dụng gì. Được ưu tiên sử dụng khi dùng với 3D Printer.",
       "wiki": "Item_Scrap,_Green"
     },
     {
       "id": "kjaros-band",
       "name": "Kjaro's Band",
       "rarity": "uncommon",
-      "desc": "Hits that deal more than 400% damage also blasts enemies with a runic flame tornado, dealing 300% (+300% per stack) TOTAL damage over time. Recharges every 10 seconds.",
+      "desc": "Hits that deal more than 400% damage also blasts enemies with a runic flame tornado, dealing 300% (+300% per stack) TOTAL damage over time. Recharges every 10 seconds.\nĐòn đánh gây trên 400% sát thương sẽ đồng thời thổi kẻ địch bằng một cơn lốc lửa runic, gây 300% (+300% mỗi stack) TỔNG sát thương theo thời gian. Hồi lại sau mỗi 10 giây.",
       "stats": [
         {
           "stat": "Damage",
@@ -715,7 +715,7 @@
       "id": "leeching-seed",
       "name": "Leeching Seed",
       "rarity": "uncommon",
-      "desc": "Dealing damage heals you for 1 (+1 per stack) health.",
+      "desc": "Dealing damage heals you for 1 (+1 per stack) health.\nMỗi lần gây sát thương sẽ hồi cho bạn 1 (+1 mỗi stack) máu.",
       "stats": [
         {
           "stat": "Heal",
@@ -730,7 +730,7 @@
       "id": "lepton-daisy",
       "name": "Lepton Daisy",
       "rarity": "uncommon",
-      "desc": "Release a healing nova during the Teleporter event, healing all nearby allies for 50% of their maximum health. Occurs 1 (+1 per stack) times.",
+      "desc": "Release a healing nova during the Teleporter event, healing all nearby allies for 50% of their maximum health. Occurs 1 (+1 per stack) times.\nPhát ra một vụ nổ hồi máu trong sự kiện Teleporter, hồi 50% máu tối đa cho tất cả đồng minh ở gần. Xảy ra 1 (+1 mỗi stack) lần.",
       "stats": [
         {
           "stat": "Healing Nova",
@@ -745,7 +745,7 @@
       "id": "old-guillotine",
       "name": "Old Guillotine",
       "rarity": "uncommon",
-      "desc": "Instantly kill Elite monsters below 13% (+13% per stack) health.",
+      "desc": "Instantly kill Elite monsters below 13% (+13% per stack) health.\nHạ gục ngay lập tức quái Elite khi chúng còn dưới 13% (+13% mỗi stack) máu.",
       "stats": [
         {
           "stat": "Threshold",
@@ -760,7 +760,7 @@
       "id": "old-war-stealthkit",
       "name": "Old War Stealthkit",
       "rarity": "uncommon",
-      "desc": "Falling below 25% health causes you to gain 40% movement speed and invisibility for 5s. Recharges every 30 seconds (-50% per stack).",
+      "desc": "Falling below 25% health causes you to gain 40% movement speed and invisibility for 5s. Recharges every 30 seconds (-50% per stack).\nTụt xuống dưới 25% máu sẽ giúp bạn nhận 40% tốc độ di chuyển và tàng hình trong 5s. Hồi lại sau mỗi 30 giây (-50% mỗi stack).",
       "stats": [
         {
           "stat": "Cooldown",
@@ -775,7 +775,7 @@
       "id": "predatory-instincts",
       "name": "Predatory Instincts",
       "rarity": "uncommon",
-      "desc": "Critical strikes increase attack speed by 12%. Maximum cap of 36% (+24% per stack) attack speed.",
+      "desc": "Critical strikes increase attack speed by 12%. Maximum cap of 36% (+24% per stack) attack speed.\nĐòn chí mạng tăng 12% tốc độ đánh. Tối đa 36% (+24% mỗi stack) tốc độ đánh.",
       "stats": [
         {
           "stat": "Attack Speed Cap",
@@ -796,7 +796,7 @@
       "id": "razorwire",
       "name": "Razorwire",
       "rarity": "uncommon",
-      "desc": "Getting hit causes you to explode in a burst of razors, dealing 160% damage. Hits up to 5 (+2 per stack) targets in a 25m (+10m per stack) radius",
+      "desc": "Getting hit causes you to explode in a burst of razors, dealing 160% damage. Hits up to 5 (+2 per stack) targets in a 25m (+10m per stack) radius\nKhi bị đánh trúng, bạn phát nổ thành một loạt lưỡi dao cạo, gây 160% sát thương. Trúng tối đa 5 (+2 mỗi stack) mục tiêu trong bán kính 25m (+10m mỗi stack).",
       "stats": [
         {
           "stat": "Targets",
@@ -823,7 +823,7 @@
       "id": "red-whip",
       "name": "Red Whip",
       "rarity": "uncommon",
-      "desc": "Leaving combat boosts your movement speed by 30% (+30% per stack).",
+      "desc": "Leaving combat boosts your movement speed by 30% (+30% per stack).\nKhi rời khỏi giao tranh, tốc độ di chuyển của bạn tăng 30% (+30% mỗi stack).",
       "stats": [
         {
           "stat": "Movement Speed",
@@ -839,14 +839,14 @@
       "name": "Regenerating Scrap",
       "rarity": "uncommon",
       "dlc": "SotV",
-      "desc": "Does nothing. Prioritized when used with Uncommon 3D Printers. At the start of each stage, it regenerates.",
+      "desc": "Does nothing. Prioritized when used with Uncommon 3D Printers. At the start of each stage, it regenerates.\nKhông có tác dụng gì. Được ưu tiên sử dụng với 3D Printer loại Uncommon (xanh lá). Tự tái tạo lại vào đầu mỗi màn.",
       "wiki": "Regenerating_Scrap"
     },
     {
       "id": "rose-buckler",
       "name": "Rose Buckler",
       "rarity": "uncommon",
-      "desc": "Increase armor by 30 (+30 per stack) while sprinting.",
+      "desc": "Increase armor by 30 (+30 per stack) while sprinting.\nTăng giáp thêm 30 (+30 mỗi stack) khi đang chạy nước rút (sprint).",
       "stats": [
         {
           "stat": "Armor",
@@ -861,7 +861,7 @@
       "id": "runalds-band",
       "name": "Runald's Band",
       "rarity": "uncommon",
-      "desc": "Hits that deal more than 400% damage also blasts enemies with a runic ice blast, slowing them by 80% for 3s (+3s per stack) and dealing 250% (+250% per stack) TOTAL damage. Recharges every 10 seconds.",
+      "desc": "Hits that deal more than 400% damage also blasts enemies with a runic ice blast, slowing them by 80% for 3s (+3s per stack) and dealing 250% (+250% per stack) TOTAL damage. Recharges every 10 seconds.\nĐòn đánh gây trên 400% sát thương sẽ đồng thời bắn một luồng băng runic vào kẻ địch, làm chậm chúng 80% trong 3s (+3s mỗi stack) và gây 250% (+250% mỗi stack) TỔNG sát thương. Hồi lại sau mỗi 10 giây.",
       "stats": [
         {
           "stat": "Slow Duration",
@@ -890,7 +890,7 @@
       "name": "Shipping Request Form",
       "rarity": "uncommon",
       "dlc": "SotV",
-      "desc": "A delivery containing 2 items (79%/20%/1%) will appear in a random location on each stage. (Increases rarity chances of the items per stack).",
+      "desc": "A delivery containing 2 items (79%/20%/1%) will appear in a random location on each stage. (Increases rarity chances of the items per stack).\nMột kiện hàng chứa 2 item (79%/20%/1%) sẽ xuất hiện ở vị trí ngẫu nhiên trên mỗi màn. (Mỗi stack tăng tỉ lệ ra item hiếm hơn).",
       "stats": [
         {
           "stat": "Rarity",
@@ -906,7 +906,7 @@
       "name": "Shuriken",
       "rarity": "uncommon",
       "dlc": "SotV",
-      "desc": "Activating your Primary skill also throws a shuriken that deals 400% (+100% per stack) base damage. You can hold up to 3 (+1 per stack) shurikens which all reload over 10 seconds.",
+      "desc": "Activating your Primary skill also throws a shuriken that deals 400% (+100% per stack) base damage. You can hold up to 3 (+1 per stack) shurikens which all reload over 10 seconds.\nDùng kỹ năng Primary sẽ đồng thời ném ra một phi tiêu shuriken gây 400% (+100% mỗi stack) sát thương cơ bản. Bạn có thể giữ tối đa 3 (+1 mỗi stack) shuriken, tất cả nạp lại trong 10 giây.",
       "stats": [
         {
           "stat": "Damage",
@@ -933,7 +933,7 @@
       "id": "squid-polyp",
       "name": "Squid Polyp",
       "rarity": "uncommon",
-      "desc": "Activating an interactable summons a Squid Turret that attacks nearby enemies at 100% (+100% per stack) attack speed. Lasts 30 seconds.",
+      "desc": "Activating an interactable summons a Squid Turret that attacks nearby enemies at 100% (+100% per stack) attack speed. Lasts 30 seconds.\nKích hoạt một vật thể tương tác sẽ triệu hồi một Squid Turret tấn công kẻ địch gần đó với 100% (+100% mỗi stack) tốc độ đánh. Tồn tại 30 giây.",
       "stats": [
         {
           "stat": "Attack Speed",
@@ -948,7 +948,7 @@
       "id": "ukulele",
       "name": "Ukulele",
       "rarity": "uncommon",
-      "desc": "25% chance to fire chain lightning for 80% TOTAL damage on up to 3 (+2 per stack) targets within 20m (+2m per stack).",
+      "desc": "25% chance to fire chain lightning for 80% TOTAL damage on up to 3 (+2 per stack) targets within 20m (+2m per stack).\n25% cơ hội phóng ra tia sét chuỗi gây 80% TỔNG sát thương lên tối đa 3 (+2 mỗi stack) mục tiêu trong phạm vi 20m (+2m mỗi stack).",
       "stats": [
         {
           "stat": "Targets",
@@ -976,7 +976,7 @@
       "id": "war-horn",
       "name": "War Horn",
       "rarity": "uncommon",
-      "desc": "Activating your Equipment gives you +70% attack speed for 8s (+4s per stack).",
+      "desc": "Activating your Equipment gives you +70% attack speed for 8s (+4s per stack).\nKích hoạt Equipment giúp bạn nhận +70% tốc độ đánh trong 8s (+4s mỗi stack).",
       "stats": [
         {
           "stat": "Duration",
@@ -991,7 +991,7 @@
       "id": "wax-quail",
       "name": "Wax Quail",
       "rarity": "uncommon",
-      "desc": "Jumping while sprinting boosts you forward by 10m (+10m per stack).",
+      "desc": "Jumping while sprinting boosts you forward by 10m (+10m per stack).\nNhảy khi đang chạy nước rút (sprint) sẽ lao bạn về phía trước 10m (+10m mỗi stack).",
       "stats": [
         {
           "stat": "Boost",
@@ -1006,7 +1006,7 @@
       "id": "will-o-the-wisp",
       "name": "Will-o'-the-wisp",
       "rarity": "uncommon",
-      "desc": "On killing an enemy, spawn a lava pillar in a 12m (+2.4m per stack) radius for 350% (+280% per stack) base damage.",
+      "desc": "On killing an enemy, spawn a lava pillar in a 12m (+2.4m per stack) radius for 350% (+280% per stack) base damage.\nKhi hạ gục một kẻ địch, tạo ra một cột dung nham bán kính 12m (+2.4m mỗi stack), gây 350% (+280% mỗi stack) sát thương cơ bản.",
       "stats": [
         {
           "stat": "Damage",
@@ -1034,7 +1034,7 @@
       "id": "57-leaf-clover",
       "name": "57 Leaf Clover",
       "rarity": "legendary",
-      "desc": "All random effects are rolled +1 (+1 per stack) times for a favorable outcome.",
+      "desc": "All random effects are rolled +1 (+1 per stack) times for a favorable outcome.\nMọi hiệu ứng ngẫu nhiên được tung lại thêm +1 (+1 mỗi stack) lần để chọn kết quả có lợi.",
       "stats": [
         {
           "stat": "Luck",
@@ -1050,7 +1050,7 @@
       "id": "aegis",
       "name": "Aegis",
       "rarity": "legendary",
-      "desc": "Healing past full grants you a temporary barrier for 50% (+50% per stack) of the amount you healed.",
+      "desc": "Healing past full grants you a temporary barrier for 50% (+50% per stack) of the amount you healed.\nLượng hồi máu vượt quá máu tối đa sẽ chuyển thành lớp lá chắn tạm thời (barrier) bằng 50% (+50% mỗi stack) lượng đã hồi.",
       "stats": [
         {
           "stat": "Healing Converted",
@@ -1065,7 +1065,7 @@
       "id": "alien-head",
       "name": "Alien Head",
       "rarity": "legendary",
-      "desc": "Reduce skill cooldowns by 25% (+25% per stack).",
+      "desc": "Reduce skill cooldowns by 25% (+25% per stack).\nGiảm 25% (+25% mỗi stack) thời gian hồi kỹ năng.",
       "stats": [
         {
           "stat": "Cooldown",
@@ -1081,7 +1081,7 @@
       "name": "Ben's Raincoat",
       "rarity": "legendary",
       "dlc": "SotV",
-      "desc": "Prevents 1 (+1 per stack) debuff and instead grants a temporary barrier for 10% of maximum health. Recharges every 5 seconds.",
+      "desc": "Prevents 1 (+1 per stack) debuff and instead grants a temporary barrier for 10% of maximum health. Recharges every 5 seconds.\nChặn 1 (+1 mỗi stack) hiệu ứng bất lợi (debuff) và thay vào đó cho bạn lớp lá chắn tạm thời (barrier) bằng 10% máu tối đa. Hồi lại sau mỗi 5 giây.",
       "stats": [
         {
           "stat": "Debuffs Blocked",
@@ -1103,7 +1103,7 @@
       "name": "Bottled Chaos",
       "rarity": "legendary",
       "dlc": "SotV",
-      "desc": "Trigger a random equipment effect 1 (+1 per stack) time(s).",
+      "desc": "Trigger a random equipment effect 1 (+1 per stack) time(s).\nKích hoạt hiệu ứng của một trang bị (Equipment) ngẫu nhiên 1 (+1 mỗi stack) lần.",
       "stats": [
         {
           "stat": "Effects",
@@ -1118,7 +1118,7 @@
       "id": "brainstalks",
       "name": "Brainstalks",
       "rarity": "legendary",
-      "desc": "Upon killing an elite monster, enter a frenzy for 4s (+4s per stack) where skills have no cooldowns.",
+      "desc": "Upon killing an elite monster, enter a frenzy for 4s (+4s per stack) where skills have no cooldowns.\nKhi hạ gục một quái Elite, bạn vào trạng thái cuồng nộ trong 4s (+4s mỗi stack), trong đó kỹ năng không có thời gian hồi.",
       "stats": [
         {
           "stat": "Duration",
@@ -1133,7 +1133,7 @@
       "id": "brilliant-behemoth",
       "name": "Brilliant Behemoth",
       "rarity": "legendary",
-      "desc": "All your attacks explode in a 4m (+1.5m per stack) radius for a bonus 60% TOTAL damage to nearby enemies.",
+      "desc": "All your attacks explode in a 4m (+1.5m per stack) radius for a bonus 60% TOTAL damage to nearby enemies.\nMọi đòn tấn công của bạn đều phát nổ trong bán kính 4m (+1.5m mỗi stack), gây thêm 60% TỔNG sát thương lên kẻ địch xung quanh.",
       "stats": [
         {
           "stat": "Explosion Radius",
@@ -1154,7 +1154,7 @@
       "id": "ceremonial-dagger",
       "name": "Ceremonial Dagger",
       "rarity": "legendary",
-      "desc": "Killing an enemy fires out 3 homing daggers that deal 150% (+150% per stack) base damage.",
+      "desc": "Killing an enemy fires out 3 homing daggers that deal 150% (+150% per stack) base damage.\nHạ gục một kẻ địch sẽ phóng ra 3 con dao tự dẫn đường, gây 150% (+150% mỗi stack) sát thương cơ bản.",
       "stats": [
         {
           "stat": "Damage",
@@ -1169,7 +1169,7 @@
       "id": "defensive-microbots",
       "name": "Defensive Microbots",
       "rarity": "legendary",
-      "desc": "Shoot down 1 (+1 per stack) projectiles within 20m every 0.5 seconds. Recharge rate scales with attack speed.",
+      "desc": "Shoot down 1 (+1 per stack) projectiles within 20m every 0.5 seconds. Recharge rate scales with attack speed.\nBắn hạ 1 (+1 mỗi stack) đạn/projectile của địch trong phạm vi 20m mỗi 0.5 giây. Tốc độ hồi tăng theo tốc độ đánh.",
       "stats": [
         {
           "stat": "Projectiles Shot",
@@ -1184,7 +1184,7 @@
       "id": "dios-best-friend",
       "name": "Dio's Best Friend",
       "rarity": "legendary",
-      "desc": "Upon death, this item will be consumed and you will return to life with 3 seconds of invulnerability.",
+      "desc": "Upon death, this item will be consumed and you will return to life with 3 seconds of invulnerability.\nKhi chết, item này sẽ bị tiêu hao và bạn được hồi sinh kèm 3 giây bất tử.",
       "stats": [
         {
           "stat": "Uses",
@@ -1200,7 +1200,7 @@
       "id": "frost-relic",
       "name": "Frost Relic",
       "rarity": "legendary",
-      "desc": "Killing an enemy surrounds you with an ice storm that deals 1200% damage per second and slows enemies by 80% for 1.5s. The storm grows with every kill, increasing its radius by 2m. Stacks up to 18m (+12m per stack).",
+      "desc": "Killing an enemy surrounds you with an ice storm that deals 1200% damage per second and slows enemies by 80% for 1.5s. The storm grows with every kill, increasing its radius by 2m. Stacks up to 18m (+12m per stack).\nHạ gục một kẻ địch sẽ tạo quanh bạn một cơn bão băng gây 1200% sát thương mỗi giây và làm chậm kẻ địch 80% trong 1.5s. Cơn bão lớn dần sau mỗi lần hạ gục, tăng bán kính thêm 2m. Cộng dồn tối đa 18m (+12m mỗi stack).",
       "stats": [
         {
           "stat": "Maximum Radius",
@@ -1221,7 +1221,7 @@
       "id": "h3ad-5t-v2",
       "name": "H3AD-5T v2",
       "rarity": "legendary",
-      "desc": "Increase jump height. Creates a 5m-100m radius kinetic explosion on hitting the ground, dealing 1000%-10000% base damage that scales up with fall distance. Recharges in 10 (-50% per stack) seconds.",
+      "desc": "Increase jump height. Creates a 5m-100m radius kinetic explosion on hitting the ground, dealing 1000%-10000% base damage that scales up with fall distance. Recharges in 10 (-50% per stack) seconds.\nTăng độ cao khi nhảy. Tạo một vụ nổ động năng bán kính 5m-100m khi tiếp đất, gây 1000%-10000% sát thương cơ bản, tăng theo độ cao rơi. Hồi lại sau 10 (-50% mỗi stack) giây.",
       "stats": [
         {
           "stat": "Cooldown",
@@ -1242,7 +1242,7 @@
       "id": "happiest-mask",
       "name": "Happiest Mask",
       "rarity": "legendary",
-      "desc": "Killing enemies has a 7% chance to spawn a ghost of the killed enemy with 1500% damage. Lasts 30s (+30s per stack).",
+      "desc": "Killing enemies has a 7% chance to spawn a ghost of the killed enemy with 1500% damage. Lasts 30s (+30s per stack).\nHạ gục kẻ địch có 7% cơ hội tạo ra một bóng ma của kẻ địch đó với 1500% sát thương. Tồn tại 30s (+30s mỗi stack).",
       "stats": [
         {
           "stat": "Ghost Duration",
@@ -1257,7 +1257,7 @@
       "id": "hardlight-afterburner",
       "name": "Hardlight Afterburner",
       "rarity": "legendary",
-      "desc": "Add +2 (+2 per stack) charges of your Utility skill. Reduces Utility skill cooldown by 33%.",
+      "desc": "Add +2 (+2 per stack) charges of your Utility skill. Reduces Utility skill cooldown by 33%.\nThêm +2 (+2 mỗi stack) lượt sạc cho kỹ năng Utility. Giảm 33% thời gian hồi kỹ năng Utility.",
       "stats": [
         {
           "stat": "Charges",
@@ -1272,7 +1272,7 @@
       "id": "interstellar-desk-plant",
       "name": "Interstellar Desk Plant",
       "rarity": "legendary",
-      "desc": "On kill, plant a healing fruit seed that grows into a plant after 5 seconds. The plant heals for 10% of maximum health every second to all allies within 5m (+5m per stack). Lasts 10 seconds.",
+      "desc": "On kill, plant a healing fruit seed that grows into a plant after 5 seconds. The plant heals for 10% of maximum health every second to all allies within 5m (+5m per stack). Lasts 10 seconds.\nKhi hạ gục, gieo một hạt giống quả hồi máu, mọc thành cây sau 5 giây. Cây hồi 10% máu tối đa mỗi giây cho tất cả đồng minh trong bán kính 5m (+5m mỗi stack). Tồn tại 10 giây.",
       "stats": [
         {
           "stat": "Radius",
@@ -1287,7 +1287,7 @@
       "id": "item-scrap-red",
       "name": "Item Scrap, Red",
       "rarity": "legendary",
-      "desc": "Does nothing. Prioritized when used with 3D Printers.",
+      "desc": "Does nothing. Prioritized when used with 3D Printers.\nKhông có tác dụng gì. Được ưu tiên sử dụng khi dùng với 3D Printer.",
       "wiki": "Item_Scrap,_Red"
     },
     {
@@ -1295,7 +1295,7 @@
       "name": "Laser Scope",
       "rarity": "legendary",
       "dlc": "SotV",
-      "desc": "Critical Strikes deal an additional 100% damage (+100% per stack).",
+      "desc": "Critical Strikes deal an additional 100% damage (+100% per stack).\nĐòn chí mạng gây thêm 100% sát thương (+100% mỗi stack).",
       "stats": [
         {
           "stat": "Damage",
@@ -1310,7 +1310,7 @@
       "id": "nkuhanas-opinion",
       "name": "N'kuhana's Opinion",
       "rarity": "legendary",
-      "desc": "Store 100% (+100% per stack) of healing as Soul Energy. After your Soul Energy reaches 10% of your maximum health, fire a skull that deals 250% (+250% per stack) damage plus an amount equal to 250% of your Soul Energy.",
+      "desc": "Store 100% (+100% per stack) of healing as Soul Energy. After your Soul Energy reaches 10% of your maximum health, fire a skull that deals 250% (+250% per stack) damage plus an amount equal to 250% of your Soul Energy.\nTích trữ 100% (+100% mỗi stack) lượng hồi máu thành Soul Energy. Khi Soul Energy đạt 10% máu tối đa, bắn ra một đầu lâu gây 250% (+250% mỗi stack) sát thương cộng thêm lượng bằng 250% Soul Energy của bạn.",
       "stats": [
         {
           "stat": "Soul Energy conversion",
@@ -1344,7 +1344,7 @@
       "name": "Pocket I.C.B.M.",
       "rarity": "legendary",
       "dlc": "SotV",
-      "desc": "All missile items and equipment fire an additional 2 missiles. Increase missile damage by 0% (+50% per stack).",
+      "desc": "All missile items and equipment fire an additional 2 missiles. Increase missile damage by 0% (+50% per stack).\nMọi item và trang bị bắn tên lửa sẽ bắn thêm 2 tên lửa. Tăng sát thương tên lửa thêm 0% (+50% mỗi stack).",
       "stats": [
         {
           "stat": "Damage",
@@ -1365,7 +1365,7 @@
       "id": "rejuvenation-rack",
       "name": "Rejuvenation Rack",
       "rarity": "legendary",
-      "desc": "Heal +100% (+100% per stack) more.",
+      "desc": "Heal +100% (+100% per stack) more.\nTăng lượng hồi máu thêm +100% (+100% mỗi stack).",
       "stats": [
         {
           "stat": "Heal",
@@ -1380,7 +1380,7 @@
       "id": "resonance-disc",
       "name": "Resonance Disc",
       "rarity": "legendary",
-      "desc": "Killing 4 enemies in 7 seconds charges the Resonance Disc. The disc launches itself toward a target for 300% base damage (+300% per stack), piercing all enemies it doesn't kill, and then explodes for 4000% base damage (+4000% per stack). Returns to the user, striking all enemies along the way for 300% base damage (+300% per stack).",
+      "desc": "Killing 4 enemies in 7 seconds charges the Resonance Disc. The disc launches itself toward a target for 300% base damage (+300% per stack), piercing all enemies it doesn't kill, and then explodes for 4000% base damage (+4000% per stack). Returns to the user, striking all enemies along the way for 300% base damage (+300% per stack).\nHạ gục 4 kẻ địch trong 7 giây sẽ nạp năng lượng cho Resonance Disc. Đĩa lao về phía mục tiêu gây 300% sát thương cơ bản (+300% mỗi stack), xuyên qua mọi kẻ địch mà nó không hạ gục được, rồi phát nổ gây 4000% sát thương cơ bản (+4000% mỗi stack). Sau đó quay về người dùng, đánh trúng mọi kẻ địch trên đường đi với 300% sát thương cơ bản (+300% mỗi stack).",
       "stats": [
         {
           "stat": "Damage",
@@ -1401,7 +1401,7 @@
       "id": "sentient-meat-hook",
       "name": "Sentient Meat Hook",
       "rarity": "legendary",
-      "desc": "20% (+20% per stack) chance on hit to fire homing hooks at up to 10 (+5 per stack) enemies for 100% TOTAL damage.",
+      "desc": "20% (+20% per stack) chance on hit to fire homing hooks at up to 10 (+5 per stack) enemies for 100% TOTAL damage.\n20% (+20% mỗi stack) cơ hội khi đánh trúng để bắn móc tự dẫn đường vào tối đa 10 (+5 mỗi stack) kẻ địch, gây 100% TỔNG sát thương.",
       "stats": [
         {
           "stat": "Chance",
@@ -1428,7 +1428,7 @@
       "id": "shattering-justice",
       "name": "Shattering Justice",
       "rarity": "legendary",
-      "desc": "After hitting an enemy 5 times, reduce their armor by 60 for 8 (+8 per stack) seconds.",
+      "desc": "After hitting an enemy 5 times, reduce their armor by 60 for 8 (+8 per stack) seconds.\nSau khi đánh trúng một kẻ địch 5 lần, giảm 60 giáp của chúng trong 8 (+8 mỗi stack) giây.",
       "stats": [
         {
           "stat": "Duration",
@@ -1443,7 +1443,7 @@
       "id": "soulbound-catalyst",
       "name": "Soulbound Catalyst",
       "rarity": "legendary",
-      "desc": "Kills reduce equipment cooldown by 4s (+2s per stack).",
+      "desc": "Kills reduce equipment cooldown by 4s (+2s per stack).\nMỗi lần hạ gục giảm 4s (+2s mỗi stack) thời gian hồi trang bị (Equipment).",
       "stats": [
         {
           "stat": "Cooldown Reduction",
@@ -1459,7 +1459,7 @@
       "name": "Spare Drone Parts",
       "rarity": "legendary",
       "dlc": "SotV",
-      "desc": "Gain Col. Droneman. Drones gain +25% (+25% per stack) attack speed and cooldown reduction. Drones gain 10% chance to fire a missile on hit, dealing 150% TOTAL damage. Drones gain an automatic chain gun that deals 6x50% damage, bouncing to 2 enemies.",
+      "desc": "Gain Col. Droneman. Drones gain +25% (+25% per stack) attack speed and cooldown reduction. Drones gain 10% chance to fire a missile on hit, dealing 150% TOTAL damage. Drones gain an automatic chain gun that deals 6x50% damage, bouncing to 2 enemies.\nNhận Col. Droneman. Drone nhận thêm +25% (+25% mỗi stack) tốc độ đánh và giảm thời gian hồi. Drone có 10% cơ hội bắn tên lửa khi đánh trúng, gây 150% TỔNG sát thương. Drone được gắn thêm một khẩu súng máy tự động gây 6x50% sát thương, nảy sang 2 kẻ địch.",
       "stats": [
         {
           "stat": "Attack Speed",
@@ -1481,7 +1481,7 @@
       "name": "Symbiotic Scorpion",
       "rarity": "legendary",
       "dlc": "SotV",
-      "desc": "100% chance on hit to reduce armor by 2 (+2 per stack) permanently.",
+      "desc": "100% chance on hit to reduce armor by 2 (+2 per stack) permanently.\n100% cơ hội khi đánh trúng để giảm vĩnh viễn 2 (+2 mỗi stack) giáp của kẻ địch.",
       "stats": [
         {
           "stat": "Armor Reduction",
@@ -1496,7 +1496,7 @@
       "id": "unstable-tesla-coil",
       "name": "Unstable Tesla Coil",
       "rarity": "legendary",
-      "desc": "Fire out lightning that hits 3 (+2 per stack) enemies for 200% base damage every 0.5s. The Tesla Coil switches off every 10 seconds.",
+      "desc": "Fire out lightning that hits 3 (+2 per stack) enemies for 200% base damage every 0.5s. The Tesla Coil switches off every 10 seconds.\nPhóng sét đánh trúng 3 (+2 mỗi stack) kẻ địch, gây 200% sát thương cơ bản mỗi 0.5s. Tesla Coil tự tắt sau mỗi 10 giây.",
       "stats": [
         {
           "stat": "Targets",
@@ -1517,7 +1517,7 @@
       "id": "wake-of-vultures",
       "name": "Wake of Vultures",
       "rarity": "legendary",
-      "desc": "Gain the power of any killed elite monster for 8s (+5s per stack).",
+      "desc": "Gain the power of any killed elite monster for 8s (+5s per stack).\nNhận sức mạnh của bất kỳ quái Elite nào bị bạn hạ gục trong 8s (+5s mỗi stack).",
       "stats": [
         {
           "stat": "Duration",
@@ -1532,14 +1532,14 @@
       "id": "artifact-key",
       "name": "Artifact Key",
       "rarity": "boss",
-      "desc": "A stone shard with immense power.",
+      "desc": "A stone shard with immense power.\nMột mảnh đá ẩn chứa sức mạnh khổng lồ.",
       "wiki": "Artifact_Key"
     },
     {
       "id": "charged-perforator",
       "name": "Charged Perforator",
       "rarity": "boss",
-      "desc": "10% chance on hit to down a lightning strike, dealing 500% (+500% per stack) damage.",
+      "desc": "10% chance on hit to down a lightning strike, dealing 500% (+500% per stack) damage.\n10% cơ hội khi đánh trúng để giáng một tia sét, gây 500% (+500% mỗi stack) sát thương.",
       "stats": [
         {
           "stat": "Damage",
@@ -1562,7 +1562,7 @@
       "name": "Defense Nucleus",
       "rarity": "boss",
       "dlc": "SotV",
-      "desc": "Killing elite monsters spawns an Alpha Construct with bonus 300% damage and 300% health. Limited to 4 (+4 per stack).",
+      "desc": "Killing elite monsters spawns an Alpha Construct with bonus 300% damage and 300% health. Limited to 4 (+4 per stack).\nHạ gục quái Elite sẽ triệu hồi một Alpha Construct với thêm 300% sát thương và 300% máu. Giới hạn 4 (+4 mỗi stack).",
       "stats": [
         {
           "stat": "Max Constructs",
@@ -1578,7 +1578,7 @@
       "id": "empathy-cores",
       "name": "Empathy Cores",
       "rarity": "boss",
-      "desc": "Every 30 seconds, summon two Solus Probes that gain +100% (+100% per stack) damage per ally on your team.",
+      "desc": "Every 30 seconds, summon two Solus Probes that gain +100% (+100% per stack) damage per ally on your team.\nMỗi 30 giây, triệu hồi hai Solus Probe, nhận thêm +100% (+100% mỗi stack) sát thương cho mỗi đồng minh trong đội của bạn.",
       "stats": [
         {
           "stat": "Probe Damage",
@@ -1594,7 +1594,7 @@
       "id": "genesis-loop",
       "name": "Genesis Loop",
       "rarity": "boss",
-      "desc": "Falling below 25% health causes you to explode, dealing 6000% base damage. Recharges every 30 seconds (-50% per stack).",
+      "desc": "Falling below 25% health causes you to explode, dealing 6000% base damage. Recharges every 30 seconds (-50% per stack).\nTụt xuống dưới 25% máu sẽ khiến bạn phát nổ, gây 6000% sát thương cơ bản. Hồi lại sau mỗi 30 giây (-50% mỗi stack).",
       "stats": [
         {
           "stat": "Recharge Speed",
@@ -1616,7 +1616,7 @@
       "id": "halcyon-seed",
       "name": "Halcyon Seed",
       "rarity": "boss",
-      "desc": "Summon Aurelionite during the teleporter event. It has 100% (+50% per stack) damage and 100% (+100% per stack) health.",
+      "desc": "Summon Aurelionite during the teleporter event. It has 100% (+50% per stack) damage and 100% (+100% per stack) health.\nTriệu hồi Aurelionite trong sự kiện Teleporter. Nó có 100% (+50% mỗi stack) sát thương và 100% (+100% mỗi stack) máu.",
       "stats": [
         {
           "stat": "Health",
@@ -1638,7 +1638,7 @@
       "id": "irradiant-pearl",
       "name": "Irradiant Pearl",
       "rarity": "boss",
-      "desc": "Increases ALL stats by 10% (+10% per stack).",
+      "desc": "Increases ALL stats by 10% (+10% per stack).\nTăng TẤT CẢ chỉ số thêm 10% (+10% mỗi stack).",
       "stats": [
         {
           "stat": "Health",
@@ -1690,7 +1690,7 @@
       "id": "item-scrap-yellow",
       "name": "Item Scrap, Yellow",
       "rarity": "boss",
-      "desc": "Does nothing. Prioritized when used with 3D Printers.",
+      "desc": "Does nothing. Prioritized when used with 3D Printers.\nKhông có tác dụng gì. Được ưu tiên sử dụng khi dùng với 3D Printer.",
       "corrupts": "Newly Hatched Zoea",
       "wiki": "Item_Scrap,_Yellow"
     },
@@ -1698,7 +1698,7 @@
       "id": "little-disciple",
       "name": "Little Disciple",
       "rarity": "boss",
-      "desc": "Fire a tracking wisp for 300% (+300% per stack) damage. Fires every 1.6 seconds while sprinting. Fire rate increases with movement speed.",
+      "desc": "Fire a tracking wisp for 300% (+300% per stack) damage. Fires every 1.6 seconds while sprinting. Fire rate increases with movement speed.\nBắn ra một đốm wisp tự dẫn đường gây 300% (+300% mỗi stack) sát thương. Bắn mỗi 1.6 giây khi đang chạy nước rút (sprint). Tốc độ bắn tăng theo tốc độ di chuyển.",
       "stats": [
         {
           "stat": "Damage",
@@ -1720,7 +1720,7 @@
       "id": "mired-urn",
       "name": "Mired Urn",
       "rarity": "boss",
-      "desc": "While in combat, the nearest 1 (+1 per stack) enemies to you within 13m will be 'tethered' to you, dealing 100% damage per second, applying tar, and healing you for 100% of the damage dealt.",
+      "desc": "While in combat, the nearest 1 (+1 per stack) enemies to you within 13m will be 'tethered' to you, dealing 100% damage per second, applying tar, and healing you for 100% of the damage dealt.\nKhi đang giao tranh, 1 (+1 mỗi stack) kẻ địch gần bạn nhất trong phạm vi 13m sẽ bị 'xích' (tether) vào bạn, chịu 100% sát thương mỗi giây, bị dính hắc ín (tar), và bạn được hồi máu bằng 100% sát thương gây ra.",
       "stats": [
         {
           "stat": "Tethered Enemies",
@@ -1742,7 +1742,7 @@
       "id": "molten-perforator",
       "name": "Molten Perforator",
       "rarity": "boss",
-      "desc": "10% chance on hit to call forth 3 magma balls from an enemy, dealing 300% (+300% per stack) damage each.",
+      "desc": "10% chance on hit to call forth 3 magma balls from an enemy, dealing 300% (+300% per stack) damage each.\n10% cơ hội khi đánh trúng để gọi ra 3 quả cầu magma từ kẻ địch, mỗi quả gây 300% (+300% mỗi stack) sát thương.",
       "stats": [
         {
           "stat": "Damage",
@@ -1764,7 +1764,7 @@
       "id": "pearl",
       "name": "Pearl",
       "rarity": "boss",
-      "desc": "Increases maximum health by 10% (+10% per stack).",
+      "desc": "Increases maximum health by 10% (+10% per stack).\nTăng máu tối đa thêm 10% (+10% mỗi stack).",
       "stats": [
         {
           "stat": "Health",
@@ -1780,7 +1780,7 @@
       "id": "planula",
       "name": "Planula",
       "rarity": "boss",
-      "desc": "Heal from incoming damage for 15 (+15 per stack).",
+      "desc": "Heal from incoming damage for 15 (+15 per stack).\nHồi 15 (+15 mỗi stack) máu mỗi khi nhận sát thương.",
       "stats": [
         {
           "stat": "Healing",
@@ -1796,7 +1796,7 @@
       "id": "queens-gland",
       "name": "Queen's Gland",
       "rarity": "boss",
-      "desc": "Every 30 seconds, summon a Beetle Guard with bonus 300% damage and 100% health. Can have up to 1 (+1 per stack) Guards at a time.",
+      "desc": "Every 30 seconds, summon a Beetle Guard with bonus 300% damage and 100% health. Can have up to 1 (+1 per stack) Guards at a time.\nMỗi 30 giây, triệu hồi một Beetle Guard với thêm 300% sát thương và 100% máu. Có thể có tối đa 1 (+1 mỗi stack) Guard cùng lúc.",
       "stats": [
         {
           "stat": "Beetle Guard",
@@ -1812,7 +1812,7 @@
       "id": "shatterspleen",
       "name": "Shatterspleen",
       "rarity": "boss",
-      "desc": "Critical Strikes bleed enemies for 240% base damage. Bleeding enemies explode on death for 400% (+400% per stack) damage, plus an additional 15% (+15% per stack) of their maximum health.",
+      "desc": "Critical Strikes bleed enemies for 240% base damage. Bleeding enemies explode on death for 400% (+400% per stack) damage, plus an additional 15% (+15% per stack) of their maximum health.\nĐòn chí mạng gây chảy máu (bleed) lên kẻ địch, gây 240% sát thương cơ bản. Kẻ địch đang chảy máu khi chết sẽ phát nổ, gây 400% (+400% mỗi stack) sát thương, cộng thêm 15% (+15% mỗi stack) máu tối đa của chúng.",
       "stats": [
         {
           "stat": "Damage (Base)",
@@ -1846,7 +1846,7 @@
       "id": "titanic-knurl",
       "name": "Titanic Knurl",
       "rarity": "boss",
-      "desc": "Increase maximum health by 40 (+40 per stack) and base health regeneration by +1.6 hp/s (+1.6 hp/s per stack).",
+      "desc": "Increase maximum health by 40 (+40 per stack) and base health regeneration by +1.6 hp/s (+1.6 hp/s per stack).\nTăng máu tối đa thêm 40 (+40 mỗi stack) và hồi máu cơ bản thêm +1.6 hp/s (+1.6 hp/s mỗi stack).",
       "stats": [
         {
           "stat": "Maximum Health",
@@ -1869,7 +1869,7 @@
       "name": "Benthic Bloom",
       "rarity": "void",
       "dlc": "SotV",
-      "desc": "Upgrades 3 (+3 per stack) random items to items of the next higher rarity at the start of each stage. Corrupts all 57 Leaf Clovers.",
+      "desc": "Upgrades 3 (+3 per stack) random items to items of the next higher rarity at the start of each stage. Corrupts all 57 Leaf Clovers.\nNâng cấp 3 (+3 mỗi stack) item ngẫu nhiên lên item có độ hiếm cao hơn một bậc vào đầu mỗi màn. Biến đổi (corrupt) tất cả 57 Leaf Clover.",
       "stats": [
         {
           "stat": "Items upgraded",
@@ -1886,7 +1886,7 @@
       "name": "Encrusted Key",
       "rarity": "void",
       "dlc": "SotV",
-      "desc": "A hidden cache containing an item (60%/30%/10%) will appear in a random location on each stage. Opening the cache consumes this item. Corrupts all Rusted Keys.",
+      "desc": "A hidden cache containing an item (60%/30%/10%) will appear in a random location on each stage. Opening the cache consumes this item. Corrupts all Rusted Keys.\nMột kho báu ẩn chứa 1 item (60%/30%/10%) sẽ xuất hiện ở vị trí ngẫu nhiên trên mỗi màn. Mở kho báu sẽ tiêu hao item này. Biến đổi (corrupt) tất cả Rusted Key.",
       "voidOf": "Rusted Key",
       "wiki": "Encrusted_Key"
     },
@@ -1895,7 +1895,7 @@
       "name": "Lost Seer's Lenses",
       "rarity": "void",
       "dlc": "SotV",
-      "desc": "Your attacks have a 0.5% (+0.5% per stack) chance to instantly kill a non-Boss enemy. Corrupts all Lens-Maker's Glasses.",
+      "desc": "Your attacks have a 0.5% (+0.5% per stack) chance to instantly kill a non-Boss enemy. Corrupts all Lens-Maker's Glasses.\nĐòn tấn công của bạn có 0.5% (+0.5% mỗi stack) cơ hội hạ gục ngay lập tức một kẻ địch không phải Boss. Biến đổi (corrupt) tất cả Lens-Maker's Glasses.",
       "stats": [
         {
           "stat": "Kill chance",
@@ -1912,7 +1912,7 @@
       "name": "Lysate Cell",
       "rarity": "void",
       "dlc": "SotV",
-      "desc": "Add +1 (+1 per stack) charge of your Special skill. Corrupts all Fuel Cells.",
+      "desc": "Add +1 (+1 per stack) charge of your Special skill. Corrupts all Fuel Cells.\nThêm +1 (+1 mỗi stack) lượt sạc cho kỹ năng Special. Biến đổi (corrupt) tất cả Fuel Cell.",
       "stats": [
         {
           "stat": "Charges",
@@ -1929,7 +1929,7 @@
       "name": "Needletick",
       "rarity": "void",
       "dlc": "SotV",
-      "desc": "10% (+10% per stack) chance to collapse an enemy for 400% base damage. Corrupts all Tri-Tip Daggers.",
+      "desc": "10% (+10% per stack) chance to collapse an enemy for 400% base damage. Corrupts all Tri-Tip Daggers.\n10% (+10% mỗi stack) cơ hội gây hiệu ứng sụp đổ (collapse) lên kẻ địch, gây 400% sát thương cơ bản. Biến đổi (corrupt) tất cả Tri-Tip Dagger.",
       "stats": [
         {
           "stat": "Chance to Collapse",
@@ -1952,7 +1952,7 @@
       "name": "Newly Hatched Zoea",
       "rarity": "void",
       "dlc": "SotV",
-      "desc": "Every 60 (-50% per stack) seconds, gain a random Void ally. Can have up to 1 (+1 per stack) allies at a time. Corrupts all yellow items.",
+      "desc": "Every 60 (-50% per stack) seconds, gain a random Void ally. Can have up to 1 (+1 per stack) allies at a time. Corrupts all yellow items.\nMỗi 60 (-50% mỗi stack) giây, nhận một đồng minh Void ngẫu nhiên. Có thể có tối đa 1 (+1 mỗi stack) đồng minh cùng lúc. Biến đổi (corrupt) tất cả item vàng.",
       "stats": [
         {
           "stat": "Charge time",
@@ -1974,7 +1974,7 @@
       "name": "Plasma Shrimp",
       "rarity": "void",
       "dlc": "SotV",
-      "desc": "Gain a shield equal to 10% of your maximum health. While you have a shield, hitting an enemy fires a missile that deals 40% (+50% per stack) TOTAL damage. Corrupts all AtG Missile Mk. 1s.",
+      "desc": "Gain a shield equal to 10% of your maximum health. While you have a shield, hitting an enemy fires a missile that deals 40% (+50% per stack) TOTAL damage. Corrupts all AtG Missile Mk. 1s.\nNhận một lớp khiên (shield) bằng 10% máu tối đa. Khi còn khiên, đánh trúng kẻ địch sẽ bắn ra một tên lửa gây 40% (+50% mỗi stack) TỔNG sát thương. Biến đổi (corrupt) tất cả AtG Missile Mk. 1.",
       "stats": [
         {
           "stat": "Damage",
@@ -1997,7 +1997,7 @@
       "name": "Pluripotent Larva",
       "rarity": "void",
       "dlc": "SotV",
-      "desc": "Upon death, this item will be consumed and you will return to life with 3 seconds of invulnerability, and all of your items that can be corrupted will be. Corrupts all Dio's Best Friends.",
+      "desc": "Upon death, this item will be consumed and you will return to life with 3 seconds of invulnerability, and all of your items that can be corrupted will be. Corrupts all Dio's Best Friends.\nKhi chết, item này sẽ bị tiêu hao và bạn được hồi sinh kèm 3 giây bất tử, đồng thời tất cả item có thể bị biến đổi (corrupt) của bạn sẽ bị biến đổi. Biến đổi tất cả Dio's Best Friend.",
       "stats": [
         {
           "stat": "Uses",
@@ -2014,7 +2014,7 @@
       "name": "Polylute",
       "rarity": "void",
       "dlc": "SotV",
-      "desc": "25% chance to fire lightning for 60% TOTAL damage up to 3 (+3 per stack) times. Corrupts all Ukuleles.",
+      "desc": "25% chance to fire lightning for 60% TOTAL damage up to 3 (+3 per stack) times. Corrupts all Ukuleles.\n25% cơ hội phóng sét gây 60% TỔNG sát thương, tối đa 3 (+3 mỗi stack) lần. Biến đổi (corrupt) tất cả Ukulele.",
       "stats": [
         {
           "stat": "Hits",
@@ -2037,7 +2037,7 @@
       "name": "Safer Spaces",
       "rarity": "void",
       "dlc": "SotV",
-      "desc": "Blocks incoming damage once. Recharges after 15 seconds (-10% per stack) Corrupts all Tougher Times.",
+      "desc": "Blocks incoming damage once. Recharges after 15 seconds (-10% per stack) Corrupts all Tougher Times.\nChặn sát thương nhận vào một lần. Hồi lại sau 15 giây (-10% mỗi stack). Biến đổi (corrupt) tất cả Tougher Times.",
       "stats": [
         {
           "stat": "Recharge",
@@ -2054,7 +2054,7 @@
       "name": "Singularity Band",
       "rarity": "void",
       "dlc": "SotV",
-      "desc": "Hits that deal more than 400% damage also fire a black hole that draws enemies within 15m into its center. Lasts 5 seconds before collapsing, dealing 100% (+100% per stack) TOTAL damage. Recharges every 20 seconds. Corrupts all Runald's and Kjaro's Bands.",
+      "desc": "Hits that deal more than 400% damage also fire a black hole that draws enemies within 15m into its center. Lasts 5 seconds before collapsing, dealing 100% (+100% per stack) TOTAL damage. Recharges every 20 seconds. Corrupts all Runald's and Kjaro's Bands.\nĐòn đánh gây trên 400% sát thương sẽ đồng thời bắn ra một hố đen hút kẻ địch trong phạm vi 15m vào tâm. Tồn tại 5 giây trước khi sụp đổ, gây 100% (+100% mỗi stack) TỔNG sát thương. Hồi lại sau mỗi 20 giây. Biến đổi (corrupt) tất cả Runald's Band và Kjaro's Band.",
       "stats": [
         {
           "stat": "Damage",
@@ -2076,7 +2076,7 @@
       "name": "Tentabauble",
       "rarity": "void",
       "dlc": "SotV",
-      "desc": "5% (+5% per stack) chance on hit to root enemies for 1s (+1s per stack). Corrupts all Chronobaubles.",
+      "desc": "5% (+5% per stack) chance on hit to root enemies for 1s (+1s per stack). Corrupts all Chronobaubles.\n5% (+5% mỗi stack) cơ hội khi đánh trúng để trói chân (root) kẻ địch trong 1s (+1s mỗi stack). Biến đổi (corrupt) tất cả Chronobauble.",
       "stats": [
         {
           "stat": "Root chance",
@@ -2099,7 +2099,7 @@
       "name": "Voidsent Flame",
       "rarity": "void",
       "dlc": "SotV",
-      "desc": "Upon hitting an enemy at full health, spawn a lava pillar in a 12m (+2.4m per stack) radius for 260% (+156% per stack) base damage. Corrupts all Will-o'-the-wisps.",
+      "desc": "Upon hitting an enemy at full health, spawn a lava pillar in a 12m (+2.4m per stack) radius for 260% (+156% per stack) base damage. Corrupts all Will-o'-the-wisps.\nKhi đánh trúng kẻ địch đang đầy máu, tạo ra một cột dung nham bán kính 12m (+2.4m mỗi stack), gây 260% (+156% mỗi stack) sát thương cơ bản. Biến đổi (corrupt) tất cả Will-o'-the-wisp.",
       "stats": [
         {
           "stat": "Damage",
@@ -2128,7 +2128,7 @@
       "name": "Weeping Fungus",
       "rarity": "void",
       "dlc": "SotV",
-      "desc": "Heals for 2% (+2% per stack) of your health every second while sprinting. Corrupts all Bustling Fungi.",
+      "desc": "Heals for 2% (+2% per stack) of your health every second while sprinting. Corrupts all Bustling Fungi.\nHồi 2% (+2% mỗi stack) máu mỗi giây khi đang chạy nước rút (sprint). Biến đổi (corrupt) tất cả Bustling Fungus.",
       "stats": [
         {
           "stat": "HP per second",
@@ -2144,14 +2144,14 @@
       "id": "beads-of-fealty",
       "name": "Beads of Fealty",
       "rarity": "lunar",
-      "desc": "Seems to do nothing... but...",
+      "desc": "Seems to do nothing... but...\nCó vẻ chẳng làm gì cả... nhưng mà...",
       "wiki": "Beads_of_Fealty"
     },
     {
       "id": "brittle-crown",
       "name": "Brittle Crown",
       "rarity": "lunar",
-      "desc": "30% chance on hit to gain 2 (+2 per stack) gold. Scales over time. Lose gold on taking damage equal to 100% (+100% per stack) of the maximum health percentage you lost.",
+      "desc": "30% chance on hit to gain 2 (+2 per stack) gold. Scales over time. Lose gold on taking damage equal to 100% (+100% per stack) of the maximum health percentage you lost.\n30% cơ hội khi đánh trúng để nhận 2 (+2 mỗi stack) vàng. Tăng dần theo thời gian. Khi nhận sát thương, mất số vàng tương ứng 100% (+100% mỗi stack) phần trăm máu tối đa bạn bị mất.",
       "stats": [
         {
           "stat": "Gold Gained",
@@ -2172,7 +2172,7 @@
       "id": "corpsebloom",
       "name": "Corpsebloom",
       "rarity": "lunar",
-      "desc": "Heal +100% (+100% per stack) more. All healing is applied over time. Can heal for a maximum of 10% (-50% per stack) of your health per second.",
+      "desc": "Heal +100% (+100% per stack) more. All healing is applied over time. Can heal for a maximum of 10% (-50% per stack) of your health per second.\nTăng lượng hồi máu thêm +100% (+100% mỗi stack). Mọi lượng hồi máu được áp dụng dần theo thời gian. Chỉ hồi tối đa 10% (-50% mỗi stack) máu mỗi giây.",
       "stats": [
         {
           "stat": "Heal",
@@ -2193,7 +2193,7 @@
       "id": "defiant-gouge",
       "name": "Defiant Gouge",
       "rarity": "lunar",
-      "desc": "Using a Shrine summons enemies nearby. Scales over time.",
+      "desc": "Using a Shrine summons enemies nearby. Scales over time.\nSử dụng Shrine sẽ triệu hồi kẻ địch ở gần. Tăng dần theo thời gian.",
       "stats": [
         {
           "stat": "Enemy Difficulty",
@@ -2209,7 +2209,7 @@
       "name": "Egocentrism",
       "rarity": "lunar",
       "dlc": "SotV",
-      "desc": "Every 3 (-50% per stack) seconds, gain an orbiting bomb that detonates on impact for 360% damage, up to a maximum of 3 bombs (+1 per stack). Every 60 seconds, a random item is converted into this item.",
+      "desc": "Every 3 (-50% per stack) seconds, gain an orbiting bomb that detonates on impact for 360% damage, up to a maximum of 3 bombs (+1 per stack). Every 60 seconds, a random item is converted into this item.\nMỗi 3 (-50% mỗi stack) giây, nhận một quả bom bay quanh người, phát nổ khi va chạm gây 360% sát thương, tối đa 3 quả (+1 mỗi stack). Mỗi 60 giây, một item ngẫu nhiên sẽ bị biến thành item này.",
       "stats": [
         {
           "stat": "Charge time",
@@ -2236,7 +2236,7 @@
       "id": "essence-of-heresy",
       "name": "Essence of Heresy",
       "rarity": "lunar",
-      "desc": "Replace your Special Skill with Ruin. Dealing damage adds a stack of Ruin for 10 (+10 per stack) seconds. Activating the skill detonates all Ruin stacks at unlimited range, dealing 300% damage plus 120% damage per stack of Ruin. Recharges after 8 (+8 per stack) seconds.",
+      "desc": "Replace your Special Skill with Ruin. Dealing damage adds a stack of Ruin for 10 (+10 per stack) seconds. Activating the skill detonates all Ruin stacks at unlimited range, dealing 300% damage plus 120% damage per stack of Ruin. Recharges after 8 (+8 per stack) seconds.\nThay kỹ năng Special của bạn bằng Ruin. Gây sát thương sẽ cộng một tầng Ruin trong 10 (+10 mỗi stack) giây. Kích hoạt kỹ năng sẽ kích nổ tất cả tầng Ruin ở khoảng cách không giới hạn, gây 300% sát thương cộng 120% sát thương cho mỗi tầng Ruin. Hồi lại sau 8 (+8 mỗi stack) giây.",
       "stats": [
         {
           "stat": "Ruin Duration",
@@ -2264,7 +2264,7 @@
       "name": "Eulogy Zero",
       "rarity": "lunar",
       "dlc": "SotV",
-      "desc": "Items have a 5% (+5% per stack) chance to become a Lunar item instead.",
+      "desc": "Items have a 5% (+5% per stack) chance to become a Lunar item instead.\nItem có 5% (+5% mỗi stack) cơ hội trở thành item Lunar.",
       "stats": [
         {
           "stat": "Effect chance",
@@ -2279,7 +2279,7 @@
       "id": "focused-convergence",
       "name": "Focused Convergence",
       "rarity": "lunar",
-      "desc": "Teleporters charge 30% (+30% per stack) faster, but the size of the Teleporter zone is 50% (-50% per stack) smaller.",
+      "desc": "Teleporters charge 30% (+30% per stack) faster, but the size of the Teleporter zone is 50% (-50% per stack) smaller.\nTeleporter nạp nhanh hơn 30% (+30% mỗi stack), nhưng vùng Teleporter nhỏ đi 50% (-50% mỗi stack).",
       "stats": [
         {
           "stat": "Charge Speed",
@@ -2300,7 +2300,7 @@
       "id": "gesture-of-the-drowned",
       "name": "Gesture of the Drowned",
       "rarity": "lunar",
-      "desc": "Reduce Equipment cooldown by 50% (+15% per stack). Forces your Equipment to activate whenever it is off cooldown.",
+      "desc": "Reduce Equipment cooldown by 50% (+15% per stack). Forces your Equipment to activate whenever it is off cooldown.\nGiảm 50% (+15% mỗi stack) thời gian hồi Equipment. Buộc Equipment tự kích hoạt mỗi khi hết thời gian hồi.",
       "stats": [
         {
           "stat": "Cooldown Reduction",
@@ -2315,7 +2315,7 @@
       "id": "hooks-of-heresy",
       "name": "Hooks of Heresy",
       "rarity": "lunar",
-      "desc": "Replace your Secondary Skill with Slicing Maelstrom. Charge up a projectile that deals 875% damage per second to nearby enemies, exploding after 3 seconds to deal 700% damage and root enemies for 3 (+3 per stack) seconds. Recharges after 5 (+5 per stack) seconds.",
+      "desc": "Replace your Secondary Skill with Slicing Maelstrom. Charge up a projectile that deals 875% damage per second to nearby enemies, exploding after 3 seconds to deal 700% damage and root enemies for 3 (+3 per stack) seconds. Recharges after 5 (+5 per stack) seconds.\nThay kỹ năng Secondary của bạn bằng Slicing Maelstrom. Tụ lực một quả đạn gây 875% sát thương mỗi giây lên kẻ địch xung quanh, phát nổ sau 3 giây gây 700% sát thương và trói chân (root) kẻ địch trong 3 (+3 mỗi stack) giây. Hồi lại sau 5 (+5 mỗi stack) giây.",
       "stats": [
         {
           "stat": "Root Duration",
@@ -2343,7 +2343,7 @@
       "name": "Light Flux Pauldron",
       "rarity": "lunar",
       "dlc": "SotV",
-      "desc": "Decrease skill cooldowns by 50% (+50% per stack). Decrease attack speed by 50% (+50% per stack).",
+      "desc": "Decrease skill cooldowns by 50% (+50% per stack). Decrease attack speed by 50% (+50% per stack).\nGiảm 50% (+50% mỗi stack) thời gian hồi kỹ năng. Giảm 50% (+50% mỗi stack) tốc độ đánh.",
       "stats": [
         {
           "stat": "Skill Cooldowns",
@@ -2364,7 +2364,7 @@
       "id": "mercurial-rachis",
       "name": "Mercurial Rachis",
       "rarity": "lunar",
-      "desc": "Creates a Ward of Power in a random location nearby that buffs both enemies and allies within 16m (+50% per stack), causing them to deal +50% damage.",
+      "desc": "Creates a Ward of Power in a random location nearby that buffs both enemies and allies within 16m (+50% per stack), causing them to deal +50% damage.\nTạo một Ward of Power ở vị trí ngẫu nhiên gần đó, cường hóa cả kẻ địch lẫn đồng minh trong phạm vi 16m (+50% mỗi stack), giúp họ gây thêm +50% sát thương.",
       "stats": [
         {
           "stat": "Range",
@@ -2379,7 +2379,7 @@
       "id": "purity",
       "name": "Purity",
       "rarity": "lunar",
-      "desc": "All skill cooldowns are reduced by 2 (+1 per stack) seconds. All random effects are rolled +1 (+1 per stack) times for an unfavorable outcome.",
+      "desc": "All skill cooldowns are reduced by 2 (+1 per stack) seconds. All random effects are rolled +1 (+1 per stack) times for an unfavorable outcome.\nGiảm 2 (+1 mỗi stack) giây thời gian hồi của mọi kỹ năng. Mọi hiệu ứng ngẫu nhiên được tung lại thêm +1 (+1 mỗi stack) lần để chọn kết quả bất lợi.",
       "stats": [
         {
           "stat": "Cooldown Reduction",
@@ -2400,7 +2400,7 @@
       "id": "shaped-glass",
       "name": "Shaped Glass",
       "rarity": "lunar",
-      "desc": "Increase base damage by 100% (+100% per stack). Reduce maximum health by 50% (+50% per stack).",
+      "desc": "Increase base damage by 100% (+100% per stack). Reduce maximum health by 50% (+50% per stack).\nTăng sát thương cơ bản thêm 100% (+100% mỗi stack). Giảm 50% (+50% mỗi stack) máu tối đa.",
       "stats": [
         {
           "stat": "Damage",
@@ -2422,7 +2422,7 @@
       "name": "Stone Flux Pauldron",
       "rarity": "lunar",
       "dlc": "SotV",
-      "desc": "Increase max health by 100% (+100% per stack). Reduce movement speed by 50% (+50% per stack).",
+      "desc": "Increase max health by 100% (+100% per stack). Reduce movement speed by 50% (+50% per stack).\nTăng máu tối đa thêm 100% (+100% mỗi stack). Giảm 50% (+50% mỗi stack) tốc độ di chuyển.",
       "stats": [
         {
           "stat": "Max Health",
@@ -2443,7 +2443,7 @@
       "id": "strides-of-heresy",
       "name": "Strides of Heresy",
       "rarity": "lunar",
-      "desc": "Replace your Utility Skill with Shadowfade. Fade away, becoming intangible and gaining +30% movement speed. Heal for 25% (+25% per stack) of your maximum health. Lasts 3 (+3 per stack) seconds.",
+      "desc": "Replace your Utility Skill with Shadowfade. Fade away, becoming intangible and gaining +30% movement speed. Heal for 25% (+25% per stack) of your maximum health. Lasts 3 (+3 per stack) seconds.\nThay kỹ năng Utility của bạn bằng Shadowfade. Tan biến, trở nên vô hình thể (không thể bị chạm tới) và nhận +30% tốc độ di chuyển. Hồi 25% (+25% mỗi stack) máu tối đa. Kéo dài 3 (+3 mỗi stack) giây.",
       "stats": [
         {
           "stat": "Heal",
@@ -2464,7 +2464,7 @@
       "id": "transcendence",
       "name": "Transcendence",
       "rarity": "lunar",
-      "desc": "Convert all but 1 health into regenerating shields. Gain 50% (+25% per stack) maximum health.",
+      "desc": "Convert all but 1 health into regenerating shields. Gain 50% (+25% per stack) maximum health.\nChuyển toàn bộ máu (trừ 1) thành khiên tự hồi (shield). Nhận thêm 50% (+25% mỗi stack) máu tối đa.",
       "stats": [
         {
           "stat": "Maximum Health",
@@ -2479,7 +2479,7 @@
       "id": "visions-of-heresy",
       "name": "Visions of Heresy",
       "rarity": "lunar",
-      "desc": "Replace your Primary Skill with Hungering Gaze. Fire a flurry of tracking shards that detonate after a delay, dealing 120% base damage. Hold up to 12 charges (+12 per stack) that reload after 2 seconds (+2 per stack).",
+      "desc": "Replace your Primary Skill with Hungering Gaze. Fire a flurry of tracking shards that detonate after a delay, dealing 120% base damage. Hold up to 12 charges (+12 per stack) that reload after 2 seconds (+2 per stack).\nThay kỹ năng Primary của bạn bằng Hungering Gaze. Bắn ra một loạt mảnh tinh thể tự dẫn đường, phát nổ sau một khoảng trễ, gây 120% sát thương cơ bản. Giữ tối đa 12 lượt sạc (+12 mỗi stack), nạp lại sau 2 giây (+2 mỗi stack).",
       "stats": [
         {
           "stat": "Charges",
@@ -2506,7 +2506,7 @@
       "id": "blast-shower",
       "name": "Blast Shower",
       "rarity": "equipment",
-      "desc": "Cleanse all negative effects. Includes debuffs, damage over time, and nearby projectiles.",
+      "desc": "Cleanse all negative effects. Includes debuffs, damage over time, and nearby projectiles.\nXóa sạch mọi hiệu ứng tiêu cực, bao gồm debuff, sát thương theo thời gian và các đạn/projectile ở gần.",
       "cooldown": 20,
       "wiki": "Blast_Shower"
     },
@@ -2514,7 +2514,7 @@
       "id": "disposable-missile-launcher",
       "name": "Disposable Missile Launcher",
       "rarity": "equipment",
-      "desc": "Fire a swarm of 12 missiles that deal 12x300% damage.",
+      "desc": "Fire a swarm of 12 missiles that deal 12x300% damage.\nBắn ra một loạt 12 tên lửa, gây 12x300% sát thương.",
       "cooldown": 45,
       "wiki": "Disposable_Missile_Launcher"
     },
@@ -2522,7 +2522,7 @@
       "id": "eccentric-vase",
       "name": "Eccentric Vase",
       "rarity": "equipment",
-      "desc": "Create a quantum tunnel of up to 1000m in length. Lasts 30 seconds.",
+      "desc": "Create a quantum tunnel of up to 1000m in length. Lasts 30 seconds.\nTạo một đường hầm lượng tử dài tối đa 1000m. Tồn tại 30 giây.",
       "cooldown": 45,
       "wiki": "Eccentric_Vase"
     },
@@ -2531,7 +2531,7 @@
       "name": "Executive Card",
       "rarity": "equipment",
       "dlc": "SotV",
-      "desc": "Whenever you make a gold purchase, get 10% of the spent gold back. If the purchase is a multishop terminal, the other terminals will remain open.",
+      "desc": "Whenever you make a gold purchase, get 10% of the spent gold back. If the purchase is a multishop terminal, the other terminals will remain open.\nMỗi khi mua bằng vàng, nhận lại 10% số vàng đã tiêu. Nếu mua ở multishop terminal, các terminal còn lại sẽ vẫn mở.",
       "cooldown": 0.1,
       "wiki": "Executive_Card"
     },
@@ -2539,7 +2539,7 @@
       "id": "foreign-fruit",
       "name": "Foreign Fruit",
       "rarity": "equipment",
-      "desc": "Instantly heal for 50% of your maximum health.",
+      "desc": "Instantly heal for 50% of your maximum health.\nHồi ngay lập tức 50% máu tối đa.",
       "cooldown": 45,
       "wiki": "Foreign_Fruit"
     },
@@ -2547,7 +2547,7 @@
       "id": "forgive-me-please",
       "name": "Forgive Me Please",
       "rarity": "equipment",
-      "desc": "Throw a cursed doll out that triggers any On-Kill effects you have every 1 second for 8 seconds.",
+      "desc": "Throw a cursed doll out that triggers any On-Kill effects you have every 1 second for 8 seconds.\nNém ra một con búp bê bị nguyền, kích hoạt mọi hiệu ứng On-Kill (khi hạ gục) bạn đang có mỗi 1 giây trong 8 giây.",
       "cooldown": 45,
       "wiki": "Forgive_Me_Please"
     },
@@ -2555,14 +2555,14 @@
       "id": "fuel-array",
       "name": "Fuel Array",
       "rarity": "equipment",
-      "desc": "Looks like it could power something. EXTREMELY unstable...",
+      "desc": "Looks like it could power something. EXTREMELY unstable...\nTrông như có thể dùng để cấp năng lượng cho thứ gì đó. CỰC KỲ không ổn định...",
       "wiki": "Fuel_Array"
     },
     {
       "id": "gnarled-woodsprite",
       "name": "Gnarled Woodsprite",
       "rarity": "equipment",
-      "desc": "Gain a Woodsprite follower that heals for 1.5% of your maximum health/second. Can be sent to an ally to heal them for 10% of their maximum health.",
+      "desc": "Gain a Woodsprite follower that heals for 1.5% of your maximum health/second. Can be sent to an ally to heal them for 10% of their maximum health.\nNhận một Woodsprite đi theo, hồi 1.5% máu tối đa mỗi giây cho bạn. Có thể gửi nó sang đồng minh để hồi cho họ 10% máu tối đa.",
       "cooldown": 15,
       "wiki": "Gnarled_Woodsprite"
     },
@@ -2571,7 +2571,7 @@
       "name": "Goobo Jr.",
       "rarity": "equipment",
       "dlc": "SotV",
-      "desc": "Spawn a gummy clone that has 300% damage and 300% health. Expires in 30 seconds.",
+      "desc": "Spawn a gummy clone that has 300% damage and 300% health. Expires in 30 seconds.\nTạo ra một bản sao bằng kẹo dẻo có 300% sát thương và 300% máu. Biến mất sau 30 giây.",
       "cooldown": 100,
       "wiki": "Goobo_Jr."
     },
@@ -2579,7 +2579,7 @@
       "id": "gorags-opus",
       "name": "Gorag's Opus",
       "rarity": "equipment",
-      "desc": "All allies enter a frenzy for 7 seconds. Increases movement speed by 50% and attack speed by 100%.",
+      "desc": "All allies enter a frenzy for 7 seconds. Increases movement speed by 50% and attack speed by 100%.\nTất cả đồng minh rơi vào trạng thái cuồng nộ (frenzy) trong 7 giây. Tăng 50% tốc độ di chuyển và 100% tốc độ đánh.",
       "cooldown": 45,
       "wiki": "Gorag's_Opus"
     },
@@ -2587,7 +2587,7 @@
       "id": "jade-elephant",
       "name": "Jade Elephant",
       "rarity": "equipment",
-      "desc": "Gain 500 armor for 5 seconds.",
+      "desc": "Gain 500 armor for 5 seconds.\nNhận 500 giáp trong 5 giây.",
       "cooldown": 45,
       "wiki": "Jade_Elephant"
     },
@@ -2595,7 +2595,7 @@
       "id": "milky-chrysalis",
       "name": "Milky Chrysalis",
       "rarity": "equipment",
-      "desc": "Sprout wings and fly for 15 seconds. Gain +20% movement speed and boost forwards when jumping for the duration.",
+      "desc": "Sprout wings and fly for 15 seconds. Gain +20% movement speed and boost forwards when jumping for the duration.\nMọc cánh và bay trong 15 giây. Nhận +20% tốc độ di chuyển và được đẩy về phía trước khi nhảy trong suốt thời gian này.",
       "cooldown": 60,
       "wiki": "Milky_Chrysalis"
     },
@@ -2604,7 +2604,7 @@
       "name": "Molotov (6-Pack)",
       "rarity": "equipment",
       "dlc": "SotV",
-      "desc": "Throw 6 molotov cocktails that ignites enemies for 500% base damage. Each molotov leaves a burning area for 200% damage per second.",
+      "desc": "Throw 6 molotov cocktails that ignites enemies for 500% base damage. Each molotov leaves a burning area for 200% damage per second.\nNém 6 bình molotov thiêu đốt kẻ địch, gây 500% sát thương cơ bản. Mỗi bình để lại một vùng lửa gây 200% sát thương mỗi giây.",
       "cooldown": 45,
       "wiki": "Molotov_(6-Pack)"
     },
@@ -2612,7 +2612,7 @@
       "id": "ocular-hud",
       "name": "Ocular HUD",
       "rarity": "equipment",
-      "desc": "Gain +100% Critical Strike Chance for 8 seconds.",
+      "desc": "Gain +100% Critical Strike Chance for 8 seconds.\nNhận +100% tỉ lệ chí mạng trong 8 giây.",
       "cooldown": 60,
       "wiki": "Ocular_HUD"
     },
@@ -2620,7 +2620,7 @@
       "id": "preon-accumulator",
       "name": "Preon Accumulator",
       "rarity": "equipment",
-      "desc": "Fires preon tendrils, zapping enemies within 35m for up to 600% damage/second. On contact, detonate in an enormous 20m explosion for 4000% damage.",
+      "desc": "Fires preon tendrils, zapping enemies within 35m for up to 600% damage/second. On contact, detonate in an enormous 20m explosion for 4000% damage.\nPhóng ra các tua preon, giật điện kẻ địch trong phạm vi 35m với tối đa 600% sát thương/giây. Khi va chạm, phát nổ thành một vụ nổ khổng lồ 20m gây 4000% sát thương.",
       "cooldown": 140,
       "wiki": "Preon_Accumulator"
     },
@@ -2628,7 +2628,7 @@
       "id": "primordial-cube",
       "name": "Primordial Cube",
       "rarity": "equipment",
-      "desc": "Fire a black hole that draws enemies within 30m into its center. Lasts 10 seconds",
+      "desc": "Fire a black hole that draws enemies within 30m into its center. Lasts 10 seconds\nBắn ra một hố đen hút kẻ địch trong phạm vi 30m vào tâm. Tồn tại 10 giây.",
       "cooldown": 60,
       "wiki": "Primordial_Cube"
     },
@@ -2636,7 +2636,7 @@
       "id": "radar-scanner",
       "name": "Radar Scanner",
       "rarity": "equipment",
-      "desc": "Reveal all interactables within 500m for 10 seconds.",
+      "desc": "Reveal all interactables within 500m for 10 seconds.\nHiện vị trí mọi vật thể tương tác trong phạm vi 500m trong 10 giây.",
       "cooldown": 45,
       "wiki": "Radar_Scanner"
     },
@@ -2644,7 +2644,7 @@
       "id": "recycler",
       "name": "Recycler",
       "rarity": "equipment",
-      "desc": "Transform an Item or Equipment into a different one. Can only be converted into the same tier one time.",
+      "desc": "Transform an Item or Equipment into a different one. Can only be converted into the same tier one time.\nBiến một Item hoặc Equipment thành một món khác cùng bậc (tier). Mỗi món chỉ có thể chuyển đổi một lần.",
       "cooldown": 45,
       "wiki": "Recycler"
     },
@@ -2653,7 +2653,7 @@
       "name": "Remote Caffeinator",
       "rarity": "equipment",
       "dlc": "SotV",
-      "desc": "Request an Eclipse Zero Vending Machine from the UES Safe Travels. Delivery guaranteed in 5 seconds, dealing 2000% damage. Heal up to 3 targets for 25% of their maximum health.",
+      "desc": "Request an Eclipse Zero Vending Machine from the UES Safe Travels. Delivery guaranteed in 5 seconds, dealing 2000% damage. Heal up to 3 targets for 25% of their maximum health.\nYêu cầu một Eclipse Zero Vending Machine từ UES Safe Travels. Đảm bảo giao trong 5 giây, gây 2000% sát thương. Hồi cho tối đa 3 mục tiêu 25% máu tối đa của họ.",
       "cooldown": 60,
       "wiki": "Remote_Caffeinator"
     },
@@ -2661,7 +2661,7 @@
       "id": "royal-capacitor",
       "name": "Royal Capacitor",
       "rarity": "equipment",
-      "desc": "Call down a lightning strike on a targeted monster, dealing 3000% damage and stunning nearby monsters.",
+      "desc": "Call down a lightning strike on a targeted monster, dealing 3000% damage and stunning nearby monsters.\nGọi một tia sét đánh xuống quái vật được nhắm, gây 3000% sát thương và làm choáng các quái vật gần đó.",
       "cooldown": 20,
       "wiki": "Royal_Capacitor"
     },
@@ -2669,7 +2669,7 @@
       "id": "sawmerang",
       "name": "Sawmerang",
       "rarity": "equipment",
-      "desc": "Throw three large saw blades that slice through enemies for 3x400% damage. Also deals an additional 3x100% damage per second while bleeding enemies. Can strike enemies again on the way back.",
+      "desc": "Throw three large saw blades that slice through enemies for 3x400% damage. Also deals an additional 3x100% damage per second while bleeding enemies. Can strike enemies again on the way back.\nNém ba lưỡi cưa lớn xuyên qua kẻ địch, gây 3x400% sát thương. Đồng thời gây thêm 3x100% sát thương mỗi giây do làm kẻ địch chảy máu. Có thể đánh trúng kẻ địch lần nữa trên đường quay về.",
       "cooldown": 45,
       "wiki": "Sawmerang"
     },
@@ -2677,7 +2677,7 @@
       "id": "super-massive-leech",
       "name": "Super Massive Leech",
       "rarity": "equipment",
-      "desc": "Heal for 20% of the damage you deal. Lasts 8 seconds.",
+      "desc": "Heal for 20% of the damage you deal. Lasts 8 seconds.\nHồi máu bằng 20% sát thương bạn gây ra. Kéo dài 8 giây.",
       "cooldown": 60,
       "wiki": "Super_Massive_Leech"
     },
@@ -2685,7 +2685,7 @@
       "id": "the-back-up",
       "name": "The Back-up",
       "rarity": "equipment",
-      "desc": "Call 4 Strike Drones to fight for you. Lasts 25 seconds.",
+      "desc": "Call 4 Strike Drones to fight for you. Lasts 25 seconds.\nGọi 4 Strike Drone chiến đấu cho bạn. Tồn tại 25 giây.",
       "cooldown": 100,
       "wiki": "The_Back-up"
     },
@@ -2693,7 +2693,7 @@
       "id": "the-crowdfunder",
       "name": "The Crowdfunder",
       "rarity": "equipment",
-      "desc": "Fires a continuous barrage that deals 100% damage per bullet. Costs $1 per bullet. Cost increases over time.",
+      "desc": "Fires a continuous barrage that deals 100% damage per bullet. Costs $1 per bullet. Cost increases over time.\nBắn liên tục, mỗi viên đạn gây 100% sát thương. Tốn $1 mỗi viên. Chi phí tăng dần theo thời gian.",
       "wiki": "The_Crowdfunder"
     },
     {
@@ -2701,7 +2701,7 @@
       "name": "Trophy Hunter's Tricorn",
       "rarity": "equipment",
       "dlc": "SotV",
-      "desc": "Execute any enemy capable of spawning a unique reward, and it will drop that item. Equipment is consumed on use.",
+      "desc": "Execute any enemy capable of spawning a unique reward, and it will drop that item. Equipment is consumed on use.\nXử tử bất kỳ kẻ địch nào có thể rơi ra phần thưởng đặc biệt (unique reward), và nó sẽ rơi ra item đó. Equipment này sẽ bị tiêu hao sau khi dùng.",
       "cooldown": 0,
       "wiki": "Trophy_Hunter's_Tricorn"
     },
@@ -2709,7 +2709,7 @@
       "id": "volcanic-egg",
       "name": "Volcanic Egg",
       "rarity": "equipment",
-      "desc": "Turn into a draconic fireball for 5 seconds. Deal 500% damage on impact. Detonates at the end for 800% damage.",
+      "desc": "Turn into a draconic fireball for 5 seconds. Deal 500% damage on impact. Detonates at the end for 800% damage.\nBiến thành một quả cầu lửa rồng trong 5 giây. Gây 500% sát thương khi va chạm. Phát nổ khi kết thúc, gây 800% sát thương.",
       "cooldown": 30,
       "wiki": "Volcanic_Egg"
     },
@@ -2717,7 +2717,7 @@
       "id": "effigy-of-grief",
       "name": "Effigy of Grief",
       "rarity": "lunar_equipment",
-      "desc": "ALL characters within are slowed by 50% and have their armor reduced by 20. Can place up to 5.",
+      "desc": "ALL characters within are slowed by 50% and have their armor reduced by 20. Can place up to 5.\nTẤT CẢ nhân vật ở trong vùng bị làm chậm 50% và bị giảm 20 giáp. Có thể đặt tối đa 5 cái.",
       "cooldown": 15,
       "wiki": "Effigy_of_Grief"
     },
@@ -2725,7 +2725,7 @@
       "id": "glowing-meteorite",
       "name": "Glowing Meteorite",
       "rarity": "lunar_equipment",
-      "desc": "Rain meteors from the sky, damaging ALL characters for 600% damage per blast. Lasts 20 seconds.",
+      "desc": "Rain meteors from the sky, damaging ALL characters for 600% damage per blast. Lasts 20 seconds.\nGọi mưa thiên thạch từ trên trời, gây 600% sát thương mỗi đợt nổ lên TẤT CẢ nhân vật. Kéo dài 20 giây.",
       "cooldown": 140,
       "wiki": "Glowing_Meteorite"
     },
@@ -2733,7 +2733,7 @@
       "id": "helfire-tincture",
       "name": "Helfire Tincture",
       "rarity": "lunar_equipment",
-      "desc": "Ignite ALL characters within 15m for 12s. Deal 5% of your maximum health/second as burning as damage. The burn is 0.5x stronger on yourself, 0.25x stronger on allies, and 24x stronger on enemies.",
+      "desc": "Ignite ALL characters within 15m for 12s. Deal 5% of your maximum health/second as burning as damage. The burn is 0.5x stronger on yourself, 0.25x stronger on allies, and 24x stronger on enemies.\nThiêu đốt TẤT CẢ nhân vật trong phạm vi 15m trong 12s. Mỗi giây gây sát thương thiêu đốt bằng 5% máu tối đa của bạn. Lửa có cường độ 0.5x trên bản thân, 0.25x trên đồng minh và 24x trên kẻ địch.",
       "cooldown": 45,
       "wiki": "Helfire_Tincture"
     },
@@ -2741,7 +2741,7 @@
       "id": "spinel-tonic",
       "name": "Spinel Tonic",
       "rarity": "lunar_equipment",
-      "desc": "Drink the Tonic, gaining a boost for 20 seconds. Increases damage by +100%. Increases attack speed by +70%. Increases armor by +20. Increases maximum health by +50%. Increases passive health regeneration by +300%. Increases movespeed by +30%. When the Tonic wears off, you have a 20% chance to gain a Tonic Affliction, reducing all of your stats by -5% (-5% per stack).",
+      "desc": "Drink the Tonic, gaining a boost for 20 seconds. Increases damage by +100%. Increases attack speed by +70%. Increases armor by +20. Increases maximum health by +50%. Increases passive health regeneration by +300%. Increases movespeed by +30%. When the Tonic wears off, you have a 20% chance to gain a Tonic Affliction, reducing all of your stats by -5% (-5% per stack).\nUống Tonic, nhận buff trong 20 giây: tăng +100% sát thương, +70% tốc độ đánh, +20 giáp, +50% máu tối đa, +300% hồi máu thụ động, +30% tốc độ di chuyển. Khi Tonic hết tác dụng, có 20% cơ hội bị dính Tonic Affliction, giảm toàn bộ chỉ số -5% (-5% mỗi stack).",
       "cooldown": 60,
       "wiki": "Spinel_Tonic"
     },
@@ -2749,7 +2749,7 @@
       "id": "her-biting-embrace",
       "name": "Her Biting Embrace",
       "rarity": "elite",
-      "desc": "Become an aspect of ice.",
+      "desc": "Become an aspect of ice.\nTrở thành hiện thân của băng giá.",
       "wiki": "Her_Biting_Embrace"
     },
     {
@@ -2757,42 +2757,42 @@
       "name": "His Reassurance",
       "rarity": "elite",
       "dlc": "SotV",
-      "desc": "Become an aspect of earth.",
+      "desc": "Become an aspect of earth.\nTrở thành hiện thân của đất.",
       "wiki": "His_Reassurance"
     },
     {
       "id": "ifrits-distinction",
       "name": "Ifrit's Distinction",
       "rarity": "elite",
-      "desc": "Become an aspect of fire.",
+      "desc": "Become an aspect of fire.\nTrở thành hiện thân của lửa.",
       "wiki": "Ifrit's_Distinction"
     },
     {
       "id": "nkuhanas-retort",
       "name": "N'kuhana's Retort",
       "rarity": "elite",
-      "desc": "Become an aspect of corruption.",
+      "desc": "Become an aspect of corruption.\nTrở thành hiện thân của sự mục rữa (corruption).",
       "wiki": "N'kuhana's_Retort"
     },
     {
       "id": "shared-design",
       "name": "Shared Design",
       "rarity": "elite",
-      "desc": "Become an aspect of perfection.",
+      "desc": "Become an aspect of perfection.\nTrở thành hiện thân của sự hoàn hảo.",
       "wiki": "Shared_Design"
     },
     {
       "id": "silence-between-two-strikes",
       "name": "Silence Between Two Strikes",
       "rarity": "elite",
-      "desc": "Become an aspect of lightning.",
+      "desc": "Become an aspect of lightning.\nTrở thành hiện thân của sấm sét.",
       "wiki": "Silence_Between_Two_Strikes"
     },
     {
       "id": "spectral-circlet",
       "name": "Spectral Circlet",
       "rarity": "elite",
-      "desc": "Become an aspect of incorporeality.",
+      "desc": "Become an aspect of incorporeality.\nTrở thành hiện thân của sự vô hình thể (incorporeality).",
       "wiki": "Spectral_Circlet"
     }
   ]
