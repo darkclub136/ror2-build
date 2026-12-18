@@ -47,7 +47,6 @@
   #tip { position:absolute; z-index:10; width:max-content; max-width:min(320px, calc(100vw - 16px)); background:#12151b; border:1px solid var(--line); border-top:3px solid var(--r,#888); border-radius:8px; padding:8px 10px; font-size:13px; box-shadow:0 6px 20px #000a; pointer-events:none; }
   #tip.pin { pointer-events:auto; }
   #tip .why { color:var(--accent); margin-bottom:4px; }
-  .desc { white-space:pre-line; } /* desc có dòng tiếng Anh + dòng tiếng Việt, cách nhau bằng \n */
   .filters { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 16px; }
   .chip { display:inline-flex; align-items:center; gap:5px; font-size:13px; padding:3px 10px 3px 6px; background:var(--card); border:1px solid var(--line); border-left:3px solid var(--r,var(--accent)); border-radius:6px; cursor:pointer; user-select:none; }
   .chip:has(input:not(:checked)) { opacity:.5; }
@@ -94,7 +93,6 @@
   #tip .name { color:var(--r,#888); margin:0; }
   #tip .tq { margin-left:auto; font-weight:700; white-space:nowrap; }
   #tip .head + div { margin-top:4px; }
-  #tip .line { max-width:340px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; color:var(--muted); }
 </style>
 </head>
 <body>
@@ -103,6 +101,8 @@
   // Toàn bộ dữ liệu nằm trong data/survivors.json. Ảnh tướng: img/survivors/<id>.png.
   let SURVIVORS = [], ITEMS = {};
   const app = document.getElementById("app");
+  // desc trong items.json = câu tiếng Anh + "\n" + bản dịch; trang chỉ hiện bản dịch (chưa dịch thì hiện tiếng Anh).
+  const vi = i => i.desc.split("\n").pop();
   const initials = n => n.split(/[\s-]+/).map(w => w[0]).join("").slice(0, 2);
   const icon = s => `<div class="icon"><img src="${s.icon || `img/survivors/${s.id}.png`}" alt="" referrerpolicy="no-referrer" data-wiki="${s.iconUrl || ""}" data-n="${initials(s.name)}"></div>`;
   const tags = s => (s.dlc ? `<span class="tag ${s.dlc}">${s.dlc}</span>` : "") + (s.hidden ? `<span class="tag">Ẩn</span>` : "") + (s.generic ? `<span class="tag">Mọi tướng</span>` : "");
@@ -125,11 +125,11 @@
         <div class="count">${s.styles.length ? s.styles.length + " lối chơi" : "Đang cập nhật"}</div></a>`).join("")}</div>`;
   }
 
-  // Trang toàn bộ item: lưới icon theo độ hiếm như Wiki. Di chuột hiện tên + chức năng, bấm để giữ khung (có link Wiki).
+  // Trang toàn bộ item: lưới icon theo độ hiếm như Wiki. Di chuột hiện tên + chức năng, bấm để giữ khung (bấm được link Wiki).
   function items() {
     document.title = "RoR2 Build – Toàn bộ item";
     app.innerHTML = `<h1><a class="back" href="#/">← Tướng</a>Toàn bộ item</h1>
-      <p class="legend">Di chuột vào món để xem tên và chức năng. Bấm (hoặc chạm) để giữ khung, trong khung có link Wiki.</p>
+      <p class="legend">Di chuột vào món để xem tên và chức năng. Bấm để giữ khung, bấm tên món trong khung để mở Wiki.</p>
       ${Object.entries(RARITY).map(([r, label]) => {
         const list = Object.values(ITEMS).filter(i => i.rarity === r);
         return list.length ? `<section class="group"><h2>${label}</h2><p class="hint">${list.length} món</p>
@@ -140,10 +140,10 @@
   let pinned = null;
   const hideTip = () => { tip.hidden = true; pinned?.classList.remove("on"); pinned = null; };
   const showTip = (b, full) => {
-    const i = ITEMS[b.dataset.id], { q, why } = b.dataset, desc = `${i.desc}${i.cooldown ? ` Hồi chiêu ${i.cooldown} giây.` : ""}`;
+    const i = ITEMS[b.dataset.id], { q, why } = b.dataset, desc = `${vi(i)}${i.cooldown ? ` Hồi chiêu ${i.cooldown} giây.` : ""}`;
     tip.className = i.rarity + (full ? " pin" : "");
     tip.innerHTML = `<div class="head"><a class="name" href="${wikiUrl(i)}" target="_blank" rel="noopener">${i.name}${full ? " ↗" : ""}</a>${q ? `<span class="tq">${q}</span>` : ""}</div>`
-      + (full ? `${why ? `<div class="why">${why}</div>` : ""}<div class="desc">${desc}</div>` : why ? `<div class="line">${why}</div>` : `<div class="desc">${desc}</div>`);
+      + `${why ? `<div class="why">${why}</div>` : ""}<div>${desc}</div>`;
     tip.hidden = false;
     tip.style.left = tip.style.top = "0px"; // đo ở góc trái, kẻo vị trí cũ sát mép làm khung co lại
     // Đặt dưới icon, sát mép thì kéo vào trong; hết chỗ bên dưới thì lật lên trên.
@@ -168,7 +168,7 @@
 
   // Món chủ chốt: lấy tên, độ hiếm, link Wiki từ data/items.json theo id.
   const core = st => st.core ? `<div class="chips">${st.core.map(id => ITEMS[id]).filter(Boolean).map(i => `
-    <a class="item ${i.rarity}" href="https://riskofrain2.fandom.com/wiki/${encodeURIComponent(i.wiki)}" target="_blank" rel="noopener" title="${i.desc.replace(/"/g, "&quot;")}">
+    <a class="item ${i.rarity}" href="https://riskofrain2.fandom.com/wiki/${encodeURIComponent(i.wiki)}" target="_blank" rel="noopener" title="${vi(i).replace(/"/g, "&quot;")}">
       <img src="img/items/${i.id}.png" alt="" loading="lazy">${i.name}</a>`).join("")}</div>` : "";
 
   // Độ khó build 1–5 sao: tính cả độ hiếm của món cốt lõi, số món cần gom, skill phải mở khoá và thao tác.
@@ -197,11 +197,11 @@
     const i = ITEMS[e.id];
     if (!i) return "";
     const per = avoid ? "" : (i.stats || []).filter(x => x.stack === "Linear").map(x => `${x.add} ${x.stat}`).join(", ");
-    const link = `href="${wikiUrl(i)}" target="_blank" rel="noopener" title="${i.desc.replace(/"/g, "&quot;")}"`;
+    const link = `href="${wikiUrl(i)}" target="_blank" rel="noopener" title="${vi(i).replace(/"/g, "&quot;")}"`;
     return `<div class="row ${i.rarity}" tabindex="0" aria-expanded="false"><img src="img/items/${i.id}.png" alt="" loading="lazy">
       <div class="info"><a class="name" ${link}>${i.name} ↗</a>
         ${e.why ? `<div class="why">${e.why}</div>` : ""}${per ? `<div class="per">Mỗi cái: ${per}</div>` : ""}
-        <div class="desc">${i.desc}${i.cooldown ? ` Hồi chiêu ${i.cooldown} giây.` : ""}</div></div>
+        <div class="desc">${vi(i)}${i.cooldown ? ` Hồi chiêu ${i.cooldown} giây.` : ""}</div></div>
       ${avoid || e.qty ? `<div class="qty">${avoid ? "✕" : e.qty}</div>` : ""}</div>`;
   };
   // Icon kiểu trang Toàn bộ item, góc dưới có số lượng; lý do đi vào tooltip.
@@ -226,7 +226,7 @@
     app.innerHTML = `<h1><a class="back" href="#/${s.id}">← ${s.name}</a>${st.name}</h1>${stars(st)}
       <p class="legend">Số ở mỗi món là khoảng nên gom trong 1 ván dài (có in đồ): đủ số nhỏ thì build chạy tốt, quá số lớn thì dồn đồ sang món khác. ${VIEW.detail
         ? "Bấm vào dòng để xem đầy đủ lý do và mô tả gốc, bấm tên món (↗) để mở Wiki."
-        : "Di chuột vào món để xem nhanh, bấm để xem đủ lý do và link Wiki."}</p>
+        : "Di chuột vào món để xem lý do và chức năng. Bấm để giữ khung, bấm tên món trong khung để mở Wiki."}</p>
       <p>${st.desc}</p>${st.skills ? `<p class="skills">${st.skills}</p>` : ""}
       <div class="filters">${present.map(r => `<label class="chip ${r}"><input type="checkbox" data-r="${r}"${VIEW.hide.has(r) ? "" : " checked"}>${SHORT[r]}</label>`).join("")}
         <label class="chip detail"><input type="checkbox" data-detail${VIEW.detail ? " checked" : ""}>Chi tiết</label></div>
